@@ -441,10 +441,11 @@
   "url": "https://www.youtube.com/watch?v=2orSxm3RdcI"
  },
  "2026-11-28_1200_1128_1200_IN_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "05e8cdd8-fe13-4714-bdac-53477a199cef",
   "for_local": "2026-11-28 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=fFIaSL-yPVQ"
  },
  "2026-11-28_1500_NY_historical_jessie": {
   "status": "scheduled",
