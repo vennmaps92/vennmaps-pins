@@ -133,9 +133,10 @@
   "url": "https://www.instagram.com/p/DgRBrbJlds8/"
  },
  "2026-11-28_0900_TX_uc": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "4fd74744-9642-4daa-8846-76d400d6d473",
   "for_local": "2026-11-28 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DgSozi6G5Xa/"
  }
 }
