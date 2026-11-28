@@ -448,15 +448,22 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7713299215606140173"
  },
  "2026-11-28_1500_NY_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "33c46531-e038-434d-b472-34130c28a4f2",
   "for_local": "2026-11-28 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7713345652972932383"
  },
  "2026-11-28_1700_1128_1900_MO_tvn_holiday_tiktok": {
   "status": "scheduled",
   "submission_id": "215c6c1a-70a4-4b29-b526-a59787ca7c6b",
   "for_local": "2026-11-28 17:00",
+  "tries": 0
+ },
+ "2026-11-29_0900_1129_1200_MD_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "3c5176b1-5b9f-458e-ad94-b99eaec2e013",
+  "for_local": "2026-11-29 09:00",
   "tries": 0
  }
 }
