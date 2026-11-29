@@ -356,5 +356,11 @@
   "submission_id": "5b6c5878-09fb-460e-b45a-869c229ea4ed",
   "for_local": "2026-11-29 09:00",
   "tries": 0
+ },
+ "2026-11-29_1900_1129_1900_WI_load_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "10fa05ef-bdc5-4587-a01d-9c5026005569",
+  "for_local": "2026-11-29 19:00",
+  "tries": 0
  }
 }
