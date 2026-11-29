@@ -455,10 +455,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7713345652972932383"
  },
  "2026-11-28_1700_1128_1900_MO_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "215c6c1a-70a4-4b29-b526-a59787ca7c6b",
   "for_local": "2026-11-28 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7713376600422616351"
  },
  "2026-11-29_0900_1129_1200_MD_river_holiday_tiktok": {
   "status": "scheduled",
