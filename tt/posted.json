@@ -469,10 +469,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7713623973426105631"
  },
  "2026-11-29_1500_OH_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "ec581d39-3c36-49ad-b48e-3f0efd12eb7f",
   "for_local": "2026-11-29 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7713716762298043679"
  },
  "2026-11-29_1900_1129_1900_WI_load_holiday_tiktok": {
   "status": "scheduled",

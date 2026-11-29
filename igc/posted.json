@@ -144,5 +144,11 @@
   "submission_id": "598fba7f-cefd-4ea6-9922-221534bfca75",
   "for_local": "2026-11-29 18:00",
   "tries": 0
+ },
+ "2026-11-30_0900_SC_dt": {
+  "status": "scheduled",
+  "submission_id": "400ef656-15ff-4d8b-8f91-c38a6759a53d",
+  "for_local": "2026-11-30 09:00",
+  "tries": 0
  }
 }
