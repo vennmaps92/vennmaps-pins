@@ -490,10 +490,11 @@
   "url": "https://www.youtube.com/watch?v=zXd5OMXuOmQ"
  },
  "2026-11-30_1500_OR_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "ea229037-e783-4701-92d8-6fc944dc0764",
   "for_local": "2026-11-30 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=vgV1yJNhqhQ"
  },
  "2026-11-30_1900_1130_1900_MN_tvn_holiday_tiktok": {
   "status": "scheduled",
