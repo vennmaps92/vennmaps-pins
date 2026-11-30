@@ -363,5 +363,11 @@
   "submission_id": "10fa05ef-bdc5-4587-a01d-9c5026005569",
   "for_local": "2026-11-29 19:00",
   "tries": 0
+ },
+ "2026-11-30_1200_1130_1200_CO_dig_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "d35b8db6-0a32-490e-bd48-da71d4bc0d8f",
+  "for_local": "2026-11-30 12:00",
+  "tries": 0
  }
 }
