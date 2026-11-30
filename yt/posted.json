@@ -487,5 +487,11 @@
   "submission_id": "cc09d462-73b7-47e2-b0ff-b97c1267018f",
   "for_local": "2026-11-30 12:00",
   "tries": 0
+ },
+ "2026-11-30_1500_OR_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "ea229037-e783-4701-92d8-6fc944dc0764",
+  "for_local": "2026-11-30 15:00",
+  "tries": 0
  }
 }
