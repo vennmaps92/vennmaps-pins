@@ -377,5 +377,11 @@
   "submission_id": "55fc0dfb-00a0-4608-b48b-eb0667e9fe97",
   "for_local": "2026-11-30 19:00",
   "tries": 0
+ },
+ "2026-12-01_1200_1201_1200_SC_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "bf24dabc-7741-41de-96b2-d1b983d1a112",
+  "for_local": "2026-12-01 12:00",
+  "tries": 0
  }
 }
