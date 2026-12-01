@@ -373,10 +373,11 @@
   "url": "https://www.instagram.com/reel/DgYG5HqSCJR/"
  },
  "2026-11-30_1900_1130_1900_MN_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "55fc0dfb-00a0-4608-b48b-eb0667e9fe97",
   "for_local": "2026-11-30 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DgY20OoxetC/"
  },
  "2026-12-01_1200_1201_1200_SC_river_holiday_tiktok": {
   "status": "scheduled",
