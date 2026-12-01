@@ -504,10 +504,11 @@
   "url": "https://www.youtube.com/watch?v=D188oXq70dA"
  },
  "2026-12-01_1200_1201_1200_SC_river_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "3659c7cc-3ed4-4ce2-a5b5-a7577551eed1",
   "for_local": "2026-12-01 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=76ZtcAwhER4"
  },
  "2026-12-01_1500_PA_historical_jessie": {
   "status": "scheduled",
