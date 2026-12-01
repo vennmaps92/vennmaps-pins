@@ -384,5 +384,11 @@
   "submission_id": "bf24dabc-7741-41de-96b2-d1b983d1a112",
   "for_local": "2026-12-01 12:00",
   "tries": 0
+ },
+ "2026-12-01_1900_1201_1900_AL_close_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "8e4a1fbe-cd0f-4b05-b094-08d054657d8b",
+  "for_local": "2026-12-01 19:00",
+  "tries": 0
  }
 }
