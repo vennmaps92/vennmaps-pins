@@ -152,5 +152,11 @@
   "for_local": "2026-11-30 09:00",
   "tries": 0,
   "url": "https://www.instagram.com/p/DgXyUTbkbyT/"
+ },
+ "2026-12-01_1800_NV_rg": {
+  "status": "scheduled",
+  "submission_id": "0dd7da32-ad2c-49df-b3e8-704363727ffa",
+  "for_local": "2026-12-01 18:00",
+  "tries": 0
  }
 }
