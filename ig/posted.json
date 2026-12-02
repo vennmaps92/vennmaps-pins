@@ -387,9 +387,22 @@
   "url": "https://www.instagram.com/reel/DgarnTPxIyQ/"
  },
  "2026-12-01_1900_1201_1900_AL_close_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "8e4a1fbe-cd0f-4b05-b094-08d054657d8b",
   "for_local": "2026-12-01 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/Dgbbnx-BGSE/"
+ },
+ "2026-12-02_1200_1202_1200_KY_dig_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "fdbd180c-bc78-404e-9bcf-5b040b757327",
+  "for_local": "2026-12-02 12:00",
+  "tries": 0
+ },
+ "2026-12-02_1900_1202_1900_OR_tvn_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "48b3f760-8420-49f3-9b17-8606ab830567",
+  "for_local": "2026-12-02 19:00",
   "tries": 0
  }
 }

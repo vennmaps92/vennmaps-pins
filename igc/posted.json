@@ -154,9 +154,16 @@
   "url": "https://www.instagram.com/p/DgXyUTbkbyT/"
  },
  "2026-12-01_1800_NV_rg": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "0dd7da32-ad2c-49df-b3e8-704363727ffa",
   "for_local": "2026-12-01 18:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DgbU1pcI0de/"
+ },
+ "2026-12-02_0900_NY_layers": {
+  "status": "submitted",
+  "submission_id": "a7e23d16-fa19-410c-a031-5ef592edbfe3",
+  "for_local": "2026-12-02 09:00",
   "tries": 0
  }
 }
