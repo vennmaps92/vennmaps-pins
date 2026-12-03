@@ -525,21 +525,42 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7714520629793262879"
  },
  "2026-12-02_1200_1202_1200_KY_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "de9a2fc1-3fc9-42b5-b0cf-7dd673236471",
   "for_local": "2026-12-02 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7714783650667187486"
  },
  "2026-12-02_1500_SC_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "242a6ced-e9cf-4059-b607-706e99624d69",
   "for_local": "2026-12-02 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7714829992915438879"
  },
  "2026-12-02_1900_1202_1900_OR_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "722d4cf2-1f44-4bc5-9525-fe2341e9d7f6",
   "for_local": "2026-12-02 19:00",
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7714891712425954591"
+ },
+ "2026-12-03_1200_1203_1200_UT_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "40a9fad5-0edc-450c-85dc-3f747d512912",
+  "for_local": "2026-12-03 12:00",
+  "tries": 0
+ },
+ "2026-12-03_1500_TN_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "124a2160-2a2b-4100-b366-cee9738bae17",
+  "for_local": "2026-12-03 15:00",
+  "tries": 0
+ },
+ "2026-12-03_1900_1203_1900_NV_load_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "ef1a2a77-f548-4105-8a28-c20547c1b35f",
+  "for_local": "2026-12-03 19:00",
   "tries": 0
  }
 }

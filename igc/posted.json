@@ -161,9 +161,16 @@
   "url": "https://www.instagram.com/p/DgbU1pcI0de/"
  },
  "2026-12-02_0900_NY_layers": {
-  "status": "submitted",
+  "status": "posted",
   "submission_id": "a7e23d16-fa19-410c-a031-5ef592edbfe3",
   "for_local": "2026-12-02 09:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/p/Dgc_yorEau1/"
+ },
+ "2026-12-03_0900_FL_carousel": {
+  "status": "submitted",
+  "submission_id": "9702fa6d-ae19-4791-b880-05470dc7591a",
+  "for_local": "2026-12-03 09:00",
   "tries": 0
  }
 }

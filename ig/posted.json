@@ -394,15 +394,29 @@
   "url": "https://www.instagram.com/reel/Dgbbnx-BGSE/"
  },
  "2026-12-02_1200_1202_1200_KY_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "fdbd180c-bc78-404e-9bcf-5b040b757327",
   "for_local": "2026-12-02 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DgdQgdPw2Nr/"
  },
  "2026-12-02_1900_1202_1900_OR_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "48b3f760-8420-49f3-9b17-8606ab830567",
   "for_local": "2026-12-02 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DgeAbfahADb/"
+ },
+ "2026-12-03_1200_1203_1200_UT_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "c56c2d86-9cc3-4c25-86d0-93e7f1d951a6",
+  "for_local": "2026-12-03 12:00",
+  "tries": 0
+ },
+ "2026-12-03_1900_1203_1900_NV_load_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "7b55fcfe-7ff9-4389-a3ef-4d85b9268ab2",
+  "for_local": "2026-12-03 19:00",
   "tries": 0
  }
 }
