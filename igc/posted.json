@@ -175,9 +175,10 @@
   "url": "https://www.instagram.com/p/DgfxnSYGsZX/"
  },
  "2026-12-04_0900_PA_uc": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "b45ea3ee-41ac-4e1e-b3b9-161990d982e4",
   "for_local": "2026-12-04 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DgiFhwzG1if/"
  }
 }
