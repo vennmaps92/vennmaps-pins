@@ -567,10 +567,11 @@
   "url": "https://www.youtube.com/watch?v=HSydpBir4_c"
  },
  "2026-12-04_1200_1204_1200_NM_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "1212a07d-d460-40ce-a752-510cf40d7f46",
   "for_local": "2026-12-04 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=cuU1fDP75aI"
  },
  "2026-12-04_1500_TX_historical_jessie": {
   "status": "scheduled",

@@ -567,10 +567,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7715262968522394910"
  },
  "2026-12-04_1200_1204_1200_NM_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "da451ef9-0296-4b61-af29-8c3143d3d6d0",
   "for_local": "2026-12-04 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7715525856868748575"
  },
  "2026-12-04_1500_TX_historical_jessie": {
   "status": "scheduled",
