@@ -574,10 +574,11 @@
   "url": "https://www.youtube.com/watch?v=cuU1fDP75aI"
  },
  "2026-12-04_1500_TX_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "ce75bae2-bf51-45e6-8875-e480f0cadabe",
   "for_local": "2026-12-04 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=atmiB2Hry_w"
  },
  "2026-12-04_1900_1204_1900_MT_tvn_holiday_tiktok": {
   "status": "scheduled",
