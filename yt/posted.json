@@ -592,5 +592,17 @@
   "submission_id": "084daf0f-f5a9-491b-adf1-b65047159186",
   "for_local": "2026-12-05 12:00",
   "tries": 0
+ },
+ "2026-12-05_1500_UT_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "e2da0c87-f48f-4cfb-8a39-827549c1d7f4",
+  "for_local": "2026-12-05 15:00",
+  "tries": 0
+ },
+ "2026-12-05_1700_1205_1900_TX_close_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "55d5855b-9687-440d-a601-10f83769f1f2",
+  "for_local": "2026-12-05 17:00",
+  "tries": 0
  }
 }

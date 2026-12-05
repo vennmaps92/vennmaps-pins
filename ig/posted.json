@@ -440,5 +440,11 @@
   "submission_id": "c9c646a7-f880-4b37-a220-d1936e78bb7e",
   "for_local": "2026-12-05 12:00",
   "tries": 0
+ },
+ "2026-12-05_1700_1205_1900_TX_close_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "d20e3a85-3130-407e-b955-70a7e93e8f86",
+  "for_local": "2026-12-05 17:00",
+  "tries": 0
  }
 }
