@@ -581,10 +581,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7715572228733078814"
  },
  "2026-12-04_1900_1204_1900_MT_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "6b75d36b-b463-4fc2-856d-153245339bca",
   "for_local": "2026-12-04 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7715634030200245535"
  },
  "2026-12-05_1200_1205_1200_WY_river_holiday_tiktok": {
   "status": "scheduled",

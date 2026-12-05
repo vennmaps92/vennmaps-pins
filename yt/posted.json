@@ -581,10 +581,11 @@
   "url": "https://www.youtube.com/watch?v=atmiB2Hry_w"
  },
  "2026-12-04_1900_1204_1900_MT_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "f2d555df-86b3-4baf-b7c2-b85359923ab9",
   "for_local": "2026-12-04 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=h4h1mpIPT8w"
  },
  "2026-12-05_1200_1205_1200_WY_river_holiday_tiktok": {
   "status": "scheduled",
