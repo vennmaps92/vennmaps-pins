@@ -182,9 +182,10 @@
   "url": "https://www.instagram.com/p/DgiFhwzG1if/"
  },
  "2026-12-05_0900_MA_ex": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "821112ce-9d41-4ac1-8e4a-3e9610c5f862",
   "for_local": "2026-12-05 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DgkqRfUG9i2/"
  }
 }
