@@ -585,5 +585,11 @@
   "submission_id": "f2d555df-86b3-4baf-b7c2-b85359923ab9",
   "for_local": "2026-12-04 19:00",
   "tries": 0
+ },
+ "2026-12-05_1200_1205_1200_WY_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "084daf0f-f5a9-491b-adf1-b65047159186",
+  "for_local": "2026-12-05 12:00",
+  "tries": 0
  }
 }
