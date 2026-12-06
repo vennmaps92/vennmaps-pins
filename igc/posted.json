@@ -187,5 +187,11 @@
   "for_local": "2026-12-05 09:00",
   "tries": 0,
   "url": "https://www.instagram.com/p/DgkqRfUG9i2/"
+ },
+ "2026-12-06_1000_MN_dt": {
+  "status": "scheduled",
+  "submission_id": "a45626dc-8779-4367-b4aa-125b855f3dcb",
+  "for_local": "2026-12-06 10:00",
+  "tries": 0
  }
 }

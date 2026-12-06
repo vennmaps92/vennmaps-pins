@@ -595,15 +595,23 @@
   "url": "https://www.youtube.com/watch?v=ryLfIRPxqxM"
  },
  "2026-12-05_1500_UT_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "e2da0c87-f48f-4cfb-8a39-827549c1d7f4",
   "for_local": "2026-12-05 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=ezZuCZVv5Y8"
  },
  "2026-12-05_1700_1205_1900_TX_close_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "55d5855b-9687-440d-a601-10f83769f1f2",
   "for_local": "2026-12-05 17:00",
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=Xzjkvcm0zyU"
+ },
+ "2026-12-06_0900_1206_1200_CA_dig_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "8c27b353-2e21-42c0-bbeb-2359fda0ef06",
+  "for_local": "2026-12-06 09:00",
   "tries": 0
  }
 }
