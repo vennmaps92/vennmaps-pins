@@ -609,10 +609,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7715974110785899806"
  },
  "2026-12-06_0900_1206_1200_CA_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "9bf0e8db-e926-4d4b-9c04-0f1884ebb1f1",
   "for_local": "2026-12-06 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7716221710118243615"
  },
  "2026-12-06_1500_VA_historical_jessie": {
   "status": "scheduled",
