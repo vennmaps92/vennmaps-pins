@@ -616,10 +616,11 @@
   "url": "https://www.youtube.com/watch?v=H5Qs-7t0Axo"
  },
  "2026-12-06_1500_VA_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "5752b73f-3488-4bbc-949d-397e1faf30a5",
   "for_local": "2026-12-06 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=Q6kfUdkJKRA"
  },
  "2026-12-06_1900_1206_1900_FL_tvn_holiday_tiktok": {
   "status": "scheduled",

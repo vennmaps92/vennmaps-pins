@@ -616,10 +616,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7716221710118243615"
  },
  "2026-12-06_1500_VA_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "6b462779-5d1b-495b-bc51-1f13d75fb4ab",
   "for_local": "2026-12-06 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7716314167140977950"
  },
  "2026-12-06_1900_1206_1900_FL_tvn_holiday_tiktok": {
   "status": "scheduled",
