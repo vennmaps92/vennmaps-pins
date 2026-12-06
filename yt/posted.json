@@ -619,5 +619,11 @@
   "submission_id": "5752b73f-3488-4bbc-949d-397e1faf30a5",
   "for_local": "2026-12-06 15:00",
   "tries": 0
+ },
+ "2026-12-06_1900_1206_1900_FL_tvn_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "fc858257-81bd-4238-8a2f-fea8664a382c",
+  "for_local": "2026-12-06 19:00",
+  "tries": 0
  }
 }
