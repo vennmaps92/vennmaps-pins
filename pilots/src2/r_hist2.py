@@ -27,7 +27,14 @@ class AIClip:
         probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                                 "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip().split(",")
         w, h = int(probe[0]), int(probe[1])
-        p = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf", "fps=30", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+        import re
+        cd = subprocess.run(["ffmpeg", "-v", "info", "-i", path, "-vf", "cropdetect=24:2:0", "-f", "null", "-"],
+                            capture_output=True, text=True).stderr
+        m = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", cd)
+        cw, ch, cx, cy = map(int, m[-1]) if m else (w, h, 0, 0)
+        cw -= 8; ch -= 8; cx += 4; cy += 4
+        w, h = cw - cw % 2, ch - ch % 2
+        p = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf", f"crop={w}:{h}:{cx}:{cy},fps=30", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                            capture_output=True, check=True).stdout
         n = len(p) // (w * h * 3)
         arr = np.frombuffer(p, np.uint8)[: n * w * h * 3].reshape(n, h, w, 3)
