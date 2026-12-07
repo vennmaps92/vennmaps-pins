@@ -457,9 +457,16 @@
   "url": "https://www.instagram.com/reel/DgnPAHoOC0I/"
  },
  "2026-12-06_1900_1206_1900_FL_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "1815ad95-df07-4553-8003-39664ceeb550",
   "for_local": "2026-12-06 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DgoTs_9BMsy/"
+ },
+ "2026-12-07_1200_1207_1200_NY_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "02a922cb-44c6-4579-9f14-b7d6e743de48",
+  "for_local": "2026-12-07 12:00",
   "tries": 0
  }
 }
