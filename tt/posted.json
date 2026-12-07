@@ -634,5 +634,11 @@
   "submission_id": "2a723bd9-4ae8-4832-b6ca-04109574465b",
   "for_local": "2026-12-07 12:00",
   "tries": 0
+ },
+ "2026-12-07_1500_WA_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "ea2e8d04-aed7-4282-8cd1-813a84971289",
+  "for_local": "2026-12-07 15:00",
+  "tries": 0
  }
 }
