@@ -1,0 +1,101 @@
+{
+ "pair": "WA-ID",
+ "a": "WA",
+ "b": "ID",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Washington",
+ "b_name": "Idaho",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Mount Rainier",
+    14411,
+    "14,411 ft"
+   ],
+   "b": [
+    "Borah Peak",
+    12662,
+    "12,662 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    1700,
+    "1,700 ft"
+   ],
+   "b": [
+    "above sea level",
+    5000,
+    "5,000 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    71298,
+    "71,298 sq mi"
+   ],
+   "b": [
+    "land and water",
+    83569,
+    "83,569 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    39,
+    "39"
+   ],
+   "b": [
+    "counties",
+    44,
+    "44"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    3,
+    "3"
+   ],
+   "b": [
+    "",
+    1,
+    "1"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Mount Rainier",
+   "",
+   ""
+  ],
+  "b": [
+   "Sun Valley",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

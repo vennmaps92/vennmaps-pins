@@ -1,0 +1,101 @@
+{
+ "pair": "MT-ND",
+ "a": "MT",
+ "b": "ND",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Montana",
+ "b_name": "North Dakota",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Granite Peak",
+    12807,
+    "12,807 ft"
+   ],
+   "b": [
+    "White Butte",
+    3506,
+    "3,506 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    3400,
+    "3,400 ft"
+   ],
+   "b": [
+    "above sea level",
+    1900,
+    "1,900 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    147040,
+    "147,040 sq mi"
+   ],
+   "b": [
+    "land and water",
+    70698,
+    "70,698 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    56,
+    "56"
+   ],
+   "b": [
+    "counties",
+    53,
+    "53"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    2,
+    "2"
+   ],
+   "b": [
+    "",
+    1,
+    "1"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Glacier",
+   "",
+   ""
+  ],
+  "b": [
+   "Theodore Roosevelt",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

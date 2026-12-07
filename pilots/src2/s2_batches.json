@@ -1,0 +1,622 @@
+{
+ "scripts": {
+  "ghost": {
+   "AL": "[curious] This is a real ghost town: Old Cahawba, Alabama. It was Alabama's first state capital, from 1820 to 1826. Floods helped push the capital away. After the Civil War, the town emptied out. [excited] Would you visit? Comment below!",
+   "AZ": "[curious] This is a real ghost town: Vulture City, Arizona. Henry Wickenburg found gold here in 1863. The Vulture Mine became Arizona's richest gold mine. The mine shut down in 1942, and the town died with it. [excited] Would you visit? Comment below!",
+   "AR": "[curious] This is a real ghost town: Rush, Arkansas. A zinc mining boomtown on the Buffalo River. It boomed during World War One. Today it sits inside the Buffalo National River. [excited] Would you visit? Comment below!",
+   "CA": "[curious] This is a real ghost town: Bodie, California. Gold was found here in 1859. By 1880, thousands of people lived here. Now it's a state park, kept in arrested decay. [excited] Would you visit? Comment below!",
+   "CO": "[curious] This is a real ghost town: St. Elmo, Colorado. It was founded in 1880 for gold and silver mines. The railroad left in the 1920s. Today it's one of Colorado's best-kept ghost towns. [excited] Would you visit? Comment below!",
+   "CT": "[curious] This is a real ghost town: Dudleytown, Connecticut. Settled in the 1740s in the hills of Cornwall. Rocky soil and shade drove the farmers away. Legend says it's cursed. It's now closed to visitors. [excited] Would you visit? Comment below!",
+   "DE": "[curious] This is a real ghost town: Zwaanendael, Delaware. In 1631, the Dutch built a whaling post here. Within a year, it was destroyed and everyone was gone. A museum in Lewes remembers it today. [excited] Would you visit? Comment below!",
+   "FL": "[curious] This is a real ghost town: Eldora, Florida. A riverside citrus village on Mosquito Lagoon. The freezes of 1894 and 1895 wiped out its groves. Only the Eldora House still stands. [excited] Would you visit? Comment below!",
+   "GA": "[curious] This is a real ghost town: Scull Shoals, Georgia. One of Georgia's first textile mill towns. Bad farming washed the soil into the river. Floods buried the town, and it was empty by the 1920s. [excited] Would you visit? Comment below!",
+   "ID": "[curious] This is a real ghost town: Silver City, Idaho. Silver was found here in 1863. It was once the county seat of Owyhee County. Dozens of old buildings still stand. [excited] Would you visit? Comment below!",
+   "IL": "[curious] This is a real ghost town: Old Shawneetown, Illinois. An early banking town on the Ohio River. Legend says its bankers turned down a loan to Chicago. After the 1937 flood, most people moved uphill. [excited] Would you visit? Comment below!",
+   "IN": "[curious] This is a real ghost town: Hindostan Falls, Indiana. A busy river town in the 1810s. An epidemic in 1820 emptied it. Today only the falls remain. [excited] Would you visit? Comment below!",
+   "IA": "[curious] This is a real ghost town: Buxton, Iowa. A coal town built around 1900. Most of its miners were Black, and the town was famously integrated. When the mines closed, it emptied by the 1920s. [excited] Would you visit? Comment below!",
+   "KS": "[curious] This is a real ghost town: Sumner, Kansas. Founded in 1856 on the Missouri River. It hoped to beat nearby Atchison. A tornado hit in 1860, and the town faded away. [excited] Would you visit? Comment below!",
+   "KY": "[curious] This is a real ghost town: Paradise, Kentucky. A little town on the Green River. Coal mining swallowed it up. By the late 1960s, it was torn down for a power plant. [excited] Would you visit? Comment below!",
+   "LA": "[curious] This is a real ghost town: Isle Derniere, Louisiana. A resort island for wealthy planters. In 1856, a hurricane swept across it. The island broke apart, and the resort was never rebuilt. [excited] Would you visit? Comment below!",
+   "ME": "[curious] This is a real ghost town: Flagstaff, Maine. A village drowned on purpose. In 1950, a dam flooded it to make Flagstaff Lake. In low water, old foundations still show. [excited] Would you visit? Comment below!",
+   "MD": "[curious] This is a real ghost town: Daniels, Maryland. A mill town on the Patapsco River. Hurricane Agnes flooded it in 1972. Now it's ruins along a hiking trail. [excited] Would you visit? Comment below!",
+   "MA": "[curious] This is a real ghost town: Dana, Massachusetts. One of four towns emptied for the Quabbin Reservoir. It was disincorporated in 1938. Its town common is still there, in the woods. [excited] Would you visit? Comment below!",
+   "MI": "[curious] This is a real ghost town: Fayette, Michigan. An iron-smelting town on the Garden Peninsula. Its furnaces shut down in 1891. Now it's Fayette Historic State Park. [excited] Would you visit? Comment below!",
+   "MN": "[curious] This is a real ghost town: Forestville, Minnesota. A busy village in the 1850s. The railroad bypassed it, and it faded. Now it's a living history site. [excited] Would you visit? Comment below!",
+   "MS": "[curious] This is a real ghost town: Rodney, Mississippi. It almost became Mississippi's capital. Then the Mississippi River moved away. The town followed, and its brick churches stand alone. [excited] Would you visit? Comment below!",
+   "MO": "[curious] This is a real ghost town: Times Beach, Missouri. A little resort town on the Meramec River. Oil laced with dioxin was sprayed on its roads. In 1985 it was evacuated and bulldozed. [excited] Would you visit? Comment below!",
+   "MT": "[curious] This is a real ghost town: Bannack, Montana. Gold was found at Grasshopper Creek in 1862. It was Montana Territory's first capital in 1864. Now it's a state park with over 50 buildings. [excited] Would you visit? Comment below!",
+   "NE": "[curious] This is a real ghost town: Dobytown, Nebraska. A rowdy stop on the Oregon Trail. Built of adobe next to Fort Kearny. It vanished after the railroad came through. [excited] Would you visit? Comment below!",
+   "NV": "[curious] This is a real ghost town: Rhyolite, Nevada. A gold boomtown founded in 1905. One house was built from thousands of bottles. By 1920, almost nobody was left. [excited] Would you visit? Comment below!",
+   "NH": "[curious] This is a real ghost town: Livermore, New Hampshire. A logging town in the White Mountains. The mill closed and the people left. The town was dissolved in 1951. [excited] Would you visit? Comment below!",
+   "NJ": "[curious] This is a real ghost town: Feltville, New Jersey. Built in the 1840s as a mill village. The mill failed, and the village emptied. Locals call it the Deserted Village. [excited] Would you visit? Comment below!",
+   "NM": "[curious] This is a real ghost town: Dawson, New Mexico. A coal town of thousands of people. Two mine disasters killed more than 380 miners. The mines closed in 1950, and the town was torn down. [excited] Would you visit? Comment below!",
+   "NY": "[curious] This is a real ghost town: Doodletown, New York. A hamlet in the hills near Bear Mountain. The state park bought out its homes. It was empty by 1965. [excited] Would you visit? Comment below!",
+   "NC": "[curious] This is a real ghost town: Portsmouth, North Carolina. Founded in 1753 on the Outer Banks. Storms and isolation drove people away. The last residents left in 1971. [excited] Would you visit? Comment below!",
+   "ND": "[curious] This is a real ghost town: Sims, North Dakota. A coal and brick town from the 1880s. When the coal ran out, the people left. Its old church still stands on the prairie. [excited] Would you visit? Comment below!",
+   "OH": "[curious] This is a real ghost town: Moonville, Ohio. A coal mining town on the railroad. It was gone by the 1940s. Legend says its old tunnel is haunted. [excited] Would you visit? Comment below!",
+   "OK": "[curious] This is a real ghost town: Picher, Oklahoma. Once a lead and zinc mining capital. Mine waste poisoned the town. A 2008 tornado hit, and the town closed down. [excited] Would you visit? Comment below!",
+   "OR": "[curious] This is a real ghost town: Shaniko, Oregon. Once the Wool Capital of the World. Then the railroad moved on. Only a few people live there now. [excited] Would you visit? Comment below!",
+   "PA": "[curious] This is a real ghost town: Centralia, Pennsylvania. A coal mine fire started under it in 1962. It's still burning today. Only a handful of people remain. [excited] Would you visit? Comment below!",
+   "RI": "[curious] This is a real ghost town: Hanton City, Rhode Island. A hilltop farm village in Smithfield. Its families left for the mill towns. Only stone walls and foundations remain. [excited] Would you visit? Comment below!",
+   "SC": "[curious] This is a real ghost town: Old Dorchester, South Carolina. Founded in 1697 by settlers from Massachusetts. It was abandoned after the Revolution. Its fort and church tower still stand. [excited] Would you visit? Comment below!",
+   "SD": "[curious] This is a real ghost town: Galena, South Dakota. Silver and lead were found here in 1876. The mines played out, and people left. Its old schoolhouse still stands. [excited] Would you visit? Comment below!",
+   "TN": "[curious] This is a real ghost town: Elkmont, Tennessee. A logging town that became a mountain resort. Its cabins were left to the national park. It's famous for its synchronous fireflies. [excited] Would you visit? Comment below!",
+   "TX": "[curious] This is a real ghost town: Terlingua, Texas. A quicksilver mining town in the desert. The mines closed in the 1940s. Now it's famous for chili cook-offs. [excited] Would you visit? Comment below!",
+   "UT": "[curious] This is a real ghost town: Grafton, Utah. Settled in 1859 near Zion. Floods and hard times emptied it. A scene from Butch Cassidy and the Sundance Kid was filmed here. [excited] Would you visit? Comment below!",
+   "VT": "[curious] This is a real ghost town: Glastenbury, Vermont. A logging and charcoal town in the Green Mountains. Today almost nobody lives there. Legend calls it the Bennington Triangle. [excited] Would you visit? Comment below!",
+   "VA": "[curious] This is a real ghost town: Jamestown, Virginia. Founded in 1607. The capital moved to Williamsburg in 1699. Then the town slowly faded away. [excited] Would you visit? Comment below!",
+   "WA": "[curious] This is a real ghost town: Monte Cristo, Washington. A gold and silver town in the Cascades. Floods kept washing out the railroad. The mines failed, and the town emptied. [excited] Would you visit? Comment below!",
+   "WV": "[curious] This is a real ghost town: Thurmond, West Virginia. A busy railroad town in the coal boom. When the trains stopped coming, people left. In 2020, the census counted 5 people. [excited] Would you visit? Comment below!",
+   "WI": "[curious] This is a real ghost town: New Diggings, Wisconsin. A lead mining boomtown in the 1820s. Thousands of miners came. Now only a handful of buildings remain. [excited] Would you visit? Comment below!",
+   "WY": "[curious] This is a real ghost town: South Pass City, Wyoming. A gold rush town from 1867. Esther Morris became the first woman justice of the peace here. Now it's a state historic site. [excited] Would you visit? Comment below!"
+  },
+  "border": {
+   "AL": "[curious] Alabama has a weird border. Alabama barely touches the Gulf of Mexico. Its coastline is only about 50 miles long. That sliver was part of Spanish West Florida until 1813. [excited] Did you know that? Comment below!",
+   "AZ": "[curious] Arizona has a weird border. It's the only spot where four states meet. Arizona, Utah, Colorado and New Mexico. You can stand in all four at once. [excited] Did you know that? Comment below!",
+   "AR": "[curious] Arkansas has a weird border. The Texas and Arkansas line runs right through downtown. State Line Avenue splits the city in two. Its post office sits in both states. [excited] Did you know that? Comment below!",
+   "CA": "[curious] California has a weird border. California's eastern border bends in Lake Tahoe. From there it runs on a diagonal for hundreds of miles. All the way to the Colorado River. [excited] Did you know that? Comment below!",
+   "CO": "[curious] Colorado has a weird border. Colorado looks like a perfect rectangle. But surveyors' mistakes put hundreds of tiny kinks in its border. Some say it really has 697 sides. [excited] Did you know that? Comment below!",
+   "CT": "[curious] Connecticut has a weird border. A chunk of Massachusetts pokes down into Connecticut. It's called the Southwick Jog. It's left over from surveying mistakes in the 1700s. [excited] Did you know that? Comment below!",
+   "DE": "[curious] Delaware has a weird border. Delaware's northern border is a curve. It's an arc drawn 12 miles from the town of New Castle. It's the only round state border in the country. [excited] Did you know that? Comment below!",
+   "FL": "[curious] Florida has a weird border. Why does Florida have a panhandle? It used to be a separate British colony called West Florida. It was joined to East Florida to make one state. [excited] Did you know that? Comment below!",
+   "GA": "[curious] Georgia has a weird border. Georgia says its border with Tennessee is in the wrong place. An 1818 survey drew it about a mile too far south. That mistake cut Georgia off from the Tennessee River. [excited] Did you know that? Comment below!",
+   "ID": "[curious] Idaho has a weird border. Idaho's panhandle is only about 45 miles wide at Canada. Its eastern border follows the Bitterroot Mountains. That's why Idaho has such a strange shape. [excited] Did you know that? Comment below!",
+   "IL": "[curious] Illinois has a weird border. Kaskaskia is in Illinois. But it's on the Missouri side of the Mississippi. In 1881, the river changed course and cut it off. [excited] Did you know that? Comment below!",
+   "IN": "[curious] Indiana has a weird border. Indiana's northern border was moved 10 miles north in 1816. Without it, Indiana would have no Lake Michigan shore. And no city of Gary. [excited] Did you know that? Comment below!",
+   "IA": "[curious] Iowa has a weird border. Carter Lake is a town in Iowa. But it sits on Nebraska's side of the Missouri River. A flood moved the river in 1877, and the town got stranded. [excited] Did you know that? Comment below!",
+   "KS": "[curious] Kansas has a weird border. Kansas is almost all straight lines. Except its northeast corner. There, the border follows the Missouri River. [excited] Did you know that? Comment below!",
+   "KY": "[curious] Kentucky has a weird border. A piece of Kentucky surrounded by Missouri and Tennessee. It formed in a loop of the Mississippi River. To drive there, you have to go through Tennessee. [excited] Did you know that? Comment below!",
+   "LA": "[curious] Louisiana has a weird border. Louisiana's land east of the Mississippi has a wild past. It was part of Spanish West Florida. In 1810, it briefly became its own republic. [excited] Did you know that? Comment below!",
+   "ME": "[curious] Maine has a weird border. Maine is the only state that borders just one other state. That state is New Hampshire. Everything else is ocean or Canada. [excited] Did you know that? Comment below!",
+   "MD": "[curious] Maryland has a weird border. At the town of Hancock, Maryland is less than 2 miles wide. Pennsylvania is just to the north. West Virginia is just to the south. [excited] Did you know that? Comment below!",
+   "MA": "[curious] Massachusetts has a weird border. Boston Corner used to be part of Massachusetts. It was so cut off by mountains that it became lawless. In 1855, Massachusetts handed it to New York. [excited] Did you know that? Comment below!",
+   "MI": "[curious] Michigan has a weird border. Michigan and Ohio nearly went to war over Toledo in 1835. Michigan lost the Toledo Strip. But it got the Upper Peninsula instead. [excited] Did you know that? Comment below!",
+   "MN": "[curious] Minnesota has a weird border. The northernmost point of the lower 48 states. It's cut off from the rest of Minnesota by a lake. To drive there, you have to go through Canada. [excited] Did you know that? Comment below!",
+   "MS": "[curious] Mississippi has a weird border. Mississippi's border follows the river's old path. When the river moved, some Mississippi land ended up on the other side. Davis Bend became an island, cut off by the river. [excited] Did you know that? Comment below!",
+   "MO": "[curious] Missouri has a weird border. Missouri's southeast corner dips into Arkansas. It's called the Bootheel. Legend says a planter named John Walker pushed to keep it in Missouri. [excited] Did you know that? Comment below!",
+   "MT": "[curious] Montana has a weird border. Yellowstone is mostly in Wyoming. But it spills over into Montana and Idaho. Its famous north entrance is in Montana. [excited] Did you know that? Comment below!",
+   "NE": "[curious] Nebraska has a weird border. Nebraska would be a rectangle with a panhandle. But Colorado's corner takes a bite out of it. That notch gives Nebraska its odd shape. [excited] Did you know that? Comment below!",
+   "NV": "[curious] Nevada has a weird border. Nevada's eastern border moved east twice. In 1862 and again in 1866. Both times it took land from Utah. [excited] Did you know that? Comment below!",
+   "NH": "[curious] New Hampshire has a weird border. New Hampshire has the shortest ocean coast of any coastal state. It's only about 18 miles long. But it still has a port and beaches. [excited] Did you know that? Comment below!",
+   "NJ": "[curious] New Jersey has a weird border. Most of Ellis Island is actually in New Jersey. Only the original island belongs to New York. The Supreme Court ruled on it in 1998. [excited] Did you know that? Comment below!",
+   "NM": "[curious] New Mexico has a weird border. New Mexico's border with Texas was supposed to be a straight meridian. But the survey drifted west. Texas ended up with a strip of extra land. [excited] Did you know that? Comment below!",
+   "NY": "[curious] New York has a weird border. Fishers Island is about 2 miles from Connecticut. But it belongs to New York. It's more than 100 miles from Manhattan. [excited] Did you know that? Comment below!",
+   "NC": "[curious] North Carolina has a weird border. In 1810, Georgia and North Carolina fought over a strip of land. It was called the Walton War. North Carolina won, and the line was fixed. [excited] Did you know that? Comment below!",
+   "ND": "[curious] North Dakota has a weird border. North Dakota's northern border is a straight line. It follows the 49th parallel. The International Peace Garden sits right on top of it. [excited] Did you know that? Comment below!",
+   "OH": "[curious] Ohio has a weird border. Ohio's southern border is the Ohio River. But Ohio doesn't own the river. Kentucky's line runs right up to Ohio's shore. [excited] Did you know that? Comment below!",
+   "OK": "[curious] Oklahoma has a weird border. Oklahoma's panhandle used to belong to no state at all. It was called No Man's Land. It finally joined Oklahoma Territory in 1890. [excited] Did you know that? Comment below!",
+   "OR": "[curious] Oregon has a weird border. Oregon's southern border is a dead straight line. It follows the 42nd parallel. It was set by a treaty with Spain in 1819. [excited] Did you know that? Comment below!",
+   "PA": "[curious] Pennsylvania has a weird border. Pennsylvania almost had no lake shore. In 1792, it bought the Erie Triangle. Now the city of Erie sits on Lake Erie. [excited] Did you know that? Comment below!",
+   "RI": "[curious] Rhode Island has a weird border. In 1862, Rhode Island and Massachusetts traded land. Rhode Island got East Providence and part of Pawtucket. Massachusetts got Fall River. [excited] Did you know that? Comment below!",
+   "SC": "[curious] South Carolina has a weird border. The border with North Carolina was first marked in the 1700s. In 2017, a new survey fixed the old mistakes. Some homes switched states overnight. [excited] Did you know that? Comment below!",
+   "SD": "[curious] South Dakota has a weird border. The geographic center of all 50 states is in South Dakota. It's in the prairie north of Belle Fourche. A marker stands nearby in town. [excited] Did you know that? Comment below!",
+   "TN": "[curious] Tennessee has a weird border. Tennessee borders eight other states. That's tied with Missouri for the most. You can drive out of Tennessee in eight directions. [excited] Did you know that? Comment below!",
+   "TX": "[curious] Texas has a weird border. The top of the Texas Panhandle is a perfect line. It's 36 degrees, 30 minutes north. That's the old line from the Missouri Compromise. [excited] Did you know that? Comment below!",
+   "UT": "[curious] Utah has a weird border. Utah would be a rectangle. But Wyoming takes a bite out of its northeast corner. That gives Utah its famous notch. [excited] Did you know that? Comment below!",
+   "VT": "[curious] Vermont has a weird border. Vermont's eastern border is the Connecticut River. But Vermont doesn't own the river. New Hampshire's line runs up to Vermont's bank. [excited] Did you know that? Comment below!",
+   "VA": "[curious] Virginia has a weird border. Virginia's far western tip is a narrow point. It meets Kentucky and Tennessee at Cumberland Gap. Pioneers crossed into the West right here. [excited] Did you know that? Comment below!",
+   "WA": "[curious] Washington has a weird border. Point Roberts is part of Washington. But it's cut off by Canada. By land, you can only get there by crossing the border. [excited] Did you know that? Comment below!",
+   "WV": "[curious] West Virginia has a weird border. West Virginia's Northern Panhandle is a skinny strip. In places it's only about 5 miles wide. Ohio and Pennsylvania squeeze it from both sides. [excited] Did you know that? Comment below!",
+   "WI": "[curious] Wisconsin has a weird border. The Upper Peninsula is attached to Wisconsin. But it belongs to Michigan. Wisconsin's border zigzags through lakes and rivers to make it work. [excited] Did you know that? Comment below!",
+   "WY": "[curious] Wyoming has a weird border. Wyoming looks like a perfect rectangle. But its borders follow lines on a curved Earth. So it's actually a bit wider at the bottom than the top. [excited] Did you know that? Comment below!"
+  },
+  "county": {
+   "AL": "[excited] Baldwin County, Alabama, in fifteen seconds! Alabama's biggest county. It's bigger than Rhode Island. Home to the beaches of Gulf Shores. Is this your county? Comment below!",
+   "AZ": "[excited] Coconino County, Arizona, in fifteen seconds! Home of the Grand Canyon. It's bigger than nine whole states. Flagstaff is its county seat. Is this your county? Comment below!",
+   "AR": "[excited] Pulaski County, Arkansas, in fifteen seconds! Home of Little Rock, the capital. The most populous county in Arkansas. Named for Revolutionary War hero Casimir Pulaski. Is this your county? Comment below!",
+   "CA": "[excited] San Bernardino County, California, in fifteen seconds! The biggest county in the lower 48. It's bigger than nine whole states. Home to Joshua Tree and the Mojave. Is this your county? Comment below!",
+   "CO": "[excited] San Juan County, Colorado, in fifteen seconds! The highest county in America, on average. Its only town is Silverton. Fewer than a thousand people live here. Is this your county? Comment below!",
+   "CT": "[excited] Litchfield County, Connecticut, in fifteen seconds! Connecticut's biggest county. Home to the state's highest point. Fun fact: Connecticut got rid of county governments in 1960. Is this your county? Comment below!",
+   "DE": "[excited] Sussex County, Delaware, in fifteen seconds! Delaware's southern county. Delaware has only three counties, the fewest of any state. Home to Rehoboth Beach. Is this your county? Comment below!",
+   "FL": "[excited] Monroe County, Florida, in fifteen seconds! Home of the Florida Keys. Key West is the southernmost city in the lower 48. Most of its land is Everglades. Is this your county? Comment below!",
+   "GA": "[excited] Chatham County, Georgia, in fifteen seconds! Home of Savannah, founded in 1733. Georgia's first city. Georgia has 159 counties, the second most of any state. Is this your county? Comment below!",
+   "ID": "[excited] Idaho County, Idaho, in fifteen seconds! Yes, a county named Idaho, in Idaho. It's Idaho's biggest county. It runs from Oregon all the way to Montana. Is this your county? Comment below!",
+   "IL": "[excited] Cook County, Illinois, in fifteen seconds! Home of Chicago. About five million people live here. The second most populous county in America. Is this your county? Comment below!",
+   "IN": "[excited] Marion County, Indiana, in fifteen seconds! Home of Indianapolis. The Indy 500 is raced here. The city and county merged in 1970. Is this your county? Comment below!",
+   "IA": "[excited] Polk County, Iowa, in fifteen seconds! Home of Des Moines, the capital. The most populous county in Iowa. Iowa has 99 counties. Is this your county? Comment below!",
+   "KS": "[excited] Wyandotte County, Kansas, in fifteen seconds! The smallest county in Kansas. Home to Kansas City, Kansas. Named for the Wyandot Nation. Is this your county? Comment below!",
+   "KY": "[excited] Jefferson County, Kentucky, in fifteen seconds! Home of Louisville. The Kentucky Derby runs here every May. Kentucky has 120 counties. Is this your county? Comment below!",
+   "LA": "[excited] Orleans Parish, Louisiana, in fifteen seconds! Louisiana has parishes, not counties. Orleans Parish is New Orleans. It's the birthplace of jazz. Is this your county? Comment below!",
+   "ME": "[excited] Aroostook County, Maine, in fifteen seconds! The biggest county east of the Mississippi. It's bigger than Connecticut. Famous for its potatoes. Is this your county? Comment below!",
+   "MD": "[excited] Garrett County, Maryland, in fifteen seconds! Maryland's westernmost county. Home to Deep Creek Lake. The snowiest county in Maryland. Is this your county? Comment below!",
+   "MA": "[excited] Nantucket County, Massachusetts, in fifteen seconds! A county that's an island. Once the whaling capital of the world. The smallest county in Massachusetts by land. Is this your county? Comment below!",
+   "MI": "[excited] Keweenaw County, Michigan, in fifteen seconds! Michigan's northernmost county. The heart of Copper Country. It gets some of the most snow in the Midwest. Is this your county? Comment below!",
+   "MN": "[excited] Lake of the Woods County, Minnesota, in fifteen seconds! Home of the Northwest Angle. The northernmost county in the lower 48. To drive to part of it, you go through Canada. Is this your county? Comment below!",
+   "MS": "[excited] Hinds County, Mississippi, in fifteen seconds! Home of Jackson, the capital. The most populous county in Mississippi. It has two county seats. Is this your county? Comment below!",
+   "MO": "[excited] St. Louis County, Missouri, in fifteen seconds! The most populous county in Missouri. But the city of St. Louis isn't in it. The city split off in 1876. Is this your county? Comment below!",
+   "MT": "[excited] Beaverhead County, Montana, in fifteen seconds! Montana's biggest county. Named for a rock shaped like a beaver's head. Lewis and Clark used it as a landmark. Is this your county? Comment below!",
+   "NE": "[excited] Arthur County, Nebraska, in fifteen seconds! One of the least populated counties in America. Only about 430 people live here. Its old courthouse was one of the smallest in the country. Is this your county? Comment below!",
+   "NV": "[excited] Clark County, Nevada, in fifteen seconds! Home of Las Vegas. About three of every four Nevadans live here. Hoover Dam sits on its edge. Is this your county? Comment below!",
+   "NH": "[excited] Coos County, New Hampshire, in fifteen seconds! New Hampshire's northernmost county. Home of Mount Washington. The highest peak in the Northeast. Is this your county? Comment below!",
+   "NJ": "[excited] Bergen County, New Jersey, in fifteen seconds! The most populous county in New Jersey. It sits at the Jersey end of the George Washington Bridge. Home of MetLife Stadium. Is this your county? Comment below!",
+   "NM": "[excited] Los Alamos County, New Mexico, in fifteen seconds! The smallest county in New Mexico. Home of the lab that built the first atomic bomb. It was a secret city in World War Two. Is this your county? Comment below!",
+   "NY": "[excited] Kings County, New York, in fifteen seconds! Kings County is Brooklyn. About 2.7 million people live here. It would be one of the biggest cities in America on its own. Is this your county? Comment below!",
+   "NC": "[excited] Dare County, North Carolina, in fifteen seconds! Home of the Outer Banks. The Wright brothers first flew here in 1903. Named for Virginia Dare. Is this your county? Comment below!",
+   "ND": "[excited] Cass County, North Dakota, in fifteen seconds! Home of Fargo. The most populous county in North Dakota. It sits on the Red River. Is this your county? Comment below!",
+   "OH": "[excited] Cuyahoga County, Ohio, in fifteen seconds! Home of Cleveland. The Cuyahoga River famously caught fire in 1969. Home to the Rock and Roll Hall of Fame. Is this your county? Comment below!",
+   "OK": "[excited] Cimarron County, Oklahoma, in fifteen seconds! The only county in America that touches four states. Colorado, Kansas, New Mexico and Texas. Home of Black Mesa, Oklahoma's highest point. Is this your county? Comment below!",
+   "OR": "[excited] Harney County, Oregon, in fifteen seconds! Oregon's biggest county. Bigger than six whole states. Home of the Malheur Wildlife Refuge. Is this your county? Comment below!",
+   "PA": "[excited] Philadelphia County, Pennsylvania, in fifteen seconds! The city and the county are the same. The Declaration of Independence was signed here. Home of the Liberty Bell. Is this your county? Comment below!",
+   "RI": "[excited] Providence County, Rhode Island, in fifteen seconds! About six in ten Rhode Islanders live here. Home of the capital, Providence. Rhode Island has no county governments. Is this your county? Comment below!",
+   "SC": "[excited] Charleston County, South Carolina, in fifteen seconds! Charleston was founded in 1670. The Civil War began at Fort Sumter in its harbor. Home of rainbow row. Is this your county? Comment below!",
+   "SD": "[excited] Pennington County, South Dakota, in fifteen seconds! Home of Mount Rushmore. Home of Rapid City. Part of Badlands National Park is here. Is this your county? Comment below!",
+   "TN": "[excited] Sevier County, Tennessee, in fifteen seconds! Gateway to the Great Smoky Mountains. Dolly Parton grew up here. Home of Dollywood. Is this your county? Comment below!",
+   "TX": "[excited] Loving County, Texas, in fifteen seconds! The least populated county in America. Only about 60 people live here. Texas has 254 counties, the most of any state. Is this your county? Comment below!",
+   "UT": "[excited] Grand County, Utah, in fifteen seconds! Home of Moab. Arches National Park is here. So is part of Canyonlands. Is this your county? Comment below!",
+   "VT": "[excited] Grand Isle County, Vermont, in fifteen seconds! A county made of islands in Lake Champlain. The smallest county in Vermont. You get there by bridges and causeways. Is this your county? Comment below!",
+   "VA": "[excited] Fairfax County, Virginia, in fifteen seconds! The most populous county in Virginia. George Washington's Mount Vernon is here. Over a million people live here. Is this your county? Comment below!",
+   "WA": "[excited] San Juan County, Washington, in fifteen seconds! A county made of islands. Orcas swim right past its shores. Washington's smallest county by land. Is this your county? Comment below!",
+   "WV": "[excited] Jefferson County, West Virginia, in fifteen seconds! West Virginia's easternmost county. Home of Harpers Ferry. John Brown made his raid here in 1859. Is this your county? Comment below!",
+   "WI": "[excited] Door County, Wisconsin, in fifteen seconds! The thumb of Wisconsin. Around 300 miles of shoreline. Famous for cherries and fish boils. Is this your county? Comment below!",
+   "WY": "[excited] Teton County, Wyoming, in fifteen seconds! Home of Jackson Hole. Grand Teton National Park is here. About 97 percent of it is public land. Is this your county? Comment below!"
+  },
+  "names2": {
+   "AL": "[excited] Alabama has even more weird town names! Eclectic. Yes, a real town called Eclectic. Scratch Ankle. Legend says mosquitoes kept everyone scratching. Gnatville. Yes, Gnatville. Bring bug spray. And Lower Peach Tree. Named for peach trees by the river. Which one's your favorite?",
+   "AZ": "[excited] Arizona has even more weird town names! Tombstone. Its founder was told he'd only find his tombstone. Show Low. Named after a card game: show low and win. Bumble Bee. Legend says settlers found a giant bee nest. And Skull Valley. Legend says skulls were found here. Which one's your favorite?",
+   "AR": "[excited] Arkansas has even more weird town names! Bald Knob. Named for a bare rocky hill nearby. Greasy Corner. Yes, that's really the name. Possum Grape. Named for a wild grape. And Hogeye. Legend says it's named for a fiddle tune. Which one's your favorite?",
+   "CA": "[excited] California has even more weird town names! Fiddletown. Legend says miners fiddled the days away. Eye-go. Its neighbor town is named Ono. Oh-no. Its neighbor town is named Igo. And Cool. Yes, the town is just called Cool. Which one's your favorite?",
+   "CO": "[excited] Colorado has even more weird town names! Parachute. Named for Parachute Creek. Dove Creek. The Pinto Bean Capital of the World. Cripple Creek. Legend says a cow broke its leg in the creek. And Rifle. Legend says a soldier left his rifle by the creek. Which one's your favorite?",
+   "CT": "[excited] Connecticut has even more weird town names! Yantic. Named for the Yantic River. Higganum. From a Native American place name. Uncasville. Named for the Mohegan leader Uncas. And Scotland. Yes, Scotland, Connecticut. Which one's your favorite?",
+   "DE": "[excited] Delaware has even more weird town names! Kitts Hummock. A tiny community on Delaware Bay. Lewis. Spelled Lewes, but said Lewis. Blades. Yes, a real town called Blades. And Bowers Beach. An old fishing village on the bay. Which one's your favorite?",
+   "FL": "[excited] Florida has even more weird town names! Niceville. Yes, it's really called Niceville. Panacea. Named for its healing springs. Fort Lonesome. A lonesome crossroads east of Tampa. And Weirsdale. Weird? No, Weirsdale. Which one's your favorite?",
+   "GA": "[excited] Georgia has even more weird town names! Enigma. Legend says nobody could agree on a name. Talking Rock. Named for a creek and its rock. Ty Ty. Yes, Ty Ty, said twice. And Cumming. Named for Colonel William Cumming. Which one's your favorite?",
+   "ID": "[excited] Idaho has even more weird town names! Tensed. DeSmet spelled backwards, with a typo. Headquarters. Once a logging company's headquarters. Bliss. Yes, a real town called Bliss. And Cocolalla. From a Native American word. Which one's your favorite?",
+   "IL": "[excited] Illinois has even more weird town names! Muddy. One of the smallest towns in Illinois. Equality. Yes, a real town called Equality. Romeoville. It was once Romeo, next to Juliet, now Joliet. And Cave-In-Rock. Named for a river cave that hid pirates. Which one's your favorite?",
+   "IN": "[excited] Indiana has even more weird town names! Luh-GO-tee. Named for an engineer named Lowe and a landowner named Gootee. French Lick. Named for a French trading post and a salt lick. Bippus. Yes, a real town called Bippus. And Toad Hop. Yes, Toad Hop is real. Which one's your favorite?",
+   "IA": "[excited] Iowa has even more weird town names! Gravity. Yes, Gravity, Iowa. Zwingle. Named for the reformer Zwingli. Correctionville. Named for a survey correction line. And Rake. A tiny town in Winnebago County. Which one's your favorite?",
+   "KS": "[excited] Kansas has even more weird town names! Admire. Named for founder Jacob Admire. Speed. Home to only a few dozen people. Ransom. Named for General Thomas Ransom. And Hope. Yes, Hope, Kansas. Which one's your favorite?",
+   "KY": "[excited] Kentucky has even more weird town names! Eighty Eight. Legend says named for 88 cents in a pocket. Ordinary. Yes, a real place called Ordinary. Dwarf. Legend says named for a short postmaster. And Possum Trot. Yes, Possum Trot is real. Which one's your favorite?",
+   "LA": "[excited] Louisiana has even more weird town names! Transylvania. Its water tower has a bat on it. Plain Dealing. Named for an old plantation. Grow-Tet. French for big head. And Bayou Goula. Named for the Bayougoula people. Which one's your favorite?",
+   "ME": "[excited] Maine has even more weird town names! Peru. Not the one in South America. Poland. Home of Poland Spring water. Denmark. Yes, Denmark, Maine. And Sweden. Maine has a whole map of the world. Which one's your favorite?",
+   "MD": "[excited] Maryland has even more weird town names! Bivalve. Named for its oysters. Port Tobacco. From the Native village of Potobac. Snow Hill. Named after a part of London. And Damascus. Named after the ancient city. Which one's your favorite?",
+   "MA": "[excited] Massachusetts has even more weird town names! Braintree. Named after an English town. Marblehead. Named for its rocky headland. Mashpee. Home of the Mashpee Wampanoag Tribe. And Hull. Yes, Hull, on Boston Harbor. Which one's your favorite?",
+   "MI": "[excited] Michigan has even more weird town names! Christmas. Yes, Christmas, Michigan. Nirvana. Yes, there's a Nirvana in Michigan. Frankenmuth. Known as Michigan's Little Bavaria. And Kalamazoo. From a Potawatomi word. Which one's your favorite?",
+   "MN": "[excited] Minnesota has even more weird town names! Funkley. One of the smallest towns in Minnesota. Fertile. Yes, Fertile, Minnesota. Ball Club. Named for a lake shaped like a lacrosse stick. And Welcome. Yes, Welcome, Minnesota. Which one's your favorite?",
+   "MS": "[excited] Mississippi has even more weird town names! Alligator. Yes, a real town called Alligator. Soso. It's spelled S-O-S-O. Panther Burn. Legend says a panther was burned out of a canebrake. And Increase. Yes, Increase, Mississippi. Which one's your favorite?",
+   "MO": "[excited] Missouri has even more weird town names! Frankenstein. Named for a man named Godfried Franckenstein. Bourbon. Legend says named for a barrel of bourbon. Romance. Yes, Romance, Missouri. And Novelty. Named for a novelty store. Which one's your favorite?",
+   "MT": "[excited] Montana has even more weird town names! Plentywood. Legend says a cowboy shouted there's plenty of wood. Big Timber. Named for the big cottonwoods on the river. Ekalaka. Named for a Lakota woman. And Lame Deer. Named for the Lakota leader Lame Deer. Which one's your favorite?",
+   "NE": "[excited] Nebraska has even more weird town names! Funk. Yes, a real town called Funk. Bee. Yes, Bee, Nebraska. Republican City. Named for the Republican River. And Magnet. Yes, Magnet, Nebraska. Which one's your favorite?",
+   "NV": "[excited] Nevada has even more weird town names! Jiggs. Named after a comic strip character. Winnemucca. Named for a Paiute chief. Bay-oh-wah-wee. From a Shoshone word. And Golconda. Named after a legendary diamond city. Which one's your favorite?",
+   "NH": "[excited] New Hampshire has even more weird town names! Freedom. Yes, Freedom, New Hampshire. Bath. Yes, Bath, New Hampshire. Errol. Named for an earl. And Canaan. Named after the Bible's promised land. Which one's your favorite?",
+   "NJ": "[excited] New Jersey has even more weird town names! Buttzville. Named for the Buttz family. Peapack. From a Lenape word. Mantoloking. From a Lenape word. And Hackensack. From a Lenape place name. Which one's your favorite?",
+   "NM": "[excited] New Mexico has even more weird town names! Pep. Yes, a real place called Pep. Cuba. Yes, Cuba, New Mexico. Shiprock. Named for a rock that looks like a ship. And Lingo. Yes, Lingo, New Mexico. Which one's your favorite?",
+   "NY": "[excited] New York has even more weird town names! Tuxedo Park. The tuxedo was named after it. Accord. Yes, Accord, New York. Ovid. Named after the Roman poet. And Kay-roh. Yes, Cairo, New York. Which one's your favorite?",
+   "NC": "[excited] North Carolina has even more weird town names! Toast. Yes, a real town called Toast. Few-kway Vuh-ree-na. Two towns merged into one. Snow Camp. Legend says soldiers camped here in the snow. And Kill Devil Hills. Where the Wright brothers first flew. Which one's your favorite?",
+   "ND": "[excited] North Dakota has even more weird town names! Michigan. Yes, Michigan, North Dakota. Medora. Named for a marquis's wife. Bowbells. Named after the bells of London. And Mott. Yes, Mott, North Dakota. Which one's your favorite?",
+   "OH": "[excited] Ohio has even more weird town names! Fly. Yes, a real place called Fly. Gratis. Legend says the land was given for free. Ai. It's spelled just A-I. And Rome. Yes, Rome, Ohio. Which one's your favorite?",
+   "OK": "[excited] Oklahoma has even more weird town names! Cookietown. Named for a store that gave out cookies. Loco. Yes, Loco, Oklahoma. Gotebo. Named for a Kiowa leader. And Slick. Named for oilman Tom Slick. Which one's your favorite?",
+   "OR": "[excited] Oregon has even more weird town names! Drain. Named for founder Charles Drain. Riddle. Named for the Riddle family. Sisters. Named for the Three Sisters peaks. And Shedd. Named for Captain Frank Shedd. Which one's your favorite?",
+   "PA": "[excited] Pennsylvania has even more weird town names! Mars. Yes, Mars, Pennsylvania. Jersey Shore. It's in central Pennsylvania. Slippery Rock. Named for a slick rock in the creek. And Hop Bottom. Named for wild hops in the valley. Which one's your favorite?",
+   "RI": "[excited] Rhode Island has even more weird town names! Kwon-uh-kun-tog. From a Narragansett word. Mis-kwah-mi-kut. From a Narragansett word. Pascoag. From a Native American word. And Chepachet. From a Native American word. Which one's your favorite?",
+   "SC": "[excited] South Carolina has even more weird town names! Coward. Yes, a real town called Coward. Fair Play. Legend says named for a fair fight. Society Hill. Named for an old literary society. And Silverstreet. Yes, Silverstreet, South Carolina. Which one's your favorite?",
+   "SD": "[excited] South Dakota has even more weird town names! Faith. Yes, Faith, South Dakota. Mud Butte. Yes, Mud Butte is real. Buffalo Gap. Named for a gap where buffalo crossed. And Bowdle. Yes, Bowdle, South Dakota. Which one's your favorite?",
+   "TN": "[excited] Tennessee has even more weird town names! Frog Jump. Yes, Frog Jump, Tennessee. Difficult. Legend says the name was difficult to pick. Finger. Yes, a real town called Finger. And Bell Buckle. Legend says a cow bell and buckle were carved in a tree. Which one's your favorite?",
+   "TX": "[excited] Texas has even more weird town names! Notrees. There really were no trees. Nada. Spanish for nothing. Muleshoe. Named for a ranch brand. And Happy. The Town Without a Frown. Which one's your favorite?",
+   "UT": "[excited] Utah has even more weird town names! Bountiful. Named after a city in the Book of Mormon. Eureka. Named for a silver strike. Loa. Named after Mauna Loa in Hawaii. And Hanksville. Named for founder Ebenezer Hanks. Which one's your favorite?",
+   "VT": "[excited] Vermont has even more weird town names! Jericho. Named after the city in the Bible. Athens. Yes, Athens, Vermont. Bread Loaf. Named for a mountain shaped like a loaf. And Wells River. Named for a man named Wells. Which one's your favorite?",
+   "VA": "[excited] Virginia has even more weird town names! Lively. Yes, Lively, Virginia. Goochland. Named for Governor William Gooch. Spout Spring. Named for a spring with a spout. And Isle of Wight. It's not an island. Which one's your favorite?",
+   "WA": "[excited] Washington has even more weird town names! Index. Named for a peak shaped like a finger. Startup. Named for a man named Startup. Forks. Named for where three rivers meet. And Electric City. Named for the Grand Coulee Dam. Which one's your favorite?",
+   "WV": "[excited] West Virginia has even more weird town names! War. Named for War Creek. Pie. Yes, Pie, West Virginia. Burnt House. Named for a house that burned. And Cucumber. Yes, Cucumber, West Virginia. Which one's your favorite?",
+   "WI": "[excited] Wisconsin has even more weird town names! Oh-CON-uh-muh-wock. From a Potawatomi word. Black Earth. Named for its dark soil. Ixonia. Legend says letters were drawn from a hat. And Fence. Yes, Fence, Wisconsin. Which one's your favorite?",
+   "WY": "[excited] Wyoming has even more weird town names! Story. Yes, Story, Wyoming. Spotted Horse. Named for a Native American leader. Muddy Gap. Named for a muddy pass. And Bosler. Yes, Bosler, Wyoming. Which one's your favorite?"
+  },
+  "fo2": {
+   "AL-GA": "[excited] Alabama versus Georgia! Highest peak: Cheaha Mountain, 2,413 feet, versus Brasstown Bald, 4,784 feet. Point, Georgia! Average elevation: 500 feet versus 600 feet. Point, Georgia! Total area: 52,420 square miles versus 59,425 square miles. Point, Georgia! Counties: 67 versus 159. Point, Georgia! Statehood: 1819 versus 1788. Point, Georgia! Final score: Alabama zero, Georgia five. Georgia takes it! [curious] Bonus round: Gulf Shores or Savannah? You decide. Comment below!",
+   "CO-WY": "[excited] Colorado versus Wyoming! Highest peak: Mount Elbert, 14,440 feet, versus Gannett Peak, 13,809 feet. Point, Colorado! Average elevation: 6,800 feet versus 6,700 feet. Point, Colorado! Total area: 104,094 square miles versus 97,813 square miles. Point, Colorado! Counties: 64 versus 23. Point, Colorado! National parks: 4 versus 2. Point, Colorado! Final score: Colorado five, Wyoming zero. Colorado takes it! [curious] Bonus round: Rocky Mountain or Yellowstone? You decide. Comment below!",
+   "DE-NJ": "[excited] Delaware versus New Jersey! Highest peak: Ebright Azimuth, 448 feet, versus High Point, 1,803 feet. Point, New Jersey! Average elevation: 60 feet versus 250 feet. Point, New Jersey! Total area: 2,489 square miles versus 8,723 square miles. Point, New Jersey! Counties: 3 versus 21. Point, New Jersey! Population: 990,000 versus 9.3 million. Point, New Jersey! Final score: Delaware zero, New Jersey five. New Jersey takes it! [curious] Bonus round: Rehoboth Beach or the Jersey Shore? You decide. Comment below!",
+   "GA-SC": "[excited] Georgia versus South Carolina! Highest peak: Brasstown Bald, 4,784 feet, versus Sassafras Mountain, 3,560 feet. Point, Georgia! Average elevation: 600 feet versus 350 feet. Point, Georgia! Total area: 59,425 square miles versus 32,020 square miles. Point, Georgia! Counties: 159 versus 46. Point, Georgia! National parks: 0 versus 1. Point, South Carolina! Final score: Georgia four, South Carolina one. Georgia takes it! [curious] Bonus round: Savannah or Charleston? You decide. Comment below!",
+   "IA-MN": "[excited] Iowa versus Minnesota! Highest peak: Hawkeye Point, 1,670 feet, versus Eagle Mountain, 2,301 feet. Point, Minnesota! Average elevation: 1,100 feet versus 1,200 feet. Point, Minnesota! Total area: 56,273 square miles versus 86,936 square miles. Point, Minnesota! Counties: 99 versus 87. Point, Iowa! National parks: 0 versus 1. Point, Minnesota! Final score: Iowa one, Minnesota four. Minnesota takes it! [curious] Bonus round: the Field of Dreams or the Boundary Waters? You decide. Comment below!",
+   "IL-WI": "[excited] Illinois versus Wisconsin! Highest peak: Charles Mound, 1,235 feet, versus Timms Hill, 1,951 feet. Point, Wisconsin! Average elevation: 600 feet versus 1,050 feet. Point, Wisconsin! Total area: 57,914 square miles versus 65,496 square miles. Point, Wisconsin! Counties: 102 versus 72. Point, Illinois! Statehood: 1818 versus 1848. Point, Illinois! Final score: Illinois two, Wisconsin three. Wisconsin takes it! [curious] Bonus round: Chicago deep dish or Wisconsin cheese curds? You decide. Comment below!",
+   "KS-CO": "[excited] Kansas versus Colorado! Highest peak: Mount Sunflower, 4,039 feet, versus Mount Elbert, 14,440 feet. Point, Colorado! Average elevation: 2,000 feet versus 6,800 feet. Point, Colorado! Total area: 82,278 square miles versus 104,094 square miles. Point, Colorado! Counties: 105 versus 64. Point, Kansas! National parks: 0 versus 4. Point, Colorado! Final score: Kansas one, Colorado four. Colorado takes it! [curious] Bonus round: Monument Rocks or Garden of the Gods? You decide. Comment below!",
+   "KY-IN": "[excited] Kentucky versus Indiana! Highest peak: Black Mountain, 4,139 feet, versus Hoosier Hill, 1,257 feet. Point, Kentucky! Average elevation: 750 feet versus 700 feet. Point, Kentucky! Total area: 40,408 square miles versus 36,420 square miles. Point, Kentucky! Counties: 120 versus 92. Point, Kentucky! Statehood: 1792 versus 1816. Point, Kentucky! Final score: Kentucky five, Indiana zero. Kentucky takes it! [curious] Bonus round: Mammoth Cave or the Indiana Dunes? You decide. Comment below!",
+   "MI-OH": "[excited] Michigan versus Ohio! Highest peak: Mount Arvon, 1,979 feet, versus Campbell Hill, 1,549 feet. Point, Michigan! Average elevation: 900 feet versus 850 feet. Point, Michigan! Total area: 96,714 square miles versus 44,826 square miles. Point, Michigan! Counties: 83 versus 88. Point, Ohio! Statehood: 1837 versus 1803. Point, Ohio! Final score: Michigan three, Ohio two. Michigan takes it! [curious] Bonus round: Sleeping Bear Dunes or Cuyahoga Valley? You decide. Comment below!",
+   "MO-AR": "[excited] Missouri versus Arkansas! Highest peak: Taum Sauk Mountain, 1,772 feet, versus Mount Magazine, 2,753 feet. Point, Arkansas! Average elevation: 800 feet versus 650 feet. Point, Missouri! Total area: 69,707 square miles versus 53,179 square miles. Point, Missouri! Counties: 114 versus 75. Point, Missouri! Statehood: 1821 versus 1836. Point, Missouri! Final score: Missouri four, Arkansas one. Missouri takes it! [curious] Bonus round: the Gateway Arch or Hot Springs? You decide. Comment below!",
+   "MS-LA": "[excited] Mississippi versus Louisiana! Highest peak: Woodall Mountain, 806 feet, versus Driskill Mountain, 535 feet. Point, Mississippi! Average elevation: 300 feet versus 100 feet. Point, Mississippi! Total area: 48,432 square miles versus 52,378 square miles. Point, Louisiana! Counties: 82 versus 64. Point, Mississippi! Statehood: 1817 versus 1812. Point, Louisiana! Final score: Mississippi three, Louisiana two. Mississippi takes it! [curious] Bonus round: Delta blues or New Orleans jazz? You decide. Comment below!",
+   "MT-ND": "[excited] Montana versus North Dakota! Highest peak: Granite Peak, 12,807 feet, versus White Butte, 3,506 feet. Point, Montana! Average elevation: 3,400 feet versus 1,900 feet. Point, Montana! Total area: 147,040 square miles versus 70,698 square miles. Point, Montana! Counties: 56 versus 53. Point, Montana! National parks: 2 versus 1. Point, Montana! Final score: Montana five, North Dakota zero. Montana takes it! [curious] Bonus round: Glacier or Theodore Roosevelt? You decide. Comment below!",
+   "NE-SD": "[excited] Nebraska versus South Dakota! Highest peak: Panorama Point, 5,429 feet, versus Black Elk Peak, 7,242 feet. Point, South Dakota! Average elevation: 2,600 feet versus 2,200 feet. Point, Nebraska! Total area: 77,348 square miles versus 77,116 square miles. Point, Nebraska! Counties: 93 versus 66. Point, Nebraska! National parks: 0 versus 2. Point, South Dakota! Final score: Nebraska three, South Dakota two. Nebraska takes it! [curious] Bonus round: Chimney Rock or Mount Rushmore? You decide. Comment below!",
+   "NH-MA": "[excited] New Hampshire versus Massachusetts! Highest peak: Mount Washington, 6,288 feet, versus Mount Greylock, 3,489 feet. Point, New Hampshire! Average elevation: 1,000 feet versus 500 feet. Point, New Hampshire! Total area: 9,349 square miles versus 10,554 square miles. Point, Massachusetts! Counties: 10 versus 14. Point, Massachusetts! Population: 1.4 million versus 7.0 million. Point, Massachusetts! Final score: New Hampshire two, Massachusetts three. Massachusetts takes it! [curious] Bonus round: the White Mountains or Cape Cod? You decide. Comment below!",
+   "NV-ID": "[excited] Nevada versus Idaho! Highest peak: Boundary Peak, 13,147 feet, versus Borah Peak, 12,662 feet. Point, Nevada! Average elevation: 5,500 feet versus 5,000 feet. Point, Nevada! Total area: 110,572 square miles versus 83,569 square miles. Point, Nevada! Counties: 16 versus 44. Point, Idaho! Statehood: 1864 versus 1890. Point, Nevada! Final score: Nevada four, Idaho one. Nevada takes it! [curious] Bonus round: Great Basin or Craters of the Moon? You decide. Comment below!",
+   "NY-VT": "[excited] New York versus Vermont! Highest peak: Mount Marcy, 5,344 feet, versus Mount Mansfield, 4,393 feet. Point, New York! Total area: 54,555 square miles versus 9,616 square miles. Point, New York! Counties: 62 versus 14. Point, New York! Statehood: 1788 versus 1791. Point, New York! Population: 20.2 million versus 643,000. Point, New York! Final score: New York five, Vermont zero. New York takes it! [curious] Bonus round: the Adirondacks or the Green Mountains? You decide. Comment below!",
+   "OK-KS": "[excited] Oklahoma versus Kansas! Highest peak: Black Mesa, 4,973 feet, versus Mount Sunflower, 4,039 feet. Point, Oklahoma! Average elevation: 1,300 feet versus 2,000 feet. Point, Kansas! Total area: 69,899 square miles versus 82,278 square miles. Point, Kansas! Counties: 77 versus 105. Point, Kansas! Statehood: 1907 versus 1861. Point, Kansas! Final score: Oklahoma one, Kansas four. Kansas takes it! [curious] Bonus round: Black Mesa or the Flint Hills? You decide. Comment below!",
+   "OR-CA": "[excited] Oregon versus California! Highest peak: Mount Hood, 11,249 feet, versus Mount Whitney, 14,505 feet. Point, California! Average elevation: 3,300 feet versus 2,900 feet. Point, Oregon! Total area: 98,379 square miles versus 163,695 square miles. Point, California! Counties: 36 versus 58. Point, California! National parks: 1 versus 9. Point, California! Final score: Oregon one, California four. California takes it! [curious] Bonus round: Crater Lake or Yosemite? You decide. Comment below!",
+   "TN-NC": "[excited] Tennessee versus North Carolina! Highest peak: Clingmans Dome, 6,643 feet, versus Mount Mitchell, 6,684 feet. Point, North Carolina! Average elevation: 900 feet versus 700 feet. Point, Tennessee! Total area: 42,144 square miles versus 53,819 square miles. Point, North Carolina! Counties: 95 versus 100. Point, North Carolina! Statehood: 1796 versus 1789. Point, North Carolina! Final score: Tennessee one, North Carolina four. North Carolina takes it! [curious] Bonus round: the Smokies or the Blue Ridge Parkway? You decide. Comment below!",
+   "TX-NM": "[excited] Texas versus New Mexico! Highest peak: Guadalupe Peak, 8,751 feet, versus Wheeler Peak, 13,161 feet. Point, New Mexico! Average elevation: 1,700 feet versus 5,700 feet. Point, New Mexico! Total area: 268,596 square miles versus 121,590 square miles. Point, Texas! Counties: 254 versus 33. Point, Texas! Statehood: 1845 versus 1912. Point, Texas! Final score: Texas three, New Mexico two. Texas takes it! [curious] Bonus round: Big Bend or White Sands? You decide. Comment below!",
+   "UT-AZ": "[excited] Utah versus Arizona! Highest peak: Kings Peak, 13,528 feet, versus Humphreys Peak, 12,633 feet. Point, Utah! Average elevation: 6,100 feet versus 4,100 feet. Point, Utah! Total area: 84,897 square miles versus 113,990 square miles. Point, Arizona! Counties: 29 versus 15. Point, Utah! National parks: 5 versus 3. Point, Utah! Final score: Utah four, Arizona one. Utah takes it! [curious] Bonus round: Arches or the Grand Canyon? You decide. Comment below!",
+   "VA-MD": "[excited] Virginia versus Maryland! Highest peak: Mount Rogers, 5,729 feet, versus Hoye-Crest, 3,360 feet. Point, Virginia! Average elevation: 950 feet versus 350 feet. Point, Virginia! Total area: 42,775 square miles versus 12,406 square miles. Point, Virginia! Counties: 95 versus 23. Point, Virginia! National parks: 1 versus 0. Point, Virginia! Final score: Virginia five, Maryland zero. Virginia takes it! [curious] Bonus round: Shenandoah or Chesapeake crabs? You decide. Comment below!",
+   "WA-ID": "[excited] Washington versus Idaho! Highest peak: Mount Rainier, 14,411 feet, versus Borah Peak, 12,662 feet. Point, Washington! Average elevation: 1,700 feet versus 5,000 feet. Point, Idaho! Total area: 71,298 square miles versus 83,569 square miles. Point, Idaho! Counties: 39 versus 44. Point, Idaho! National parks: 3 versus 1. Point, Washington! Final score: Washington two, Idaho three. Idaho takes it! [curious] Bonus round: Mount Rainier or Sun Valley? You decide. Comment below!",
+   "WV-PA": "[excited] West Virginia versus Pennsylvania! Highest peak: Spruce Knob, 4,863 feet, versus Mount Davis, 3,213 feet. Point, West Virginia! Average elevation: 1,500 feet versus 1,100 feet. Point, West Virginia! Total area: 24,230 square miles versus 46,054 square miles. Point, Pennsylvania! Counties: 55 versus 67. Point, Pennsylvania! National parks: 1 versus 0. Point, West Virginia! Final score: West Virginia three, Pennsylvania two. West Virginia takes it! [curious] Bonus round: New River Gorge or Gettysburg? You decide. Comment below!"
+  }
+ },
+ "batches": [
+  {
+   "series": "ghost",
+   "keys": [
+    "AL",
+    "AZ",
+    "AR",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "FL"
+   ],
+   "text": "[curious] This is a real ghost town: Old Cahawba, Alabama. It was Alabama's first state capital, from 1820 to 1826. Floods helped push the capital away. After the Civil War, the town emptied out. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Vulture City, Arizona. Henry Wickenburg found gold here in 1863. The Vulture Mine became Arizona's richest gold mine. The mine shut down in 1942, and the town died with it. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Rush, Arkansas. A zinc mining boomtown on the Buffalo River. It boomed during World War One. Today it sits inside the Buffalo National River. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Bodie, California. Gold was found here in 1859. By 1880, thousands of people lived here. Now it's a state park, kept in arrested decay. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: St. Elmo, Colorado. It was founded in 1880 for gold and silver mines. The railroad left in the 1920s. Today it's one of Colorado's best-kept ghost towns. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Dudleytown, Connecticut. Settled in the 1740s in the hills of Cornwall. Rocky soil and shade drove the farmers away. Legend says it's cursed. It's now closed to visitors. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Zwaanendael, Delaware. In 1631, the Dutch built a whaling post here. Within a year, it was destroyed and everyone was gone. A museum in Lewes remembers it today. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Eldora, Florida. A riverside citrus village on Mosquito Lagoon. The freezes of 1894 and 1895 wiped out its groves. Only the Eldora House still stands. [excited] Would you visit? Comment below!"
+  },
+  {
+   "series": "ghost",
+   "keys": [
+    "GA",
+    "ID",
+    "IL",
+    "IN",
+    "IA",
+    "KS",
+    "KY",
+    "LA"
+   ],
+   "text": "[curious] This is a real ghost town: Scull Shoals, Georgia. One of Georgia's first textile mill towns. Bad farming washed the soil into the river. Floods buried the town, and it was empty by the 1920s. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Silver City, Idaho. Silver was found here in 1863. It was once the county seat of Owyhee County. Dozens of old buildings still stand. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Old Shawneetown, Illinois. An early banking town on the Ohio River. Legend says its bankers turned down a loan to Chicago. After the 1937 flood, most people moved uphill. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Hindostan Falls, Indiana. A busy river town in the 1810s. An epidemic in 1820 emptied it. Today only the falls remain. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Buxton, Iowa. A coal town built around 1900. Most of its miners were Black, and the town was famously integrated. When the mines closed, it emptied by the 1920s. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Sumner, Kansas. Founded in 1856 on the Missouri River. It hoped to beat nearby Atchison. A tornado hit in 1860, and the town faded away. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Paradise, Kentucky. A little town on the Green River. Coal mining swallowed it up. By the late 1960s, it was torn down for a power plant. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Isle Derniere, Louisiana. A resort island for wealthy planters. In 1856, a hurricane swept across it. The island broke apart, and the resort was never rebuilt. [excited] Would you visit? Comment below!"
+  },
+  {
+   "series": "ghost",
+   "keys": [
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "MT"
+   ],
+   "text": "[curious] This is a real ghost town: Flagstaff, Maine. A village drowned on purpose. In 1950, a dam flooded it to make Flagstaff Lake. In low water, old foundations still show. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Daniels, Maryland. A mill town on the Patapsco River. Hurricane Agnes flooded it in 1972. Now it's ruins along a hiking trail. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Dana, Massachusetts. One of four towns emptied for the Quabbin Reservoir. It was disincorporated in 1938. Its town common is still there, in the woods. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Fayette, Michigan. An iron-smelting town on the Garden Peninsula. Its furnaces shut down in 1891. Now it's Fayette Historic State Park. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Forestville, Minnesota. A busy village in the 1850s. The railroad bypassed it, and it faded. Now it's a living history site. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Rodney, Mississippi. It almost became Mississippi's capital. Then the Mississippi River moved away. The town followed, and its brick churches stand alone. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Times Beach, Missouri. A little resort town on the Meramec River. Oil laced with dioxin was sprayed on its roads. In 1985 it was evacuated and bulldozed. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Bannack, Montana. Gold was found at Grasshopper Creek in 1862. It was Montana Territory's first capital in 1864. Now it's a state park with over 50 buildings. [excited] Would you visit? Comment below!"
+  },
+  {
+   "series": "ghost",
+   "keys": [
+    "NE",
+    "NV",
+    "NH",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "ND"
+   ],
+   "text": "[curious] This is a real ghost town: Dobytown, Nebraska. A rowdy stop on the Oregon Trail. Built of adobe next to Fort Kearny. It vanished after the railroad came through. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Rhyolite, Nevada. A gold boomtown founded in 1905. One house was built from thousands of bottles. By 1920, almost nobody was left. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Livermore, New Hampshire. A logging town in the White Mountains. The mill closed and the people left. The town was dissolved in 1951. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Feltville, New Jersey. Built in the 1840s as a mill village. The mill failed, and the village emptied. Locals call it the Deserted Village. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Dawson, New Mexico. A coal town of thousands of people. Two mine disasters killed more than 380 miners. The mines closed in 1950, and the town was torn down. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Doodletown, New York. A hamlet in the hills near Bear Mountain. The state park bought out its homes. It was empty by 1965. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Portsmouth, North Carolina. Founded in 1753 on the Outer Banks. Storms and isolation drove people away. The last residents left in 1971. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Sims, North Dakota. A coal and brick town from the 1880s. When the coal ran out, the people left. Its old church still stands on the prairie. [excited] Would you visit? Comment below!"
+  },
+  {
+   "series": "ghost",
+   "keys": [
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "RI",
+    "SC",
+    "SD",
+    "TN"
+   ],
+   "text": "[curious] This is a real ghost town: Moonville, Ohio. A coal mining town on the railroad. It was gone by the 1940s. Legend says its old tunnel is haunted. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Picher, Oklahoma. Once a lead and zinc mining capital. Mine waste poisoned the town. A 2008 tornado hit, and the town closed down. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Shaniko, Oregon. Once the Wool Capital of the World. Then the railroad moved on. Only a few people live there now. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Centralia, Pennsylvania. A coal mine fire started under it in 1962. It's still burning today. Only a handful of people remain. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Hanton City, Rhode Island. A hilltop farm village in Smithfield. Its families left for the mill towns. Only stone walls and foundations remain. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Old Dorchester, South Carolina. Founded in 1697 by settlers from Massachusetts. It was abandoned after the Revolution. Its fort and church tower still stand. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Galena, South Dakota. Silver and lead were found here in 1876. The mines played out, and people left. Its old schoolhouse still stands. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Elkmont, Tennessee. A logging town that became a mountain resort. Its cabins were left to the national park. It's famous for its synchronous fireflies. [excited] Would you visit? Comment below!"
+  },
+  {
+   "series": "ghost",
+   "keys": [
+    "TX",
+    "UT",
+    "VT",
+    "VA",
+    "WA",
+    "WV",
+    "WI",
+    "WY"
+   ],
+   "text": "[curious] This is a real ghost town: Terlingua, Texas. A quicksilver mining town in the desert. The mines closed in the 1940s. Now it's famous for chili cook-offs. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Grafton, Utah. Settled in 1859 near Zion. Floods and hard times emptied it. A scene from Butch Cassidy and the Sundance Kid was filmed here. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Glastenbury, Vermont. A logging and charcoal town in the Green Mountains. Today almost nobody lives there. Legend calls it the Bennington Triangle. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Jamestown, Virginia. Founded in 1607. The capital moved to Williamsburg in 1699. Then the town slowly faded away. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Monte Cristo, Washington. A gold and silver town in the Cascades. Floods kept washing out the railroad. The mines failed, and the town emptied. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: Thurmond, West Virginia. A busy railroad town in the coal boom. When the trains stopped coming, people left. In 2020, the census counted 5 people. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: New Diggings, Wisconsin. A lead mining boomtown in the 1820s. Thousands of miners came. Now only a handful of buildings remain. [excited] Would you visit? Comment below! [long pause] [curious] This is a real ghost town: South Pass City, Wyoming. A gold rush town from 1867. Esther Morris became the first woman justice of the peace here. Now it's a state historic site. [excited] Would you visit? Comment below!"
+  },
+  {
+   "series": "border",
+   "keys": [
+    "AL",
+    "AZ",
+    "AR",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "FL"
+   ],
+   "text": "[curious] Alabama has a weird border. Alabama barely touches the Gulf of Mexico. Its coastline is only about 50 miles long. That sliver was part of Spanish West Florida until 1813. [excited] Did you know that? Comment below! [long pause] [curious] Arizona has a weird border. It's the only spot where four states meet. Arizona, Utah, Colorado and New Mexico. You can stand in all four at once. [excited] Did you know that? Comment below! [long pause] [curious] Arkansas has a weird border. The Texas and Arkansas line runs right through downtown. State Line Avenue splits the city in two. Its post office sits in both states. [excited] Did you know that? Comment below! [long pause] [curious] California has a weird border. California's eastern border bends in Lake Tahoe. From there it runs on a diagonal for hundreds of miles. All the way to the Colorado River. [excited] Did you know that? Comment below! [long pause] [curious] Colorado has a weird border. Colorado looks like a perfect rectangle. But surveyors' mistakes put hundreds of tiny kinks in its border. Some say it really has 697 sides. [excited] Did you know that? Comment below! [long pause] [curious] Connecticut has a weird border. A chunk of Massachusetts pokes down into Connecticut. It's called the Southwick Jog. It's left over from surveying mistakes in the 1700s. [excited] Did you know that? Comment below! [long pause] [curious] Delaware has a weird border. Delaware's northern border is a curve. It's an arc drawn 12 miles from the town of New Castle. It's the only round state border in the country. [excited] Did you know that? Comment below! [long pause] [curious] Florida has a weird border. Why does Florida have a panhandle? It used to be a separate British colony called West Florida. It was joined to East Florida to make one state. [excited] Did you know that? Comment below!"
+  },
+  {
+   "series": "border",
+   "keys": [
+    "GA",
+    "ID",
+    "IL",
+    "IN",
+    "IA",
+    "KS",
+    "KY",
+    "LA"
+   ],
+   "text": "[curious] Georgia has a weird border. Georgia says its border with Tennessee is in the wrong place. An 1818 survey drew it about a mile too far south. That mistake cut Georgia off from the Tennessee River. [excited] Did you know that? Comment below! [long pause] [curious] Idaho has a weird border. Idaho's panhandle is only about 45 miles wide at Canada. Its eastern border follows the Bitterroot Mountains. That's why Idaho has such a strange shape. [excited] Did you know that? Comment below! [long pause] [curious] Illinois has a weird border. Kaskaskia is in Illinois. But it's on the Missouri side of the Mississippi. In 1881, the river changed course and cut it off. [excited] Did you know that? Comment below! [long pause] [curious] Indiana has a weird border. Indiana's northern border was moved 10 miles north in 1816. Without it, Indiana would have no Lake Michigan shore. And no city of Gary. [excited] Did you know that? Comment below! [long pause] [curious] Iowa has a weird border. Carter Lake is a town in Iowa. But it sits on Nebraska's side of the Missouri River. A flood moved the river in 1877, and the town got stranded. [excited] Did you know that? Comment below! [long pause] [curious] Kansas has a weird border. Kansas is almost all straight lines. Except its northeast corner. There, the border follows the Missouri River. [excited] Did you know that? Comment below! [long pause] [curious] Kentucky has a weird border. A piece of Kentucky surrounded by Missouri and Tennessee. It formed in a loop of the Mississippi River. To drive there, you have to go through Tennessee. [excited] Did you know that? Comment below! [long pause] [curious] Louisiana has a weird border. Louisiana's land east of the Mississippi has a wild past. It was part of Spanish West Florida. In 1810, it briefly became its own republic. [excited] Did you know that? Comment below!"
+  },
+  {
+   "series": "border",
+   "keys": [
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "MT"
+   ],
+   "text": "[curious] Maine has a weird border. Maine is the only state that borders just one other state. That state is New Hampshire. Everything else is ocean or Canada. [excited] Did you know that? Comment below! [long pause] [curious] Maryland has a weird border. At the town of Hancock, Maryland is less than 2 miles wide. Pennsylvania is just to the north. West Virginia is just to the south. [excited] Did you know that? Comment below! [long pause] [curious] Massachusetts has a weird border. Boston Corner used to be part of Massachusetts. It was so cut off by mountains that it became lawless. In 1855, Massachusetts handed it to New York. [excited] Did you know that? Comment below! [long pause] [curious] Michigan has a weird border. Michigan and Ohio nearly went to war over Toledo in 1835. Michigan lost the Toledo Strip. But it got the Upper Peninsula instead. [excited] Did you know that? Comment below! [long pause] [curious] Minnesota has a weird border. The northernmost point of the lower 48 states. It's cut off from the rest of Minnesota by a lake. To drive there, you have to go through Canada. [excited] Did you know that? Comment below! [long pause] [curious] Mississippi has a weird border. Mississippi's border follows the river's old path. When the river moved, some Mississippi land ended up on the other side. Davis Bend became an island, cut off by the river. [excited] Did you know that? Comment below! [long pause] [curious] Missouri has a weird border. Missouri's southeast corner dips into Arkansas. It's called the Bootheel. Legend says a planter named John Walker pushed to keep it in Missouri. [excited] Did you know that? Comment below! [long pause] [curious] Montana has a weird border. Yellowstone is mostly in Wyoming. But it spills over into Montana and Idaho. Its famous north entrance is in Montana. [excited] Did you know that? Comment below!"
+  },
+  {
+   "series": "border",
+   "keys": [
+    "NE",
+    "NV",
+    "NH",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "ND"
+   ],
+   "text": "[curious] Nebraska has a weird border. Nebraska would be a rectangle with a panhandle. But Colorado's corner takes a bite out of it. That notch gives Nebraska its odd shape. [excited] Did you know that? Comment below! [long pause] [curious] Nevada has a weird border. Nevada's eastern border moved east twice. In 1862 and again in 1866. Both times it took land from Utah. [excited] Did you know that? Comment below! [long pause] [curious] New Hampshire has a weird border. New Hampshire has the shortest ocean coast of any coastal state. It's only about 18 miles long. But it still has a port and beaches. [excited] Did you know that? Comment below! [long pause] [curious] New Jersey has a weird border. Most of Ellis Island is actually in New Jersey. Only the original island belongs to New York. The Supreme Court ruled on it in 1998. [excited] Did you know that? Comment below! [long pause] [curious] New Mexico has a weird border. New Mexico's border with Texas was supposed to be a straight meridian. But the survey drifted west. Texas ended up with a strip of extra land. [excited] Did you know that? Comment below! [long pause] [curious] New York has a weird border. Fishers Island is about 2 miles from Connecticut. But it belongs to New York. It's more than 100 miles from Manhattan. [excited] Did you know that? Comment below! [long pause] [curious] North Carolina has a weird border. In 1810, Georgia and North Carolina fought over a strip of land. It was called the Walton War. North Carolina won, and the line was fixed. [excited] Did you know that? Comment below! [long pause] [curious] North Dakota has a weird border. North Dakota's northern border is a straight line. It follows the 49th parallel. The International Peace Garden sits right on top of it. [excited] Did you know that? Comment below!"
+  },
+  {
+   "series": "border",
+   "keys": [
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "RI",
+    "SC",
+    "SD",
+    "TN"
+   ],
+   "text": "[curious] Ohio has a weird border. Ohio's southern border is the Ohio River. But Ohio doesn't own the river. Kentucky's line runs right up to Ohio's shore. [excited] Did you know that? Comment below! [long pause] [curious] Oklahoma has a weird border. Oklahoma's panhandle used to belong to no state at all. It was called No Man's Land. It finally joined Oklahoma Territory in 1890. [excited] Did you know that? Comment below! [long pause] [curious] Oregon has a weird border. Oregon's southern border is a dead straight line. It follows the 42nd parallel. It was set by a treaty with Spain in 1819. [excited] Did you know that? Comment below! [long pause] [curious] Pennsylvania has a weird border. Pennsylvania almost had no lake shore. In 1792, it bought the Erie Triangle. Now the city of Erie sits on Lake Erie. [excited] Did you know that? Comment below! [long pause] [curious] Rhode Island has a weird border. In 1862, Rhode Island and Massachusetts traded land. Rhode Island got East Providence and part of Pawtucket. Massachusetts got Fall River. [excited] Did you know that? Comment below! [long pause] [curious] South Carolina has a weird border. The border with North Carolina was first marked in the 1700s. In 2017, a new survey fixed the old mistakes. Some homes switched states overnight. [excited] Did you know that? Comment below! [long pause] [curious] South Dakota has a weird border. The geographic center of all 50 states is in South Dakota. It's in the prairie north of Belle Fourche. A marker stands nearby in town. [excited] Did you know that? Comment below! [long pause] [curious] Tennessee has a weird border. Tennessee borders eight other states. That's tied with Missouri for the most. You can drive out of Tennessee in eight directions. [excited] Did you know that? Comment below!"
+  },
+  {
+   "series": "border",
+   "keys": [
+    "TX",
+    "UT",
+    "VT",
+    "VA",
+    "WA",
+    "WV",
+    "WI",
+    "WY"
+   ],
+   "text": "[curious] Texas has a weird border. The top of the Texas Panhandle is a perfect line. It's 36 degrees, 30 minutes north. That's the old line from the Missouri Compromise. [excited] Did you know that? Comment below! [long pause] [curious] Utah has a weird border. Utah would be a rectangle. But Wyoming takes a bite out of its northeast corner. That gives Utah its famous notch. [excited] Did you know that? Comment below! [long pause] [curious] Vermont has a weird border. Vermont's eastern border is the Connecticut River. But Vermont doesn't own the river. New Hampshire's line runs up to Vermont's bank. [excited] Did you know that? Comment below! [long pause] [curious] Virginia has a weird border. Virginia's far western tip is a narrow point. It meets Kentucky and Tennessee at Cumberland Gap. Pioneers crossed into the West right here. [excited] Did you know that? Comment below! [long pause] [curious] Washington has a weird border. Point Roberts is part of Washington. But it's cut off by Canada. By land, you can only get there by crossing the border. [excited] Did you know that? Comment below! [long pause] [curious] West Virginia has a weird border. West Virginia's Northern Panhandle is a skinny strip. In places it's only about 5 miles wide. Ohio and Pennsylvania squeeze it from both sides. [excited] Did you know that? Comment below! [long pause] [curious] Wisconsin has a weird border. The Upper Peninsula is attached to Wisconsin. But it belongs to Michigan. Wisconsin's border zigzags through lakes and rivers to make it work. [excited] Did you know that? Comment below! [long pause] [curious] Wyoming has a weird border. Wyoming looks like a perfect rectangle. But its borders follow lines on a curved Earth. So it's actually a bit wider at the bottom than the top. [excited] Did you know that? Comment below!"
+  },
+  {
+   "series": "county",
+   "keys": [
+    "AL",
+    "AZ",
+    "AR",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "FL"
+   ],
+   "text": "[excited] Baldwin County, Alabama, in fifteen seconds! Alabama's biggest county. It's bigger than Rhode Island. Home to the beaches of Gulf Shores. Is this your county? Comment below! [long pause] [excited] Coconino County, Arizona, in fifteen seconds! Home of the Grand Canyon. It's bigger than nine whole states. Flagstaff is its county seat. Is this your county? Comment below! [long pause] [excited] Pulaski County, Arkansas, in fifteen seconds! Home of Little Rock, the capital. The most populous county in Arkansas. Named for Revolutionary War hero Casimir Pulaski. Is this your county? Comment below! [long pause] [excited] San Bernardino County, California, in fifteen seconds! The biggest county in the lower 48. It's bigger than nine whole states. Home to Joshua Tree and the Mojave. Is this your county? Comment below! [long pause] [excited] San Juan County, Colorado, in fifteen seconds! The highest county in America, on average. Its only town is Silverton. Fewer than a thousand people live here. Is this your county? Comment below! [long pause] [excited] Litchfield County, Connecticut, in fifteen seconds! Connecticut's biggest county. Home to the state's highest point. Fun fact: Connecticut got rid of county governments in 1960. Is this your county? Comment below! [long pause] [excited] Sussex County, Delaware, in fifteen seconds! Delaware's southern county. Delaware has only three counties, the fewest of any state. Home to Rehoboth Beach. Is this your county? Comment below! [long pause] [excited] Monroe County, Florida, in fifteen seconds! Home of the Florida Keys. Key West is the southernmost city in the lower 48. Most of its land is Everglades. Is this your county? Comment below!"
+  },
+  {
+   "series": "county",
+   "keys": [
+    "GA",
+    "ID",
+    "IL",
+    "IN",
+    "IA",
+    "KS",
+    "KY",
+    "LA"
+   ],
+   "text": "[excited] Chatham County, Georgia, in fifteen seconds! Home of Savannah, founded in 1733. Georgia's first city. Georgia has 159 counties, the second most of any state. Is this your county? Comment below! [long pause] [excited] Idaho County, Idaho, in fifteen seconds! Yes, a county named Idaho, in Idaho. It's Idaho's biggest county. It runs from Oregon all the way to Montana. Is this your county? Comment below! [long pause] [excited] Cook County, Illinois, in fifteen seconds! Home of Chicago. About five million people live here. The second most populous county in America. Is this your county? Comment below! [long pause] [excited] Marion County, Indiana, in fifteen seconds! Home of Indianapolis. The Indy 500 is raced here. The city and county merged in 1970. Is this your county? Comment below! [long pause] [excited] Polk County, Iowa, in fifteen seconds! Home of Des Moines, the capital. The most populous county in Iowa. Iowa has 99 counties. Is this your county? Comment below! [long pause] [excited] Wyandotte County, Kansas, in fifteen seconds! The smallest county in Kansas. Home to Kansas City, Kansas. Named for the Wyandot Nation. Is this your county? Comment below! [long pause] [excited] Jefferson County, Kentucky, in fifteen seconds! Home of Louisville. The Kentucky Derby runs here every May. Kentucky has 120 counties. Is this your county? Comment below! [long pause] [excited] Orleans Parish, Louisiana, in fifteen seconds! Louisiana has parishes, not counties. Orleans Parish is New Orleans. It's the birthplace of jazz. Is this your county? Comment below!"
+  },
+  {
+   "series": "county",
+   "keys": [
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "MT"
+   ],
+   "text": "[excited] Aroostook County, Maine, in fifteen seconds! The biggest county east of the Mississippi. It's bigger than Connecticut. Famous for its potatoes. Is this your county? Comment below! [long pause] [excited] Garrett County, Maryland, in fifteen seconds! Maryland's westernmost county. Home to Deep Creek Lake. The snowiest county in Maryland. Is this your county? Comment below! [long pause] [excited] Nantucket County, Massachusetts, in fifteen seconds! A county that's an island. Once the whaling capital of the world. The smallest county in Massachusetts by land. Is this your county? Comment below! [long pause] [excited] Keweenaw County, Michigan, in fifteen seconds! Michigan's northernmost county. The heart of Copper Country. It gets some of the most snow in the Midwest. Is this your county? Comment below! [long pause] [excited] Lake of the Woods County, Minnesota, in fifteen seconds! Home of the Northwest Angle. The northernmost county in the lower 48. To drive to part of it, you go through Canada. Is this your county? Comment below! [long pause] [excited] Hinds County, Mississippi, in fifteen seconds! Home of Jackson, the capital. The most populous county in Mississippi. It has two county seats. Is this your county? Comment below! [long pause] [excited] St. Louis County, Missouri, in fifteen seconds! The most populous county in Missouri. But the city of St. Louis isn't in it. The city split off in 1876. Is this your county? Comment below! [long pause] [excited] Beaverhead County, Montana, in fifteen seconds! Montana's biggest county. Named for a rock shaped like a beaver's head. Lewis and Clark used it as a landmark. Is this your county? Comment below!"
+  },
+  {
+   "series": "county",
+   "keys": [
+    "NE",
+    "NV",
+    "NH",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "ND"
+   ],
+   "text": "[excited] Arthur County, Nebraska, in fifteen seconds! One of the least populated counties in America. Only about 430 people live here. Its old courthouse was one of the smallest in the country. Is this your county? Comment below! [long pause] [excited] Clark County, Nevada, in fifteen seconds! Home of Las Vegas. About three of every four Nevadans live here. Hoover Dam sits on its edge. Is this your county? Comment below! [long pause] [excited] Coos County, New Hampshire, in fifteen seconds! New Hampshire's northernmost county. Home of Mount Washington. The highest peak in the Northeast. Is this your county? Comment below! [long pause] [excited] Bergen County, New Jersey, in fifteen seconds! The most populous county in New Jersey. It sits at the Jersey end of the George Washington Bridge. Home of MetLife Stadium. Is this your county? Comment below! [long pause] [excited] Los Alamos County, New Mexico, in fifteen seconds! The smallest county in New Mexico. Home of the lab that built the first atomic bomb. It was a secret city in World War Two. Is this your county? Comment below! [long pause] [excited] Kings County, New York, in fifteen seconds! Kings County is Brooklyn. About 2.7 million people live here. It would be one of the biggest cities in America on its own. Is this your county? Comment below! [long pause] [excited] Dare County, North Carolina, in fifteen seconds! Home of the Outer Banks. The Wright brothers first flew here in 1903. Named for Virginia Dare. Is this your county? Comment below! [long pause] [excited] Cass County, North Dakota, in fifteen seconds! Home of Fargo. The most populous county in North Dakota. It sits on the Red River. Is this your county? Comment below!"
+  },
+  {
+   "series": "county",
+   "keys": [
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "RI",
+    "SC",
+    "SD",
+    "TN"
+   ],
+   "text": "[excited] Cuyahoga County, Ohio, in fifteen seconds! Home of Cleveland. The Cuyahoga River famously caught fire in 1969. Home to the Rock and Roll Hall of Fame. Is this your county? Comment below! [long pause] [excited] Cimarron County, Oklahoma, in fifteen seconds! The only county in America that touches four states. Colorado, Kansas, New Mexico and Texas. Home of Black Mesa, Oklahoma's highest point. Is this your county? Comment below! [long pause] [excited] Harney County, Oregon, in fifteen seconds! Oregon's biggest county. Bigger than six whole states. Home of the Malheur Wildlife Refuge. Is this your county? Comment below! [long pause] [excited] Philadelphia County, Pennsylvania, in fifteen seconds! The city and the county are the same. The Declaration of Independence was signed here. Home of the Liberty Bell. Is this your county? Comment below! [long pause] [excited] Providence County, Rhode Island, in fifteen seconds! About six in ten Rhode Islanders live here. Home of the capital, Providence. Rhode Island has no county governments. Is this your county? Comment below! [long pause] [excited] Charleston County, South Carolina, in fifteen seconds! Charleston was founded in 1670. The Civil War began at Fort Sumter in its harbor. Home of rainbow row. Is this your county? Comment below! [long pause] [excited] Pennington County, South Dakota, in fifteen seconds! Home of Mount Rushmore. Home of Rapid City. Part of Badlands National Park is here. Is this your county? Comment below! [long pause] [excited] Sevier County, Tennessee, in fifteen seconds! Gateway to the Great Smoky Mountains. Dolly Parton grew up here. Home of Dollywood. Is this your county? Comment below!"
+  },
+  {
+   "series": "county",
+   "keys": [
+    "TX",
+    "UT",
+    "VT",
+    "VA",
+    "WA",
+    "WV",
+    "WI",
+    "WY"
+   ],
+   "text": "[excited] Loving County, Texas, in fifteen seconds! The least populated county in America. Only about 60 people live here. Texas has 254 counties, the most of any state. Is this your county? Comment below! [long pause] [excited] Grand County, Utah, in fifteen seconds! Home of Moab. Arches National Park is here. So is part of Canyonlands. Is this your county? Comment below! [long pause] [excited] Grand Isle County, Vermont, in fifteen seconds! A county made of islands in Lake Champlain. The smallest county in Vermont. You get there by bridges and causeways. Is this your county? Comment below! [long pause] [excited] Fairfax County, Virginia, in fifteen seconds! The most populous county in Virginia. George Washington's Mount Vernon is here. Over a million people live here. Is this your county? Comment below! [long pause] [excited] San Juan County, Washington, in fifteen seconds! A county made of islands. Orcas swim right past its shores. Washington's smallest county by land. Is this your county? Comment below! [long pause] [excited] Jefferson County, West Virginia, in fifteen seconds! West Virginia's easternmost county. Home of Harpers Ferry. John Brown made his raid here in 1859. Is this your county? Comment below! [long pause] [excited] Door County, Wisconsin, in fifteen seconds! The thumb of Wisconsin. Around 300 miles of shoreline. Famous for cherries and fish boils. Is this your county? Comment below! [long pause] [excited] Teton County, Wyoming, in fifteen seconds! Home of Jackson Hole. Grand Teton National Park is here. About 97 percent of it is public land. Is this your county? Comment below!"
+  },
+  {
+   "series": "names2",
+   "keys": [
+    "AL",
+    "AZ",
+    "AR",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "FL"
+   ],
+   "text": "[excited] Alabama has even more weird town names! Eclectic. Yes, a real town called Eclectic. Scratch Ankle. Legend says mosquitoes kept everyone scratching. Gnatville. Yes, Gnatville. Bring bug spray. And Lower Peach Tree. Named for peach trees by the river. Which one's your favorite? [long pause] [excited] Arizona has even more weird town names! Tombstone. Its founder was told he'd only find his tombstone. Show Low. Named after a card game: show low and win. Bumble Bee. Legend says settlers found a giant bee nest. And Skull Valley. Legend says skulls were found here. Which one's your favorite? [long pause] [excited] Arkansas has even more weird town names! Bald Knob. Named for a bare rocky hill nearby. Greasy Corner. Yes, that's really the name. Possum Grape. Named for a wild grape. And Hogeye. Legend says it's named for a fiddle tune. Which one's your favorite? [long pause] [excited] California has even more weird town names! Fiddletown. Legend says miners fiddled the days away. Eye-go. Its neighbor town is named Ono. Oh-no. Its neighbor town is named Igo. And Cool. Yes, the town is just called Cool. Which one's your favorite? [long pause] [excited] Colorado has even more weird town names! Parachute. Named for Parachute Creek. Dove Creek. The Pinto Bean Capital of the World. Cripple Creek. Legend says a cow broke its leg in the creek. And Rifle. Legend says a soldier left his rifle by the creek. Which one's your favorite? [long pause] [excited] Connecticut has even more weird town names! Yantic. Named for the Yantic River. Higganum. From a Native American place name. Uncasville. Named for the Mohegan leader Uncas. And Scotland. Yes, Scotland, Connecticut. Which one's your favorite? [long pause] [excited] Delaware has even more weird town names! Kitts Hummock. A tiny community on Delaware Bay. Lewis. Spelled Lewes, but said Lewis. Blades. Yes, a real town called Blades. And Bowers Beach. An old fishing village on the bay. Which one's your favorite? [long pause] [excited] Florida has even more weird town names! Niceville. Yes, it's really called Niceville. Panacea. Named for its healing springs. Fort Lonesome. A lonesome crossroads east of Tampa. And Weirsdale. Weird? No, Weirsdale. Which one's your favorite?"
+  },
+  {
+   "series": "names2",
+   "keys": [
+    "GA",
+    "ID",
+    "IL",
+    "IN",
+    "IA",
+    "KS",
+    "KY",
+    "LA"
+   ],
+   "text": "[excited] Georgia has even more weird town names! Enigma. Legend says nobody could agree on a name. Talking Rock. Named for a creek and its rock. Ty Ty. Yes, Ty Ty, said twice. And Cumming. Named for Colonel William Cumming. Which one's your favorite? [long pause] [excited] Idaho has even more weird town names! Tensed. DeSmet spelled backwards, with a typo. Headquarters. Once a logging company's headquarters. Bliss. Yes, a real town called Bliss. And Cocolalla. From a Native American word. Which one's your favorite? [long pause] [excited] Illinois has even more weird town names! Muddy. One of the smallest towns in Illinois. Equality. Yes, a real town called Equality. Romeoville. It was once Romeo, next to Juliet, now Joliet. And Cave-In-Rock. Named for a river cave that hid pirates. Which one's your favorite? [long pause] [excited] Indiana has even more weird town names! Luh-GO-tee. Named for an engineer named Lowe and a landowner named Gootee. French Lick. Named for a French trading post and a salt lick. Bippus. Yes, a real town called Bippus. And Toad Hop. Yes, Toad Hop is real. Which one's your favorite? [long pause] [excited] Iowa has even more weird town names! Gravity. Yes, Gravity, Iowa. Zwingle. Named for the reformer Zwingli. Correctionville. Named for a survey correction line. And Rake. A tiny town in Winnebago County. Which one's your favorite? [long pause] [excited] Kansas has even more weird town names! Admire. Named for founder Jacob Admire. Speed. Home to only a few dozen people. Ransom. Named for General Thomas Ransom. And Hope. Yes, Hope, Kansas. Which one's your favorite? [long pause] [excited] Kentucky has even more weird town names! Eighty Eight. Legend says named for 88 cents in a pocket. Ordinary. Yes, a real place called Ordinary. Dwarf. Legend says named for a short postmaster. And Possum Trot. Yes, Possum Trot is real. Which one's your favorite? [long pause] [excited] Louisiana has even more weird town names! Transylvania. Its water tower has a bat on it. Plain Dealing. Named for an old plantation. Grow-Tet. French for big head. And Bayou Goula. Named for the Bayougoula people. Which one's your favorite?"
+  },
+  {
+   "series": "names2",
+   "keys": [
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "MT"
+   ],
+   "text": "[excited] Maine has even more weird town names! Peru. Not the one in South America. Poland. Home of Poland Spring water. Denmark. Yes, Denmark, Maine. And Sweden. Maine has a whole map of the world. Which one's your favorite? [long pause] [excited] Maryland has even more weird town names! Bivalve. Named for its oysters. Port Tobacco. From the Native village of Potobac. Snow Hill. Named after a part of London. And Damascus. Named after the ancient city. Which one's your favorite? [long pause] [excited] Massachusetts has even more weird town names! Braintree. Named after an English town. Marblehead. Named for its rocky headland. Mashpee. Home of the Mashpee Wampanoag Tribe. And Hull. Yes, Hull, on Boston Harbor. Which one's your favorite? [long pause] [excited] Michigan has even more weird town names! Christmas. Yes, Christmas, Michigan. Nirvana. Yes, there's a Nirvana in Michigan. Frankenmuth. Known as Michigan's Little Bavaria. And Kalamazoo. From a Potawatomi word. Which one's your favorite? [long pause] [excited] Minnesota has even more weird town names! Funkley. One of the smallest towns in Minnesota. Fertile. Yes, Fertile, Minnesota. Ball Club. Named for a lake shaped like a lacrosse stick. And Welcome. Yes, Welcome, Minnesota. Which one's your favorite? [long pause] [excited] Mississippi has even more weird town names! Alligator. Yes, a real town called Alligator. Soso. It's spelled S-O-S-O. Panther Burn. Legend says a panther was burned out of a canebrake. And Increase. Yes, Increase, Mississippi. Which one's your favorite? [long pause] [excited] Missouri has even more weird town names! Frankenstein. Named for a man named Godfried Franckenstein. Bourbon. Legend says named for a barrel of bourbon. Romance. Yes, Romance, Missouri. And Novelty. Named for a novelty store. Which one's your favorite? [long pause] [excited] Montana has even more weird town names! Plentywood. Legend says a cowboy shouted there's plenty of wood. Big Timber. Named for the big cottonwoods on the river. Ekalaka. Named for a Lakota woman. And Lame Deer. Named for the Lakota leader Lame Deer. Which one's your favorite?"
+  },
+  {
+   "series": "names2",
+   "keys": [
+    "NE",
+    "NV",
+    "NH",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "ND"
+   ],
+   "text": "[excited] Nebraska has even more weird town names! Funk. Yes, a real town called Funk. Bee. Yes, Bee, Nebraska. Republican City. Named for the Republican River. And Magnet. Yes, Magnet, Nebraska. Which one's your favorite? [long pause] [excited] Nevada has even more weird town names! Jiggs. Named after a comic strip character. Winnemucca. Named for a Paiute chief. Bay-oh-wah-wee. From a Shoshone word. And Golconda. Named after a legendary diamond city. Which one's your favorite? [long pause] [excited] New Hampshire has even more weird town names! Freedom. Yes, Freedom, New Hampshire. Bath. Yes, Bath, New Hampshire. Errol. Named for an earl. And Canaan. Named after the Bible's promised land. Which one's your favorite? [long pause] [excited] New Jersey has even more weird town names! Buttzville. Named for the Buttz family. Peapack. From a Lenape word. Mantoloking. From a Lenape word. And Hackensack. From a Lenape place name. Which one's your favorite? [long pause] [excited] New Mexico has even more weird town names! Pep. Yes, a real place called Pep. Cuba. Yes, Cuba, New Mexico. Shiprock. Named for a rock that looks like a ship. And Lingo. Yes, Lingo, New Mexico. Which one's your favorite? [long pause] [excited] New York has even more weird town names! Tuxedo Park. The tuxedo was named after it. Accord. Yes, Accord, New York. Ovid. Named after the Roman poet. And Kay-roh. Yes, Cairo, New York. Which one's your favorite? [long pause] [excited] North Carolina has even more weird town names! Toast. Yes, a real town called Toast. Few-kway Vuh-ree-na. Two towns merged into one. Snow Camp. Legend says soldiers camped here in the snow. And Kill Devil Hills. Where the Wright brothers first flew. Which one's your favorite? [long pause] [excited] North Dakota has even more weird town names! Michigan. Yes, Michigan, North Dakota. Medora. Named for a marquis's wife. Bowbells. Named after the bells of London. And Mott. Yes, Mott, North Dakota. Which one's your favorite?"
+  },
+  {
+   "series": "names2",
+   "keys": [
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "RI",
+    "SC",
+    "SD",
+    "TN"
+   ],
+   "text": "[excited] Ohio has even more weird town names! Fly. Yes, a real place called Fly. Gratis. Legend says the land was given for free. Ai. It's spelled just A-I. And Rome. Yes, Rome, Ohio. Which one's your favorite? [long pause] [excited] Oklahoma has even more weird town names! Cookietown. Named for a store that gave out cookies. Loco. Yes, Loco, Oklahoma. Gotebo. Named for a Kiowa leader. And Slick. Named for oilman Tom Slick. Which one's your favorite? [long pause] [excited] Oregon has even more weird town names! Drain. Named for founder Charles Drain. Riddle. Named for the Riddle family. Sisters. Named for the Three Sisters peaks. And Shedd. Named for Captain Frank Shedd. Which one's your favorite? [long pause] [excited] Pennsylvania has even more weird town names! Mars. Yes, Mars, Pennsylvania. Jersey Shore. It's in central Pennsylvania. Slippery Rock. Named for a slick rock in the creek. And Hop Bottom. Named for wild hops in the valley. Which one's your favorite? [long pause] [excited] Rhode Island has even more weird town names! Kwon-uh-kun-tog. From a Narragansett word. Mis-kwah-mi-kut. From a Narragansett word. Pascoag. From a Native American word. And Chepachet. From a Native American word. Which one's your favorite? [long pause] [excited] South Carolina has even more weird town names! Coward. Yes, a real town called Coward. Fair Play. Legend says named for a fair fight. Society Hill. Named for an old literary society. And Silverstreet. Yes, Silverstreet, South Carolina. Which one's your favorite? [long pause] [excited] South Dakota has even more weird town names! Faith. Yes, Faith, South Dakota. Mud Butte. Yes, Mud Butte is real. Buffalo Gap. Named for a gap where buffalo crossed. And Bowdle. Yes, Bowdle, South Dakota. Which one's your favorite? [long pause] [excited] Tennessee has even more weird town names! Frog Jump. Yes, Frog Jump, Tennessee. Difficult. Legend says the name was difficult to pick. Finger. Yes, a real town called Finger. And Bell Buckle. Legend says a cow bell and buckle were carved in a tree. Which one's your favorite?"
+  },
+  {
+   "series": "names2",
+   "keys": [
+    "TX",
+    "UT",
+    "VT",
+    "VA",
+    "WA",
+    "WV",
+    "WI",
+    "WY"
+   ],
+   "text": "[excited] Texas has even more weird town names! Notrees. There really were no trees. Nada. Spanish for nothing. Muleshoe. Named for a ranch brand. And Happy. The Town Without a Frown. Which one's your favorite? [long pause] [excited] Utah has even more weird town names! Bountiful. Named after a city in the Book of Mormon. Eureka. Named for a silver strike. Loa. Named after Mauna Loa in Hawaii. And Hanksville. Named for founder Ebenezer Hanks. Which one's your favorite? [long pause] [excited] Vermont has even more weird town names! Jericho. Named after the city in the Bible. Athens. Yes, Athens, Vermont. Bread Loaf. Named for a mountain shaped like a loaf. And Wells River. Named for a man named Wells. Which one's your favorite? [long pause] [excited] Virginia has even more weird town names! Lively. Yes, Lively, Virginia. Goochland. Named for Governor William Gooch. Spout Spring. Named for a spring with a spout. And Isle of Wight. It's not an island. Which one's your favorite? [long pause] [excited] Washington has even more weird town names! Index. Named for a peak shaped like a finger. Startup. Named for a man named Startup. Forks. Named for where three rivers meet. And Electric City. Named for the Grand Coulee Dam. Which one's your favorite? [long pause] [excited] West Virginia has even more weird town names! War. Named for War Creek. Pie. Yes, Pie, West Virginia. Burnt House. Named for a house that burned. And Cucumber. Yes, Cucumber, West Virginia. Which one's your favorite? [long pause] [excited] Wisconsin has even more weird town names! Oh-CON-uh-muh-wock. From a Potawatomi word. Black Earth. Named for its dark soil. Ixonia. Legend says letters were drawn from a hat. And Fence. Yes, Fence, Wisconsin. Which one's your favorite? [long pause] [excited] Wyoming has even more weird town names! Story. Yes, Story, Wyoming. Spotted Horse. Named for a Native American leader. Muddy Gap. Named for a muddy pass. And Bosler. Yes, Bosler, Wyoming. Which one's your favorite?"
+  },
+  {
+   "series": "fo2",
+   "keys": [
+    "AL-GA",
+    "CO-WY",
+    "DE-NJ",
+    "GA-SC",
+    "IA-MN"
+   ],
+   "text": "[excited] Alabama versus Georgia! Highest peak: Cheaha Mountain, 2,413 feet, versus Brasstown Bald, 4,784 feet. Point, Georgia! Average elevation: 500 feet versus 600 feet. Point, Georgia! Total area: 52,420 square miles versus 59,425 square miles. Point, Georgia! Counties: 67 versus 159. Point, Georgia! Statehood: 1819 versus 1788. Point, Georgia! Final score: Alabama zero, Georgia five. Georgia takes it! [curious] Bonus round: Gulf Shores or Savannah? You decide. Comment below! [long pause] [excited] Colorado versus Wyoming! Highest peak: Mount Elbert, 14,440 feet, versus Gannett Peak, 13,809 feet. Point, Colorado! Average elevation: 6,800 feet versus 6,700 feet. Point, Colorado! Total area: 104,094 square miles versus 97,813 square miles. Point, Colorado! Counties: 64 versus 23. Point, Colorado! National parks: 4 versus 2. Point, Colorado! Final score: Colorado five, Wyoming zero. Colorado takes it! [curious] Bonus round: Rocky Mountain or Yellowstone? You decide. Comment below! [long pause] [excited] Delaware versus New Jersey! Highest peak: Ebright Azimuth, 448 feet, versus High Point, 1,803 feet. Point, New Jersey! Average elevation: 60 feet versus 250 feet. Point, New Jersey! Total area: 2,489 square miles versus 8,723 square miles. Point, New Jersey! Counties: 3 versus 21. Point, New Jersey! Population: 990,000 versus 9.3 million. Point, New Jersey! Final score: Delaware zero, New Jersey five. New Jersey takes it! [curious] Bonus round: Rehoboth Beach or the Jersey Shore? You decide. Comment below! [long pause] [excited] Georgia versus South Carolina! Highest peak: Brasstown Bald, 4,784 feet, versus Sassafras Mountain, 3,560 feet. Point, Georgia! Average elevation: 600 feet versus 350 feet. Point, Georgia! Total area: 59,425 square miles versus 32,020 square miles. Point, Georgia! Counties: 159 versus 46. Point, Georgia! National parks: 0 versus 1. Point, South Carolina! Final score: Georgia four, South Carolina one. Georgia takes it! [curious] Bonus round: Savannah or Charleston? You decide. Comment below! [long pause] [excited] Iowa versus Minnesota! Highest peak: Hawkeye Point, 1,670 feet, versus Eagle Mountain, 2,301 feet. Point, Minnesota! Average elevation: 1,100 feet versus 1,200 feet. Point, Minnesota! Total area: 56,273 square miles versus 86,936 square miles. Point, Minnesota! Counties: 99 versus 87. Point, Iowa! National parks: 0 versus 1. Point, Minnesota! Final score: Iowa one, Minnesota four. Minnesota takes it! [curious] Bonus round: the Field of Dreams or the Boundary Waters? You decide. Comment below!"
+  },
+  {
+   "series": "fo2",
+   "keys": [
+    "IL-WI",
+    "KS-CO",
+    "KY-IN",
+    "MI-OH",
+    "MO-AR"
+   ],
+   "text": "[excited] Illinois versus Wisconsin! Highest peak: Charles Mound, 1,235 feet, versus Timms Hill, 1,951 feet. Point, Wisconsin! Average elevation: 600 feet versus 1,050 feet. Point, Wisconsin! Total area: 57,914 square miles versus 65,496 square miles. Point, Wisconsin! Counties: 102 versus 72. Point, Illinois! Statehood: 1818 versus 1848. Point, Illinois! Final score: Illinois two, Wisconsin three. Wisconsin takes it! [curious] Bonus round: Chicago deep dish or Wisconsin cheese curds? You decide. Comment below! [long pause] [excited] Kansas versus Colorado! Highest peak: Mount Sunflower, 4,039 feet, versus Mount Elbert, 14,440 feet. Point, Colorado! Average elevation: 2,000 feet versus 6,800 feet. Point, Colorado! Total area: 82,278 square miles versus 104,094 square miles. Point, Colorado! Counties: 105 versus 64. Point, Kansas! National parks: 0 versus 4. Point, Colorado! Final score: Kansas one, Colorado four. Colorado takes it! [curious] Bonus round: Monument Rocks or Garden of the Gods? You decide. Comment below! [long pause] [excited] Kentucky versus Indiana! Highest peak: Black Mountain, 4,139 feet, versus Hoosier Hill, 1,257 feet. Point, Kentucky! Average elevation: 750 feet versus 700 feet. Point, Kentucky! Total area: 40,408 square miles versus 36,420 square miles. Point, Kentucky! Counties: 120 versus 92. Point, Kentucky! Statehood: 1792 versus 1816. Point, Kentucky! Final score: Kentucky five, Indiana zero. Kentucky takes it! [curious] Bonus round: Mammoth Cave or the Indiana Dunes? You decide. Comment below! [long pause] [excited] Michigan versus Ohio! Highest peak: Mount Arvon, 1,979 feet, versus Campbell Hill, 1,549 feet. Point, Michigan! Average elevation: 900 feet versus 850 feet. Point, Michigan! Total area: 96,714 square miles versus 44,826 square miles. Point, Michigan! Counties: 83 versus 88. Point, Ohio! Statehood: 1837 versus 1803. Point, Ohio! Final score: Michigan three, Ohio two. Michigan takes it! [curious] Bonus round: Sleeping Bear Dunes or Cuyahoga Valley? You decide. Comment below! [long pause] [excited] Missouri versus Arkansas! Highest peak: Taum Sauk Mountain, 1,772 feet, versus Mount Magazine, 2,753 feet. Point, Arkansas! Average elevation: 800 feet versus 650 feet. Point, Missouri! Total area: 69,707 square miles versus 53,179 square miles. Point, Missouri! Counties: 114 versus 75. Point, Missouri! Statehood: 1821 versus 1836. Point, Missouri! Final score: Missouri four, Arkansas one. Missouri takes it! [curious] Bonus round: the Gateway Arch or Hot Springs? You decide. Comment below!"
+  },
+  {
+   "series": "fo2",
+   "keys": [
+    "MS-LA",
+    "MT-ND",
+    "NE-SD",
+    "NH-MA",
+    "NV-ID"
+   ],
+   "text": "[excited] Mississippi versus Louisiana! Highest peak: Woodall Mountain, 806 feet, versus Driskill Mountain, 535 feet. Point, Mississippi! Average elevation: 300 feet versus 100 feet. Point, Mississippi! Total area: 48,432 square miles versus 52,378 square miles. Point, Louisiana! Counties: 82 versus 64. Point, Mississippi! Statehood: 1817 versus 1812. Point, Louisiana! Final score: Mississippi three, Louisiana two. Mississippi takes it! [curious] Bonus round: Delta blues or New Orleans jazz? You decide. Comment below! [long pause] [excited] Montana versus North Dakota! Highest peak: Granite Peak, 12,807 feet, versus White Butte, 3,506 feet. Point, Montana! Average elevation: 3,400 feet versus 1,900 feet. Point, Montana! Total area: 147,040 square miles versus 70,698 square miles. Point, Montana! Counties: 56 versus 53. Point, Montana! National parks: 2 versus 1. Point, Montana! Final score: Montana five, North Dakota zero. Montana takes it! [curious] Bonus round: Glacier or Theodore Roosevelt? You decide. Comment below! [long pause] [excited] Nebraska versus South Dakota! Highest peak: Panorama Point, 5,429 feet, versus Black Elk Peak, 7,242 feet. Point, South Dakota! Average elevation: 2,600 feet versus 2,200 feet. Point, Nebraska! Total area: 77,348 square miles versus 77,116 square miles. Point, Nebraska! Counties: 93 versus 66. Point, Nebraska! National parks: 0 versus 2. Point, South Dakota! Final score: Nebraska three, South Dakota two. Nebraska takes it! [curious] Bonus round: Chimney Rock or Mount Rushmore? You decide. Comment below! [long pause] [excited] New Hampshire versus Massachusetts! Highest peak: Mount Washington, 6,288 feet, versus Mount Greylock, 3,489 feet. Point, New Hampshire! Average elevation: 1,000 feet versus 500 feet. Point, New Hampshire! Total area: 9,349 square miles versus 10,554 square miles. Point, Massachusetts! Counties: 10 versus 14. Point, Massachusetts! Population: 1.4 million versus 7.0 million. Point, Massachusetts! Final score: New Hampshire two, Massachusetts three. Massachusetts takes it! [curious] Bonus round: the White Mountains or Cape Cod? You decide. Comment below! [long pause] [excited] Nevada versus Idaho! Highest peak: Boundary Peak, 13,147 feet, versus Borah Peak, 12,662 feet. Point, Nevada! Average elevation: 5,500 feet versus 5,000 feet. Point, Nevada! Total area: 110,572 square miles versus 83,569 square miles. Point, Nevada! Counties: 16 versus 44. Point, Idaho! Statehood: 1864 versus 1890. Point, Nevada! Final score: Nevada four, Idaho one. Nevada takes it! [curious] Bonus round: Great Basin or Craters of the Moon? You decide. Comment below!"
+  },
+  {
+   "series": "fo2",
+   "keys": [
+    "NY-VT",
+    "OK-KS",
+    "OR-CA",
+    "TN-NC",
+    "TX-NM"
+   ],
+   "text": "[excited] New York versus Vermont! Highest peak: Mount Marcy, 5,344 feet, versus Mount Mansfield, 4,393 feet. Point, New York! Total area: 54,555 square miles versus 9,616 square miles. Point, New York! Counties: 62 versus 14. Point, New York! Statehood: 1788 versus 1791. Point, New York! Population: 20.2 million versus 643,000. Point, New York! Final score: New York five, Vermont zero. New York takes it! [curious] Bonus round: the Adirondacks or the Green Mountains? You decide. Comment below! [long pause] [excited] Oklahoma versus Kansas! Highest peak: Black Mesa, 4,973 feet, versus Mount Sunflower, 4,039 feet. Point, Oklahoma! Average elevation: 1,300 feet versus 2,000 feet. Point, Kansas! Total area: 69,899 square miles versus 82,278 square miles. Point, Kansas! Counties: 77 versus 105. Point, Kansas! Statehood: 1907 versus 1861. Point, Kansas! Final score: Oklahoma one, Kansas four. Kansas takes it! [curious] Bonus round: Black Mesa or the Flint Hills? You decide. Comment below! [long pause] [excited] Oregon versus California! Highest peak: Mount Hood, 11,249 feet, versus Mount Whitney, 14,505 feet. Point, California! Average elevation: 3,300 feet versus 2,900 feet. Point, Oregon! Total area: 98,379 square miles versus 163,695 square miles. Point, California! Counties: 36 versus 58. Point, California! National parks: 1 versus 9. Point, California! Final score: Oregon one, California four. California takes it! [curious] Bonus round: Crater Lake or Yosemite? You decide. Comment below! [long pause] [excited] Tennessee versus North Carolina! Highest peak: Clingmans Dome, 6,643 feet, versus Mount Mitchell, 6,684 feet. Point, North Carolina! Average elevation: 900 feet versus 700 feet. Point, Tennessee! Total area: 42,144 square miles versus 53,819 square miles. Point, North Carolina! Counties: 95 versus 100. Point, North Carolina! Statehood: 1796 versus 1789. Point, North Carolina! Final score: Tennessee one, North Carolina four. North Carolina takes it! [curious] Bonus round: the Smokies or the Blue Ridge Parkway? You decide. Comment below! [long pause] [excited] Texas versus New Mexico! Highest peak: Guadalupe Peak, 8,751 feet, versus Wheeler Peak, 13,161 feet. Point, New Mexico! Average elevation: 1,700 feet versus 5,700 feet. Point, New Mexico! Total area: 268,596 square miles versus 121,590 square miles. Point, Texas! Counties: 254 versus 33. Point, Texas! Statehood: 1845 versus 1912. Point, Texas! Final score: Texas three, New Mexico two. Texas takes it! [curious] Bonus round: Big Bend or White Sands? You decide. Comment below!"
+  },
+  {
+   "series": "fo2",
+   "keys": [
+    "UT-AZ",
+    "VA-MD",
+    "WA-ID",
+    "WV-PA"
+   ],
+   "text": "[excited] Utah versus Arizona! Highest peak: Kings Peak, 13,528 feet, versus Humphreys Peak, 12,633 feet. Point, Utah! Average elevation: 6,100 feet versus 4,100 feet. Point, Utah! Total area: 84,897 square miles versus 113,990 square miles. Point, Arizona! Counties: 29 versus 15. Point, Utah! National parks: 5 versus 3. Point, Utah! Final score: Utah four, Arizona one. Utah takes it! [curious] Bonus round: Arches or the Grand Canyon? You decide. Comment below! [long pause] [excited] Virginia versus Maryland! Highest peak: Mount Rogers, 5,729 feet, versus Hoye-Crest, 3,360 feet. Point, Virginia! Average elevation: 950 feet versus 350 feet. Point, Virginia! Total area: 42,775 square miles versus 12,406 square miles. Point, Virginia! Counties: 95 versus 23. Point, Virginia! National parks: 1 versus 0. Point, Virginia! Final score: Virginia five, Maryland zero. Virginia takes it! [curious] Bonus round: Shenandoah or Chesapeake crabs? You decide. Comment below! [long pause] [excited] Washington versus Idaho! Highest peak: Mount Rainier, 14,411 feet, versus Borah Peak, 12,662 feet. Point, Washington! Average elevation: 1,700 feet versus 5,000 feet. Point, Idaho! Total area: 71,298 square miles versus 83,569 square miles. Point, Idaho! Counties: 39 versus 44. Point, Idaho! National parks: 3 versus 1. Point, Washington! Final score: Washington two, Idaho three. Idaho takes it! [curious] Bonus round: Mount Rainier or Sun Valley? You decide. Comment below! [long pause] [excited] West Virginia versus Pennsylvania! Highest peak: Spruce Knob, 4,863 feet, versus Mount Davis, 3,213 feet. Point, West Virginia! Average elevation: 1,500 feet versus 1,100 feet. Point, West Virginia! Total area: 24,230 square miles versus 46,054 square miles. Point, Pennsylvania! Counties: 55 versus 67. Point, Pennsylvania! National parks: 1 versus 0. Point, West Virginia! Final score: West Virginia three, Pennsylvania two. West Virginia takes it! [curious] Bonus round: New River Gorge or Gettysburg? You decide. Comment below!"
+  }
+ ]
+}

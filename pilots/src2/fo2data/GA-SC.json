@@ -1,0 +1,101 @@
+{
+ "pair": "GA-SC",
+ "a": "GA",
+ "b": "SC",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Georgia",
+ "b_name": "South Carolina",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Brasstown Bald",
+    4784,
+    "4,784 ft"
+   ],
+   "b": [
+    "Sassafras Mountain",
+    3560,
+    "3,560 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    600,
+    "600 ft"
+   ],
+   "b": [
+    "above sea level",
+    350,
+    "350 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    59425,
+    "59,425 sq mi"
+   ],
+   "b": [
+    "land and water",
+    32020,
+    "32,020 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    159,
+    "159"
+   ],
+   "b": [
+    "counties",
+    46,
+    "46"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    0,
+    "0"
+   ],
+   "b": [
+    "",
+    1,
+    "1"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Savannah",
+   "",
+   ""
+  ],
+  "b": [
+   "Charleston",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

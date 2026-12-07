@@ -1,0 +1,101 @@
+{
+ "pair": "AL-GA",
+ "a": "AL",
+ "b": "GA",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Alabama",
+ "b_name": "Georgia",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Cheaha Mountain",
+    2413,
+    "2,413 ft"
+   ],
+   "b": [
+    "Brasstown Bald",
+    4784,
+    "4,784 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    500,
+    "500 ft"
+   ],
+   "b": [
+    "above sea level",
+    600,
+    "600 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    52420,
+    "52,420 sq mi"
+   ],
+   "b": [
+    "land and water",
+    59425,
+    "59,425 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    67,
+    "67"
+   ],
+   "b": [
+    "counties",
+    159,
+    "159"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1819,
+    "1819"
+   ],
+   "b": [
+    "older wins",
+    1788,
+    "1788"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Gulf Shores",
+   "",
+   ""
+  ],
+  "b": [
+   "Savannah",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

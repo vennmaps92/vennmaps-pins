@@ -1,0 +1,530 @@
+{
+ "AL-GA": {
+  "parts": [
+   "[excited] Alabama versus Georgia!",
+   "Highest peak: Cheaha Mountain, 2,413 feet, versus Brasstown Bald, 4,784 feet.",
+   "Point, Georgia!",
+   "Average elevation: 500 feet versus 600 feet.",
+   "Point, Georgia!",
+   "Total area: 52,420 square miles versus 59,425 square miles.",
+   "Point, Georgia!",
+   "Counties: 67 versus 159.",
+   "Point, Georgia!",
+   "Statehood: 1819 versus 1788.",
+   "Point, Georgia!",
+   "Final score: Alabama zero, Georgia five. Georgia takes it!",
+   "[curious] Bonus round: Gulf Shores or Savannah? You decide. Comment below!"
+  ],
+  "script": "[excited] Alabama versus Georgia! Highest peak: Cheaha Mountain, 2,413 feet, versus Brasstown Bald, 4,784 feet. Point, Georgia! Average elevation: 500 feet versus 600 feet. Point, Georgia! Total area: 52,420 square miles versus 59,425 square miles. Point, Georgia! Counties: 67 versus 159. Point, Georgia! Statehood: 1819 versus 1788. Point, Georgia! Final score: Alabama zero, Georgia five. Georgia takes it! [curious] Bonus round: Gulf Shores or Savannah? You decide. Comment below!",
+  "score": [
+   0,
+   5
+  ]
+ },
+ "CO-WY": {
+  "parts": [
+   "[excited] Colorado versus Wyoming!",
+   "Highest peak: Mount Elbert, 14,440 feet, versus Gannett Peak, 13,809 feet.",
+   "Point, Colorado!",
+   "Average elevation: 6,800 feet versus 6,700 feet.",
+   "Point, Colorado!",
+   "Total area: 104,094 square miles versus 97,813 square miles.",
+   "Point, Colorado!",
+   "Counties: 64 versus 23.",
+   "Point, Colorado!",
+   "National parks: 4 versus 2.",
+   "Point, Colorado!",
+   "Final score: Colorado five, Wyoming zero. Colorado takes it!",
+   "[curious] Bonus round: Rocky Mountain or Yellowstone? You decide. Comment below!"
+  ],
+  "script": "[excited] Colorado versus Wyoming! Highest peak: Mount Elbert, 14,440 feet, versus Gannett Peak, 13,809 feet. Point, Colorado! Average elevation: 6,800 feet versus 6,700 feet. Point, Colorado! Total area: 104,094 square miles versus 97,813 square miles. Point, Colorado! Counties: 64 versus 23. Point, Colorado! National parks: 4 versus 2. Point, Colorado! Final score: Colorado five, Wyoming zero. Colorado takes it! [curious] Bonus round: Rocky Mountain or Yellowstone? You decide. Comment below!",
+  "score": [
+   5,
+   0
+  ]
+ },
+ "DE-NJ": {
+  "parts": [
+   "[excited] Delaware versus New Jersey!",
+   "Highest peak: Ebright Azimuth, 448 feet, versus High Point, 1,803 feet.",
+   "Point, New Jersey!",
+   "Average elevation: 60 feet versus 250 feet.",
+   "Point, New Jersey!",
+   "Total area: 2,489 square miles versus 8,723 square miles.",
+   "Point, New Jersey!",
+   "Counties: 3 versus 21.",
+   "Point, New Jersey!",
+   "Population: 990,000 versus 9.3 million.",
+   "Point, New Jersey!",
+   "Final score: Delaware zero, New Jersey five. New Jersey takes it!",
+   "[curious] Bonus round: Rehoboth Beach or the Jersey Shore? You decide. Comment below!"
+  ],
+  "script": "[excited] Delaware versus New Jersey! Highest peak: Ebright Azimuth, 448 feet, versus High Point, 1,803 feet. Point, New Jersey! Average elevation: 60 feet versus 250 feet. Point, New Jersey! Total area: 2,489 square miles versus 8,723 square miles. Point, New Jersey! Counties: 3 versus 21. Point, New Jersey! Population: 990,000 versus 9.3 million. Point, New Jersey! Final score: Delaware zero, New Jersey five. New Jersey takes it! [curious] Bonus round: Rehoboth Beach or the Jersey Shore? You decide. Comment below!",
+  "score": [
+   0,
+   5
+  ]
+ },
+ "GA-SC": {
+  "parts": [
+   "[excited] Georgia versus South Carolina!",
+   "Highest peak: Brasstown Bald, 4,784 feet, versus Sassafras Mountain, 3,560 feet.",
+   "Point, Georgia!",
+   "Average elevation: 600 feet versus 350 feet.",
+   "Point, Georgia!",
+   "Total area: 59,425 square miles versus 32,020 square miles.",
+   "Point, Georgia!",
+   "Counties: 159 versus 46.",
+   "Point, Georgia!",
+   "National parks: 0 versus 1.",
+   "Point, South Carolina!",
+   "Final score: Georgia four, South Carolina one. Georgia takes it!",
+   "[curious] Bonus round: Savannah or Charleston? You decide. Comment below!"
+  ],
+  "script": "[excited] Georgia versus South Carolina! Highest peak: Brasstown Bald, 4,784 feet, versus Sassafras Mountain, 3,560 feet. Point, Georgia! Average elevation: 600 feet versus 350 feet. Point, Georgia! Total area: 59,425 square miles versus 32,020 square miles. Point, Georgia! Counties: 159 versus 46. Point, Georgia! National parks: 0 versus 1. Point, South Carolina! Final score: Georgia four, South Carolina one. Georgia takes it! [curious] Bonus round: Savannah or Charleston? You decide. Comment below!",
+  "score": [
+   4,
+   1
+  ]
+ },
+ "IA-MN": {
+  "parts": [
+   "[excited] Iowa versus Minnesota!",
+   "Highest peak: Hawkeye Point, 1,670 feet, versus Eagle Mountain, 2,301 feet.",
+   "Point, Minnesota!",
+   "Average elevation: 1,100 feet versus 1,200 feet.",
+   "Point, Minnesota!",
+   "Total area: 56,273 square miles versus 86,936 square miles.",
+   "Point, Minnesota!",
+   "Counties: 99 versus 87.",
+   "Point, Iowa!",
+   "National parks: 0 versus 1.",
+   "Point, Minnesota!",
+   "Final score: Iowa one, Minnesota four. Minnesota takes it!",
+   "[curious] Bonus round: the Field of Dreams or the Boundary Waters? You decide. Comment below!"
+  ],
+  "script": "[excited] Iowa versus Minnesota! Highest peak: Hawkeye Point, 1,670 feet, versus Eagle Mountain, 2,301 feet. Point, Minnesota! Average elevation: 1,100 feet versus 1,200 feet. Point, Minnesota! Total area: 56,273 square miles versus 86,936 square miles. Point, Minnesota! Counties: 99 versus 87. Point, Iowa! National parks: 0 versus 1. Point, Minnesota! Final score: Iowa one, Minnesota four. Minnesota takes it! [curious] Bonus round: the Field of Dreams or the Boundary Waters? You decide. Comment below!",
+  "score": [
+   1,
+   4
+  ]
+ },
+ "IL-WI": {
+  "parts": [
+   "[excited] Illinois versus Wisconsin!",
+   "Highest peak: Charles Mound, 1,235 feet, versus Timms Hill, 1,951 feet.",
+   "Point, Wisconsin!",
+   "Average elevation: 600 feet versus 1,050 feet.",
+   "Point, Wisconsin!",
+   "Total area: 57,914 square miles versus 65,496 square miles.",
+   "Point, Wisconsin!",
+   "Counties: 102 versus 72.",
+   "Point, Illinois!",
+   "Statehood: 1818 versus 1848.",
+   "Point, Illinois!",
+   "Final score: Illinois two, Wisconsin three. Wisconsin takes it!",
+   "[curious] Bonus round: Chicago deep dish or Wisconsin cheese curds? You decide. Comment below!"
+  ],
+  "script": "[excited] Illinois versus Wisconsin! Highest peak: Charles Mound, 1,235 feet, versus Timms Hill, 1,951 feet. Point, Wisconsin! Average elevation: 600 feet versus 1,050 feet. Point, Wisconsin! Total area: 57,914 square miles versus 65,496 square miles. Point, Wisconsin! Counties: 102 versus 72. Point, Illinois! Statehood: 1818 versus 1848. Point, Illinois! Final score: Illinois two, Wisconsin three. Wisconsin takes it! [curious] Bonus round: Chicago deep dish or Wisconsin cheese curds? You decide. Comment below!",
+  "score": [
+   2,
+   3
+  ]
+ },
+ "KS-CO": {
+  "parts": [
+   "[excited] Kansas versus Colorado!",
+   "Highest peak: Mount Sunflower, 4,039 feet, versus Mount Elbert, 14,440 feet.",
+   "Point, Colorado!",
+   "Average elevation: 2,000 feet versus 6,800 feet.",
+   "Point, Colorado!",
+   "Total area: 82,278 square miles versus 104,094 square miles.",
+   "Point, Colorado!",
+   "Counties: 105 versus 64.",
+   "Point, Kansas!",
+   "National parks: 0 versus 4.",
+   "Point, Colorado!",
+   "Final score: Kansas one, Colorado four. Colorado takes it!",
+   "[curious] Bonus round: Monument Rocks or Garden of the Gods? You decide. Comment below!"
+  ],
+  "script": "[excited] Kansas versus Colorado! Highest peak: Mount Sunflower, 4,039 feet, versus Mount Elbert, 14,440 feet. Point, Colorado! Average elevation: 2,000 feet versus 6,800 feet. Point, Colorado! Total area: 82,278 square miles versus 104,094 square miles. Point, Colorado! Counties: 105 versus 64. Point, Kansas! National parks: 0 versus 4. Point, Colorado! Final score: Kansas one, Colorado four. Colorado takes it! [curious] Bonus round: Monument Rocks or Garden of the Gods? You decide. Comment below!",
+  "score": [
+   1,
+   4
+  ]
+ },
+ "KY-IN": {
+  "parts": [
+   "[excited] Kentucky versus Indiana!",
+   "Highest peak: Black Mountain, 4,139 feet, versus Hoosier Hill, 1,257 feet.",
+   "Point, Kentucky!",
+   "Average elevation: 750 feet versus 700 feet.",
+   "Point, Kentucky!",
+   "Total area: 40,408 square miles versus 36,420 square miles.",
+   "Point, Kentucky!",
+   "Counties: 120 versus 92.",
+   "Point, Kentucky!",
+   "Statehood: 1792 versus 1816.",
+   "Point, Kentucky!",
+   "Final score: Kentucky five, Indiana zero. Kentucky takes it!",
+   "[curious] Bonus round: Mammoth Cave or the Indiana Dunes? You decide. Comment below!"
+  ],
+  "script": "[excited] Kentucky versus Indiana! Highest peak: Black Mountain, 4,139 feet, versus Hoosier Hill, 1,257 feet. Point, Kentucky! Average elevation: 750 feet versus 700 feet. Point, Kentucky! Total area: 40,408 square miles versus 36,420 square miles. Point, Kentucky! Counties: 120 versus 92. Point, Kentucky! Statehood: 1792 versus 1816. Point, Kentucky! Final score: Kentucky five, Indiana zero. Kentucky takes it! [curious] Bonus round: Mammoth Cave or the Indiana Dunes? You decide. Comment below!",
+  "score": [
+   5,
+   0
+  ]
+ },
+ "MI-OH": {
+  "parts": [
+   "[excited] Michigan versus Ohio!",
+   "Highest peak: Mount Arvon, 1,979 feet, versus Campbell Hill, 1,549 feet.",
+   "Point, Michigan!",
+   "Average elevation: 900 feet versus 850 feet.",
+   "Point, Michigan!",
+   "Total area: 96,714 square miles versus 44,826 square miles.",
+   "Point, Michigan!",
+   "Counties: 83 versus 88.",
+   "Point, Ohio!",
+   "Statehood: 1837 versus 1803.",
+   "Point, Ohio!",
+   "Final score: Michigan three, Ohio two. Michigan takes it!",
+   "[curious] Bonus round: Sleeping Bear Dunes or Cuyahoga Valley? You decide. Comment below!"
+  ],
+  "script": "[excited] Michigan versus Ohio! Highest peak: Mount Arvon, 1,979 feet, versus Campbell Hill, 1,549 feet. Point, Michigan! Average elevation: 900 feet versus 850 feet. Point, Michigan! Total area: 96,714 square miles versus 44,826 square miles. Point, Michigan! Counties: 83 versus 88. Point, Ohio! Statehood: 1837 versus 1803. Point, Ohio! Final score: Michigan three, Ohio two. Michigan takes it! [curious] Bonus round: Sleeping Bear Dunes or Cuyahoga Valley? You decide. Comment below!",
+  "score": [
+   3,
+   2
+  ]
+ },
+ "MO-AR": {
+  "parts": [
+   "[excited] Missouri versus Arkansas!",
+   "Highest peak: Taum Sauk Mountain, 1,772 feet, versus Mount Magazine, 2,753 feet.",
+   "Point, Arkansas!",
+   "Average elevation: 800 feet versus 650 feet.",
+   "Point, Missouri!",
+   "Total area: 69,707 square miles versus 53,179 square miles.",
+   "Point, Missouri!",
+   "Counties: 114 versus 75.",
+   "Point, Missouri!",
+   "Statehood: 1821 versus 1836.",
+   "Point, Missouri!",
+   "Final score: Missouri four, Arkansas one. Missouri takes it!",
+   "[curious] Bonus round: the Gateway Arch or Hot Springs? You decide. Comment below!"
+  ],
+  "script": "[excited] Missouri versus Arkansas! Highest peak: Taum Sauk Mountain, 1,772 feet, versus Mount Magazine, 2,753 feet. Point, Arkansas! Average elevation: 800 feet versus 650 feet. Point, Missouri! Total area: 69,707 square miles versus 53,179 square miles. Point, Missouri! Counties: 114 versus 75. Point, Missouri! Statehood: 1821 versus 1836. Point, Missouri! Final score: Missouri four, Arkansas one. Missouri takes it! [curious] Bonus round: the Gateway Arch or Hot Springs? You decide. Comment below!",
+  "score": [
+   4,
+   1
+  ]
+ },
+ "MS-LA": {
+  "parts": [
+   "[excited] Mississippi versus Louisiana!",
+   "Highest peak: Woodall Mountain, 806 feet, versus Driskill Mountain, 535 feet.",
+   "Point, Mississippi!",
+   "Average elevation: 300 feet versus 100 feet.",
+   "Point, Mississippi!",
+   "Total area: 48,432 square miles versus 52,378 square miles.",
+   "Point, Louisiana!",
+   "Counties: 82 versus 64.",
+   "Point, Mississippi!",
+   "Statehood: 1817 versus 1812.",
+   "Point, Louisiana!",
+   "Final score: Mississippi three, Louisiana two. Mississippi takes it!",
+   "[curious] Bonus round: Delta blues or New Orleans jazz? You decide. Comment below!"
+  ],
+  "script": "[excited] Mississippi versus Louisiana! Highest peak: Woodall Mountain, 806 feet, versus Driskill Mountain, 535 feet. Point, Mississippi! Average elevation: 300 feet versus 100 feet. Point, Mississippi! Total area: 48,432 square miles versus 52,378 square miles. Point, Louisiana! Counties: 82 versus 64. Point, Mississippi! Statehood: 1817 versus 1812. Point, Louisiana! Final score: Mississippi three, Louisiana two. Mississippi takes it! [curious] Bonus round: Delta blues or New Orleans jazz? You decide. Comment below!",
+  "score": [
+   3,
+   2
+  ]
+ },
+ "MT-ND": {
+  "parts": [
+   "[excited] Montana versus North Dakota!",
+   "Highest peak: Granite Peak, 12,807 feet, versus White Butte, 3,506 feet.",
+   "Point, Montana!",
+   "Average elevation: 3,400 feet versus 1,900 feet.",
+   "Point, Montana!",
+   "Total area: 147,040 square miles versus 70,698 square miles.",
+   "Point, Montana!",
+   "Counties: 56 versus 53.",
+   "Point, Montana!",
+   "National parks: 2 versus 1.",
+   "Point, Montana!",
+   "Final score: Montana five, North Dakota zero. Montana takes it!",
+   "[curious] Bonus round: Glacier or Theodore Roosevelt? You decide. Comment below!"
+  ],
+  "script": "[excited] Montana versus North Dakota! Highest peak: Granite Peak, 12,807 feet, versus White Butte, 3,506 feet. Point, Montana! Average elevation: 3,400 feet versus 1,900 feet. Point, Montana! Total area: 147,040 square miles versus 70,698 square miles. Point, Montana! Counties: 56 versus 53. Point, Montana! National parks: 2 versus 1. Point, Montana! Final score: Montana five, North Dakota zero. Montana takes it! [curious] Bonus round: Glacier or Theodore Roosevelt? You decide. Comment below!",
+  "score": [
+   5,
+   0
+  ]
+ },
+ "NE-SD": {
+  "parts": [
+   "[excited] Nebraska versus South Dakota!",
+   "Highest peak: Panorama Point, 5,429 feet, versus Black Elk Peak, 7,242 feet.",
+   "Point, South Dakota!",
+   "Average elevation: 2,600 feet versus 2,200 feet.",
+   "Point, Nebraska!",
+   "Total area: 77,348 square miles versus 77,116 square miles.",
+   "Point, Nebraska!",
+   "Counties: 93 versus 66.",
+   "Point, Nebraska!",
+   "National parks: 0 versus 2.",
+   "Point, South Dakota!",
+   "Final score: Nebraska three, South Dakota two. Nebraska takes it!",
+   "[curious] Bonus round: Chimney Rock or Mount Rushmore? You decide. Comment below!"
+  ],
+  "script": "[excited] Nebraska versus South Dakota! Highest peak: Panorama Point, 5,429 feet, versus Black Elk Peak, 7,242 feet. Point, South Dakota! Average elevation: 2,600 feet versus 2,200 feet. Point, Nebraska! Total area: 77,348 square miles versus 77,116 square miles. Point, Nebraska! Counties: 93 versus 66. Point, Nebraska! National parks: 0 versus 2. Point, South Dakota! Final score: Nebraska three, South Dakota two. Nebraska takes it! [curious] Bonus round: Chimney Rock or Mount Rushmore? You decide. Comment below!",
+  "score": [
+   3,
+   2
+  ]
+ },
+ "NH-MA": {
+  "parts": [
+   "[excited] New Hampshire versus Massachusetts!",
+   "Highest peak: Mount Washington, 6,288 feet, versus Mount Greylock, 3,489 feet.",
+   "Point, New Hampshire!",
+   "Average elevation: 1,000 feet versus 500 feet.",
+   "Point, New Hampshire!",
+   "Total area: 9,349 square miles versus 10,554 square miles.",
+   "Point, Massachusetts!",
+   "Counties: 10 versus 14.",
+   "Point, Massachusetts!",
+   "Population: 1.4 million versus 7.0 million.",
+   "Point, Massachusetts!",
+   "Final score: New Hampshire two, Massachusetts three. Massachusetts takes it!",
+   "[curious] Bonus round: the White Mountains or Cape Cod? You decide. Comment below!"
+  ],
+  "script": "[excited] New Hampshire versus Massachusetts! Highest peak: Mount Washington, 6,288 feet, versus Mount Greylock, 3,489 feet. Point, New Hampshire! Average elevation: 1,000 feet versus 500 feet. Point, New Hampshire! Total area: 9,349 square miles versus 10,554 square miles. Point, Massachusetts! Counties: 10 versus 14. Point, Massachusetts! Population: 1.4 million versus 7.0 million. Point, Massachusetts! Final score: New Hampshire two, Massachusetts three. Massachusetts takes it! [curious] Bonus round: the White Mountains or Cape Cod? You decide. Comment below!",
+  "score": [
+   2,
+   3
+  ]
+ },
+ "NV-ID": {
+  "parts": [
+   "[excited] Nevada versus Idaho!",
+   "Highest peak: Boundary Peak, 13,147 feet, versus Borah Peak, 12,662 feet.",
+   "Point, Nevada!",
+   "Average elevation: 5,500 feet versus 5,000 feet.",
+   "Point, Nevada!",
+   "Total area: 110,572 square miles versus 83,569 square miles.",
+   "Point, Nevada!",
+   "Counties: 16 versus 44.",
+   "Point, Idaho!",
+   "Statehood: 1864 versus 1890.",
+   "Point, Nevada!",
+   "Final score: Nevada four, Idaho one. Nevada takes it!",
+   "[curious] Bonus round: Great Basin or Craters of the Moon? You decide. Comment below!"
+  ],
+  "script": "[excited] Nevada versus Idaho! Highest peak: Boundary Peak, 13,147 feet, versus Borah Peak, 12,662 feet. Point, Nevada! Average elevation: 5,500 feet versus 5,000 feet. Point, Nevada! Total area: 110,572 square miles versus 83,569 square miles. Point, Nevada! Counties: 16 versus 44. Point, Idaho! Statehood: 1864 versus 1890. Point, Nevada! Final score: Nevada four, Idaho one. Nevada takes it! [curious] Bonus round: Great Basin or Craters of the Moon? You decide. Comment below!",
+  "score": [
+   4,
+   1
+  ]
+ },
+ "NY-VT": {
+  "parts": [
+   "[excited] New York versus Vermont!",
+   "Highest peak: Mount Marcy, 5,344 feet, versus Mount Mansfield, 4,393 feet.",
+   "Point, New York!",
+   "Total area: 54,555 square miles versus 9,616 square miles.",
+   "Point, New York!",
+   "Counties: 62 versus 14.",
+   "Point, New York!",
+   "Statehood: 1788 versus 1791.",
+   "Point, New York!",
+   "Population: 20.2 million versus 643,000.",
+   "Point, New York!",
+   "Final score: New York five, Vermont zero. New York takes it!",
+   "[curious] Bonus round: the Adirondacks or the Green Mountains? You decide. Comment below!"
+  ],
+  "script": "[excited] New York versus Vermont! Highest peak: Mount Marcy, 5,344 feet, versus Mount Mansfield, 4,393 feet. Point, New York! Total area: 54,555 square miles versus 9,616 square miles. Point, New York! Counties: 62 versus 14. Point, New York! Statehood: 1788 versus 1791. Point, New York! Population: 20.2 million versus 643,000. Point, New York! Final score: New York five, Vermont zero. New York takes it! [curious] Bonus round: the Adirondacks or the Green Mountains? You decide. Comment below!",
+  "score": [
+   5,
+   0
+  ]
+ },
+ "OK-KS": {
+  "parts": [
+   "[excited] Oklahoma versus Kansas!",
+   "Highest peak: Black Mesa, 4,973 feet, versus Mount Sunflower, 4,039 feet.",
+   "Point, Oklahoma!",
+   "Average elevation: 1,300 feet versus 2,000 feet.",
+   "Point, Kansas!",
+   "Total area: 69,899 square miles versus 82,278 square miles.",
+   "Point, Kansas!",
+   "Counties: 77 versus 105.",
+   "Point, Kansas!",
+   "Statehood: 1907 versus 1861.",
+   "Point, Kansas!",
+   "Final score: Oklahoma one, Kansas four. Kansas takes it!",
+   "[curious] Bonus round: Black Mesa or the Flint Hills? You decide. Comment below!"
+  ],
+  "script": "[excited] Oklahoma versus Kansas! Highest peak: Black Mesa, 4,973 feet, versus Mount Sunflower, 4,039 feet. Point, Oklahoma! Average elevation: 1,300 feet versus 2,000 feet. Point, Kansas! Total area: 69,899 square miles versus 82,278 square miles. Point, Kansas! Counties: 77 versus 105. Point, Kansas! Statehood: 1907 versus 1861. Point, Kansas! Final score: Oklahoma one, Kansas four. Kansas takes it! [curious] Bonus round: Black Mesa or the Flint Hills? You decide. Comment below!",
+  "score": [
+   1,
+   4
+  ]
+ },
+ "OR-CA": {
+  "parts": [
+   "[excited] Oregon versus California!",
+   "Highest peak: Mount Hood, 11,249 feet, versus Mount Whitney, 14,505 feet.",
+   "Point, California!",
+   "Average elevation: 3,300 feet versus 2,900 feet.",
+   "Point, Oregon!",
+   "Total area: 98,379 square miles versus 163,695 square miles.",
+   "Point, California!",
+   "Counties: 36 versus 58.",
+   "Point, California!",
+   "National parks: 1 versus 9.",
+   "Point, California!",
+   "Final score: Oregon one, California four. California takes it!",
+   "[curious] Bonus round: Crater Lake or Yosemite? You decide. Comment below!"
+  ],
+  "script": "[excited] Oregon versus California! Highest peak: Mount Hood, 11,249 feet, versus Mount Whitney, 14,505 feet. Point, California! Average elevation: 3,300 feet versus 2,900 feet. Point, Oregon! Total area: 98,379 square miles versus 163,695 square miles. Point, California! Counties: 36 versus 58. Point, California! National parks: 1 versus 9. Point, California! Final score: Oregon one, California four. California takes it! [curious] Bonus round: Crater Lake or Yosemite? You decide. Comment below!",
+  "score": [
+   1,
+   4
+  ]
+ },
+ "TN-NC": {
+  "parts": [
+   "[excited] Tennessee versus North Carolina!",
+   "Highest peak: Clingmans Dome, 6,643 feet, versus Mount Mitchell, 6,684 feet.",
+   "Point, North Carolina!",
+   "Average elevation: 900 feet versus 700 feet.",
+   "Point, Tennessee!",
+   "Total area: 42,144 square miles versus 53,819 square miles.",
+   "Point, North Carolina!",
+   "Counties: 95 versus 100.",
+   "Point, North Carolina!",
+   "Statehood: 1796 versus 1789.",
+   "Point, North Carolina!",
+   "Final score: Tennessee one, North Carolina four. North Carolina takes it!",
+   "[curious] Bonus round: the Smokies or the Blue Ridge Parkway? You decide. Comment below!"
+  ],
+  "script": "[excited] Tennessee versus North Carolina! Highest peak: Clingmans Dome, 6,643 feet, versus Mount Mitchell, 6,684 feet. Point, North Carolina! Average elevation: 900 feet versus 700 feet. Point, Tennessee! Total area: 42,144 square miles versus 53,819 square miles. Point, North Carolina! Counties: 95 versus 100. Point, North Carolina! Statehood: 1796 versus 1789. Point, North Carolina! Final score: Tennessee one, North Carolina four. North Carolina takes it! [curious] Bonus round: the Smokies or the Blue Ridge Parkway? You decide. Comment below!",
+  "score": [
+   1,
+   4
+  ]
+ },
+ "TX-NM": {
+  "parts": [
+   "[excited] Texas versus New Mexico!",
+   "Highest peak: Guadalupe Peak, 8,751 feet, versus Wheeler Peak, 13,161 feet.",
+   "Point, New Mexico!",
+   "Average elevation: 1,700 feet versus 5,700 feet.",
+   "Point, New Mexico!",
+   "Total area: 268,596 square miles versus 121,590 square miles.",
+   "Point, Texas!",
+   "Counties: 254 versus 33.",
+   "Point, Texas!",
+   "Statehood: 1845 versus 1912.",
+   "Point, Texas!",
+   "Final score: Texas three, New Mexico two. Texas takes it!",
+   "[curious] Bonus round: Big Bend or White Sands? You decide. Comment below!"
+  ],
+  "script": "[excited] Texas versus New Mexico! Highest peak: Guadalupe Peak, 8,751 feet, versus Wheeler Peak, 13,161 feet. Point, New Mexico! Average elevation: 1,700 feet versus 5,700 feet. Point, New Mexico! Total area: 268,596 square miles versus 121,590 square miles. Point, Texas! Counties: 254 versus 33. Point, Texas! Statehood: 1845 versus 1912. Point, Texas! Final score: Texas three, New Mexico two. Texas takes it! [curious] Bonus round: Big Bend or White Sands? You decide. Comment below!",
+  "score": [
+   3,
+   2
+  ]
+ },
+ "UT-AZ": {
+  "parts": [
+   "[excited] Utah versus Arizona!",
+   "Highest peak: Kings Peak, 13,528 feet, versus Humphreys Peak, 12,633 feet.",
+   "Point, Utah!",
+   "Average elevation: 6,100 feet versus 4,100 feet.",
+   "Point, Utah!",
+   "Total area: 84,897 square miles versus 113,990 square miles.",
+   "Point, Arizona!",
+   "Counties: 29 versus 15.",
+   "Point, Utah!",
+   "National parks: 5 versus 3.",
+   "Point, Utah!",
+   "Final score: Utah four, Arizona one. Utah takes it!",
+   "[curious] Bonus round: Arches or the Grand Canyon? You decide. Comment below!"
+  ],
+  "script": "[excited] Utah versus Arizona! Highest peak: Kings Peak, 13,528 feet, versus Humphreys Peak, 12,633 feet. Point, Utah! Average elevation: 6,100 feet versus 4,100 feet. Point, Utah! Total area: 84,897 square miles versus 113,990 square miles. Point, Arizona! Counties: 29 versus 15. Point, Utah! National parks: 5 versus 3. Point, Utah! Final score: Utah four, Arizona one. Utah takes it! [curious] Bonus round: Arches or the Grand Canyon? You decide. Comment below!",
+  "score": [
+   4,
+   1
+  ]
+ },
+ "VA-MD": {
+  "parts": [
+   "[excited] Virginia versus Maryland!",
+   "Highest peak: Mount Rogers, 5,729 feet, versus Hoye-Crest, 3,360 feet.",
+   "Point, Virginia!",
+   "Average elevation: 950 feet versus 350 feet.",
+   "Point, Virginia!",
+   "Total area: 42,775 square miles versus 12,406 square miles.",
+   "Point, Virginia!",
+   "Counties: 95 versus 23.",
+   "Point, Virginia!",
+   "National parks: 1 versus 0.",
+   "Point, Virginia!",
+   "Final score: Virginia five, Maryland zero. Virginia takes it!",
+   "[curious] Bonus round: Shenandoah or Chesapeake crabs? You decide. Comment below!"
+  ],
+  "script": "[excited] Virginia versus Maryland! Highest peak: Mount Rogers, 5,729 feet, versus Hoye-Crest, 3,360 feet. Point, Virginia! Average elevation: 950 feet versus 350 feet. Point, Virginia! Total area: 42,775 square miles versus 12,406 square miles. Point, Virginia! Counties: 95 versus 23. Point, Virginia! National parks: 1 versus 0. Point, Virginia! Final score: Virginia five, Maryland zero. Virginia takes it! [curious] Bonus round: Shenandoah or Chesapeake crabs? You decide. Comment below!",
+  "score": [
+   5,
+   0
+  ]
+ },
+ "WA-ID": {
+  "parts": [
+   "[excited] Washington versus Idaho!",
+   "Highest peak: Mount Rainier, 14,411 feet, versus Borah Peak, 12,662 feet.",
+   "Point, Washington!",
+   "Average elevation: 1,700 feet versus 5,000 feet.",
+   "Point, Idaho!",
+   "Total area: 71,298 square miles versus 83,569 square miles.",
+   "Point, Idaho!",
+   "Counties: 39 versus 44.",
+   "Point, Idaho!",
+   "National parks: 3 versus 1.",
+   "Point, Washington!",
+   "Final score: Washington two, Idaho three. Idaho takes it!",
+   "[curious] Bonus round: Mount Rainier or Sun Valley? You decide. Comment below!"
+  ],
+  "script": "[excited] Washington versus Idaho! Highest peak: Mount Rainier, 14,411 feet, versus Borah Peak, 12,662 feet. Point, Washington! Average elevation: 1,700 feet versus 5,000 feet. Point, Idaho! Total area: 71,298 square miles versus 83,569 square miles. Point, Idaho! Counties: 39 versus 44. Point, Idaho! National parks: 3 versus 1. Point, Washington! Final score: Washington two, Idaho three. Idaho takes it! [curious] Bonus round: Mount Rainier or Sun Valley? You decide. Comment below!",
+  "score": [
+   2,
+   3
+  ]
+ },
+ "WV-PA": {
+  "parts": [
+   "[excited] West Virginia versus Pennsylvania!",
+   "Highest peak: Spruce Knob, 4,863 feet, versus Mount Davis, 3,213 feet.",
+   "Point, West Virginia!",
+   "Average elevation: 1,500 feet versus 1,100 feet.",
+   "Point, West Virginia!",
+   "Total area: 24,230 square miles versus 46,054 square miles.",
+   "Point, Pennsylvania!",
+   "Counties: 55 versus 67.",
+   "Point, Pennsylvania!",
+   "National parks: 1 versus 0.",
+   "Point, West Virginia!",
+   "Final score: West Virginia three, Pennsylvania two. West Virginia takes it!",
+   "[curious] Bonus round: New River Gorge or Gettysburg? You decide. Comment below!"
+  ],
+  "script": "[excited] West Virginia versus Pennsylvania! Highest peak: Spruce Knob, 4,863 feet, versus Mount Davis, 3,213 feet. Point, West Virginia! Average elevation: 1,500 feet versus 1,100 feet. Point, West Virginia! Total area: 24,230 square miles versus 46,054 square miles. Point, Pennsylvania! Counties: 55 versus 67. Point, Pennsylvania! National parks: 1 versus 0. Point, West Virginia! Final score: West Virginia three, Pennsylvania two. West Virginia takes it! [curious] Bonus round: New River Gorge or Gettysburg? You decide. Comment below!",
+  "score": [
+   3,
+   2
+  ]
+ }
+}

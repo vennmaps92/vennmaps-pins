@@ -1,0 +1,101 @@
+{
+ "pair": "NY-VT",
+ "a": "NY",
+ "b": "VT",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "New York",
+ "b_name": "Vermont",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Mount Marcy",
+    5344,
+    "5,344 ft"
+   ],
+   "b": [
+    "Mount Mansfield",
+    4393,
+    "4,393 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    54555,
+    "54,555 sq mi"
+   ],
+   "b": [
+    "land and water",
+    9616,
+    "9,616 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    62,
+    "62"
+   ],
+   "b": [
+    "counties",
+    14,
+    "14"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1788,
+    "1788"
+   ],
+   "b": [
+    "older wins",
+    1791,
+    "1791"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "POPULATION",
+   "kind": "bar",
+   "a": [
+    "2020 census",
+    20201249,
+    "20.2 million"
+   ],
+   "b": [
+    "2020 census",
+    643077,
+    "643,000"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "the Adirondacks",
+   "",
+   ""
+  ],
+  "b": [
+   "the Green Mountains",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "pair": "IA-MN",
+ "a": "IA",
+ "b": "MN",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Iowa",
+ "b_name": "Minnesota",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Hawkeye Point",
+    1670,
+    "1,670 ft"
+   ],
+   "b": [
+    "Eagle Mountain",
+    2301,
+    "2,301 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    1100,
+    "1,100 ft"
+   ],
+   "b": [
+    "above sea level",
+    1200,
+    "1,200 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    56273,
+    "56,273 sq mi"
+   ],
+   "b": [
+    "land and water",
+    86936,
+    "86,936 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    99,
+    "99"
+   ],
+   "b": [
+    "counties",
+    87,
+    "87"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    0,
+    "0"
+   ],
+   "b": [
+    "",
+    1,
+    "1"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "the Field of Dreams",
+   "",
+   ""
+  ],
+  "b": [
+   "the Boundary Waters",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "pair": "KS-CO",
+ "a": "KS",
+ "b": "CO",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Kansas",
+ "b_name": "Colorado",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Mount Sunflower",
+    4039,
+    "4,039 ft"
+   ],
+   "b": [
+    "Mount Elbert",
+    14440,
+    "14,440 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    2000,
+    "2,000 ft"
+   ],
+   "b": [
+    "above sea level",
+    6800,
+    "6,800 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    82278,
+    "82,278 sq mi"
+   ],
+   "b": [
+    "land and water",
+    104094,
+    "104,094 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    105,
+    "105"
+   ],
+   "b": [
+    "counties",
+    64,
+    "64"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    0,
+    "0"
+   ],
+   "b": [
+    "",
+    4,
+    "4"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Monument Rocks",
+   "",
+   ""
+  ],
+  "b": [
+   "Garden of the Gods",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

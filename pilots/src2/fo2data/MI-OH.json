@@ -1,0 +1,101 @@
+{
+ "pair": "MI-OH",
+ "a": "MI",
+ "b": "OH",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Michigan",
+ "b_name": "Ohio",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Mount Arvon",
+    1979,
+    "1,979 ft"
+   ],
+   "b": [
+    "Campbell Hill",
+    1549,
+    "1,549 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    900,
+    "900 ft"
+   ],
+   "b": [
+    "above sea level",
+    850,
+    "850 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    96714,
+    "96,714 sq mi"
+   ],
+   "b": [
+    "land and water",
+    44826,
+    "44,826 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    83,
+    "83"
+   ],
+   "b": [
+    "counties",
+    88,
+    "88"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1837,
+    "1837"
+   ],
+   "b": [
+    "older wins",
+    1803,
+    "1803"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Sleeping Bear Dunes",
+   "",
+   ""
+  ],
+  "b": [
+   "Cuyahoga Valley",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "pair": "CO-WY",
+ "a": "CO",
+ "b": "WY",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Colorado",
+ "b_name": "Wyoming",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Mount Elbert",
+    14440,
+    "14,440 ft"
+   ],
+   "b": [
+    "Gannett Peak",
+    13809,
+    "13,809 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    6800,
+    "6,800 ft"
+   ],
+   "b": [
+    "above sea level",
+    6700,
+    "6,700 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    104094,
+    "104,094 sq mi"
+   ],
+   "b": [
+    "land and water",
+    97813,
+    "97,813 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    64,
+    "64"
+   ],
+   "b": [
+    "counties",
+    23,
+    "23"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    4,
+    "4"
+   ],
+   "b": [
+    "",
+    2,
+    "2"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Rocky Mountain",
+   "",
+   ""
+  ],
+  "b": [
+   "Yellowstone",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

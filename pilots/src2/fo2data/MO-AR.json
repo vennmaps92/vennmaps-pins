@@ -1,0 +1,101 @@
+{
+ "pair": "MO-AR",
+ "a": "MO",
+ "b": "AR",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Missouri",
+ "b_name": "Arkansas",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Taum Sauk Mountain",
+    1772,
+    "1,772 ft"
+   ],
+   "b": [
+    "Mount Magazine",
+    2753,
+    "2,753 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    800,
+    "800 ft"
+   ],
+   "b": [
+    "above sea level",
+    650,
+    "650 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    69707,
+    "69,707 sq mi"
+   ],
+   "b": [
+    "land and water",
+    53179,
+    "53,179 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    114,
+    "114"
+   ],
+   "b": [
+    "counties",
+    75,
+    "75"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1821,
+    "1821"
+   ],
+   "b": [
+    "older wins",
+    1836,
+    "1836"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "the Gateway Arch",
+   "",
+   ""
+  ],
+  "b": [
+   "Hot Springs",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

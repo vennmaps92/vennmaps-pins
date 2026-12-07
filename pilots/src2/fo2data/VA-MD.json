@@ -1,0 +1,101 @@
+{
+ "pair": "VA-MD",
+ "a": "VA",
+ "b": "MD",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Virginia",
+ "b_name": "Maryland",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Mount Rogers",
+    5729,
+    "5,729 ft"
+   ],
+   "b": [
+    "Hoye-Crest",
+    3360,
+    "3,360 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    950,
+    "950 ft"
+   ],
+   "b": [
+    "above sea level",
+    350,
+    "350 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    42775,
+    "42,775 sq mi"
+   ],
+   "b": [
+    "land and water",
+    12406,
+    "12,406 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    95,
+    "95"
+   ],
+   "b": [
+    "counties",
+    23,
+    "23"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    1,
+    "1"
+   ],
+   "b": [
+    "",
+    0,
+    "0"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Shenandoah",
+   "",
+   ""
+  ],
+  "b": [
+   "Chesapeake crabs",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

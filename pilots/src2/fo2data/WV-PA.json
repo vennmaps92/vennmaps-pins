@@ -1,0 +1,101 @@
+{
+ "pair": "WV-PA",
+ "a": "WV",
+ "b": "PA",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "West Virginia",
+ "b_name": "Pennsylvania",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Spruce Knob",
+    4863,
+    "4,863 ft"
+   ],
+   "b": [
+    "Mount Davis",
+    3213,
+    "3,213 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    1500,
+    "1,500 ft"
+   ],
+   "b": [
+    "above sea level",
+    1100,
+    "1,100 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    24230,
+    "24,230 sq mi"
+   ],
+   "b": [
+    "land and water",
+    46054,
+    "46,054 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    55,
+    "55"
+   ],
+   "b": [
+    "counties",
+    67,
+    "67"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    1,
+    "1"
+   ],
+   "b": [
+    "",
+    0,
+    "0"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "New River Gorge",
+   "",
+   ""
+  ],
+  "b": [
+   "Gettysburg",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

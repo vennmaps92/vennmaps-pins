@@ -1,0 +1,101 @@
+{
+ "pair": "OK-KS",
+ "a": "OK",
+ "b": "KS",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Oklahoma",
+ "b_name": "Kansas",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Black Mesa",
+    4973,
+    "4,973 ft"
+   ],
+   "b": [
+    "Mount Sunflower",
+    4039,
+    "4,039 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    1300,
+    "1,300 ft"
+   ],
+   "b": [
+    "above sea level",
+    2000,
+    "2,000 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    69899,
+    "69,899 sq mi"
+   ],
+   "b": [
+    "land and water",
+    82278,
+    "82,278 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    77,
+    "77"
+   ],
+   "b": [
+    "counties",
+    105,
+    "105"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1907,
+    "1907"
+   ],
+   "b": [
+    "older wins",
+    1861,
+    "1861"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Black Mesa",
+   "",
+   ""
+  ],
+  "b": [
+   "the Flint Hills",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

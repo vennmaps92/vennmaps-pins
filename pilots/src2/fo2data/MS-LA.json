@@ -1,0 +1,101 @@
+{
+ "pair": "MS-LA",
+ "a": "MS",
+ "b": "LA",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Mississippi",
+ "b_name": "Louisiana",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Woodall Mountain",
+    806,
+    "806 ft"
+   ],
+   "b": [
+    "Driskill Mountain",
+    535,
+    "535 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    300,
+    "300 ft"
+   ],
+   "b": [
+    "above sea level",
+    100,
+    "100 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    48432,
+    "48,432 sq mi"
+   ],
+   "b": [
+    "land and water",
+    52378,
+    "52,378 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    82,
+    "82"
+   ],
+   "b": [
+    "counties",
+    64,
+    "64"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1817,
+    "1817"
+   ],
+   "b": [
+    "older wins",
+    1812,
+    "1812"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Delta blues",
+   "",
+   ""
+  ],
+  "b": [
+   "New Orleans jazz",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

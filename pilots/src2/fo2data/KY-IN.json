@@ -1,0 +1,101 @@
+{
+ "pair": "KY-IN",
+ "a": "KY",
+ "b": "IN",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Kentucky",
+ "b_name": "Indiana",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Black Mountain",
+    4139,
+    "4,139 ft"
+   ],
+   "b": [
+    "Hoosier Hill",
+    1257,
+    "1,257 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    750,
+    "750 ft"
+   ],
+   "b": [
+    "above sea level",
+    700,
+    "700 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    40408,
+    "40,408 sq mi"
+   ],
+   "b": [
+    "land and water",
+    36420,
+    "36,420 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    120,
+    "120"
+   ],
+   "b": [
+    "counties",
+    92,
+    "92"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1792,
+    "1792"
+   ],
+   "b": [
+    "older wins",
+    1816,
+    "1816"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Mammoth Cave",
+   "",
+   ""
+  ],
+  "b": [
+   "the Indiana Dunes",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

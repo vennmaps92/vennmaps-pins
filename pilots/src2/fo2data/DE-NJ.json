@@ -1,0 +1,101 @@
+{
+ "pair": "DE-NJ",
+ "a": "DE",
+ "b": "NJ",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Delaware",
+ "b_name": "New Jersey",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Ebright Azimuth",
+    448,
+    "448 ft"
+   ],
+   "b": [
+    "High Point",
+    1803,
+    "1,803 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    60,
+    "60 ft"
+   ],
+   "b": [
+    "above sea level",
+    250,
+    "250 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    2489,
+    "2,489 sq mi"
+   ],
+   "b": [
+    "land and water",
+    8723,
+    "8,723 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    3,
+    "3"
+   ],
+   "b": [
+    "counties",
+    21,
+    "21"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "POPULATION",
+   "kind": "bar",
+   "a": [
+    "2020 census",
+    989948,
+    "990,000"
+   ],
+   "b": [
+    "2020 census",
+    9288994,
+    "9.3 million"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Rehoboth Beach",
+   "",
+   ""
+  ],
+  "b": [
+   "the Jersey Shore",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

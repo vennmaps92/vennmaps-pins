@@ -1,0 +1,101 @@
+{
+ "pair": "TX-NM",
+ "a": "TX",
+ "b": "NM",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Texas",
+ "b_name": "New Mexico",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Guadalupe Peak",
+    8751,
+    "8,751 ft"
+   ],
+   "b": [
+    "Wheeler Peak",
+    13161,
+    "13,161 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    1700,
+    "1,700 ft"
+   ],
+   "b": [
+    "above sea level",
+    5700,
+    "5,700 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    268596,
+    "268,596 sq mi"
+   ],
+   "b": [
+    "land and water",
+    121590,
+    "121,590 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    254,
+    "254"
+   ],
+   "b": [
+    "counties",
+    33,
+    "33"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1845,
+    "1845"
+   ],
+   "b": [
+    "older wins",
+    1912,
+    "1912"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Big Bend",
+   "",
+   ""
+  ],
+  "b": [
+   "White Sands",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

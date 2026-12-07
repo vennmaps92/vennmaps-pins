@@ -1,0 +1,101 @@
+{
+ "pair": "NH-MA",
+ "a": "NH",
+ "b": "MA",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "New Hampshire",
+ "b_name": "Massachusetts",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Mount Washington",
+    6288,
+    "6,288 ft"
+   ],
+   "b": [
+    "Mount Greylock",
+    3489,
+    "3,489 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    1000,
+    "1,000 ft"
+   ],
+   "b": [
+    "above sea level",
+    500,
+    "500 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    9349,
+    "9,349 sq mi"
+   ],
+   "b": [
+    "land and water",
+    10554,
+    "10,554 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    10,
+    "10"
+   ],
+   "b": [
+    "counties",
+    14,
+    "14"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "POPULATION",
+   "kind": "bar",
+   "a": [
+    "2020 census",
+    1377529,
+    "1.4 million"
+   ],
+   "b": [
+    "2020 census",
+    7029917,
+    "7.0 million"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "the White Mountains",
+   "",
+   ""
+  ],
+  "b": [
+   "Cape Cod",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "pair": "IL-WI",
+ "a": "IL",
+ "b": "WI",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Illinois",
+ "b_name": "Wisconsin",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Charles Mound",
+    1235,
+    "1,235 ft"
+   ],
+   "b": [
+    "Timms Hill",
+    1951,
+    "1,951 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    600,
+    "600 ft"
+   ],
+   "b": [
+    "above sea level",
+    1050,
+    "1,050 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    57914,
+    "57,914 sq mi"
+   ],
+   "b": [
+    "land and water",
+    65496,
+    "65,496 sq mi"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    102,
+    "102"
+   ],
+   "b": [
+    "counties",
+    72,
+    "72"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "STATEHOOD",
+   "kind": "bar",
+   "a": [
+    "older wins",
+    1818,
+    "1818"
+   ],
+   "b": [
+    "older wins",
+    1848,
+    "1848"
+   ],
+   "win": "a"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Chicago deep dish",
+   "",
+   ""
+  ],
+  "b": [
+   "Wisconsin cheese curds",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}

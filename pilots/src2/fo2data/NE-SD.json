@@ -1,0 +1,101 @@
+{
+ "pair": "NE-SD",
+ "a": "NE",
+ "b": "SD",
+ "tagline": "Neighbors. Rivals. Who wins round two?",
+ "a_name": "Nebraska",
+ "b_name": "South Dakota",
+ "rounds": [
+  {
+   "t": "HIGHEST PEAK",
+   "kind": "peak",
+   "a": [
+    "Panorama Point",
+    5429,
+    "5,429 ft"
+   ],
+   "b": [
+    "Black Elk Peak",
+    7242,
+    "7,242 ft"
+   ],
+   "win": "b"
+  },
+  {
+   "t": "AVERAGE ELEVATION",
+   "kind": "bar",
+   "a": [
+    "above sea level",
+    2600,
+    "2,600 ft"
+   ],
+   "b": [
+    "above sea level",
+    2200,
+    "2,200 ft"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "TOTAL AREA",
+   "kind": "bar",
+   "a": [
+    "land and water",
+    77348,
+    "77,348 sq mi"
+   ],
+   "b": [
+    "land and water",
+    77116,
+    "77,116 sq mi"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "COUNTIES",
+   "kind": "bar",
+   "a": [
+    "counties",
+    93,
+    "93"
+   ],
+   "b": [
+    "counties",
+    66,
+    "66"
+   ],
+   "win": "a"
+  },
+  {
+   "t": "NATIONAL PARKS",
+   "kind": "dots",
+   "a": [
+    "",
+    0,
+    "0"
+   ],
+   "b": [
+    "",
+    2,
+    "2"
+   ],
+   "win": "b"
+  }
+ ],
+ "bonus": {
+  "title": "WHICH WOULD YOU VISIT?",
+  "sub": "",
+  "a": [
+   "Chimney Rock",
+   "",
+   ""
+  ],
+  "b": [
+   "Mount Rushmore",
+   "",
+   ""
+  ],
+  "q": "Your pick?",
+  "cta": "Comment below"
+ }
+}
