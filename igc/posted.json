@@ -194,5 +194,11 @@
   "for_local": "2026-12-06 10:00",
   "tries": 0,
   "url": "https://www.instagram.com/p/DgnWD8SiYyR/"
+ },
+ "2026-12-07_1800_NM_rg": {
+  "status": "scheduled",
+  "submission_id": "4ae480ce-c7ec-45cf-b790-1d120966a4df",
+  "for_local": "2026-12-07 18:00",
+  "tries": 0
  }
 }

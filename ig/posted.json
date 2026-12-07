@@ -468,5 +468,11 @@
   "submission_id": "02a922cb-44c6-4579-9f14-b7d6e743de48",
   "for_local": "2026-12-07 12:00",
   "tries": 0
+ },
+ "2026-12-07_1900_1207_1900_PA_load_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "79dff236-3b84-4364-84bf-9dc455471a1b",
+  "for_local": "2026-12-07 19:00",
+  "tries": 0
  }
 }
