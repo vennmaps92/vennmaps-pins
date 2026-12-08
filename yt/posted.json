@@ -655,5 +655,11 @@
   "submission_id": "d64916a5-87d3-40d8-8725-2b359e6f72fe",
   "for_local": "2026-12-08 12:00",
   "tries": 0
+ },
+ "2026-12-08_1500_WI_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "f0b89ced-0bfe-49ef-85b3-f8cf3f1791e0",
+  "for_local": "2026-12-08 15:00",
+  "tries": 0
  }
 }
