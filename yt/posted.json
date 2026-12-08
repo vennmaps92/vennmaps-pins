@@ -637,10 +637,11 @@
   "url": "https://www.youtube.com/watch?v=YDlDvbofZxY"
  },
  "2026-12-07_1500_WA_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "ac3db9be-4a07-4a47-ad7c-c7c4eb6c45cf",
   "for_local": "2026-12-07 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=bGX8vcKztik"
  },
  "2026-12-07_1900_1207_1900_PA_load_holiday_tiktok": {
   "status": "scheduled",

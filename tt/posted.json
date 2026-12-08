@@ -637,10 +637,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7716638986738961694"
  },
  "2026-12-07_1500_WA_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "ea2e8d04-aed7-4282-8cd1-813a84971289",
   "for_local": "2026-12-07 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7716685295164345631"
  },
  "2026-12-07_1900_1207_1900_PA_load_holiday_tiktok": {
   "status": "scheduled",
