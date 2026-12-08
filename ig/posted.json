@@ -482,5 +482,11 @@
   "submission_id": "5793d2b0-9e28-4f27-85a0-7342ee2a4831",
   "for_local": "2026-12-08 12:00",
   "tries": 0
+ },
+ "2026-12-08_1900_1208_1900_IL_tvn_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "6ecf92e5-76e2-4e05-bcc3-0ffbde31e8e3",
+  "for_local": "2026-12-08 19:00",
+  "tries": 0
  }
 }
