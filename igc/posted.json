@@ -203,9 +203,10 @@
   "url": "https://www.instagram.com/p/DgqxmrtG8tD/"
  },
  "2026-12-08_0900_PA_layers": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "9f627372-982a-4b52-bdaa-39365fffedf8",
   "for_local": "2026-12-08 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DgsYr7qFcIh/"
  }
 }
