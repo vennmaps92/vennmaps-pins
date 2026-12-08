@@ -651,10 +651,11 @@
   "url": "https://www.youtube.com/watch?v=v2WMR0l5oak"
  },
  "2026-12-08_1200_1208_1200_OH_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "d64916a5-87d3-40d8-8725-2b359e6f72fe",
   "for_local": "2026-12-08 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=916v8q5pGP4"
  },
  "2026-12-08_1500_WI_historical_jessie": {
   "status": "scheduled",
