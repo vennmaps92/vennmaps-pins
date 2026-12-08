@@ -667,5 +667,11 @@
   "submission_id": "d4267653-46c1-44bf-aa55-e8d7fa1bb5ce",
   "for_local": "2026-12-08 19:00",
   "tries": 0
+ },
+ "2026-12-08_2100_AL_back_in_the_day_2": {
+  "status": "scheduled",
+  "submission_id": "01bb30bb-e959-4f16-a6d5-52fc1e3c84f2",
+  "for_local": "2026-12-08 21:00",
+  "tries": 0
  }
 }
