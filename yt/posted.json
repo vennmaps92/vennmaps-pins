@@ -644,9 +644,16 @@
   "url": "https://www.youtube.com/watch?v=bGX8vcKztik"
  },
  "2026-12-07_1900_1207_1900_PA_load_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "2a2cb572-54a3-4449-894c-d8c9f10a4a23",
   "for_local": "2026-12-07 19:00",
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=v2WMR0l5oak"
+ },
+ "2026-12-08_1200_1208_1200_OH_dig_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "d64916a5-87d3-40d8-8725-2b359e6f72fe",
+  "for_local": "2026-12-08 12:00",
   "tries": 0
  }
 }

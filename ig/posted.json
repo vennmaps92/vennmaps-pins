@@ -471,9 +471,16 @@
   "url": "https://www.instagram.com/reel/DgqIaTOqnZC/"
  },
  "2026-12-07_1900_1207_1900_PA_load_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "79dff236-3b84-4364-84bf-9dc455471a1b",
   "for_local": "2026-12-07 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/Dgq4YsoubWF/"
+ },
+ "2026-12-08_1200_1208_1200_OH_dig_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "5793d2b0-9e28-4f27-85a0-7342ee2a4831",
+  "for_local": "2026-12-08 12:00",
   "tries": 0
  }
 }

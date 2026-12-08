@@ -644,9 +644,16 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7716685295164345631"
  },
  "2026-12-07_1900_1207_1900_PA_load_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "ea6ec0ba-a01b-4f9e-a8d7-07cecc082f42",
   "for_local": "2026-12-07 19:00",
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7716747286553906463"
+ },
+ "2026-12-08_1200_1208_1200_OH_dig_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "4f6b93cc-b1fa-4aec-ac42-196e69b44c24",
+  "for_local": "2026-12-08 12:00",
   "tries": 0
  }
 }
