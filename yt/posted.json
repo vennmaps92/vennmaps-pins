@@ -672,15 +672,22 @@
   "url": "https://www.youtube.com/watch?v=A6VgAbOgZnQ"
  },
  "2026-12-08_2100_AL_back_in_the_day_2": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "01bb30bb-e959-4f16-a6d5-52fc1e3c84f2",
   "for_local": "2026-12-08 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=hLgPIdEaxDQ"
  },
  "2026-12-09_1200_1209_1200_GA_river_holiday_tiktok": {
   "status": "scheduled",
   "submission_id": "29d42268-facd-454a-9726-e3104f629779",
   "for_local": "2026-12-09 12:00",
+  "tries": 0
+ },
+ "2026-12-09_1500_WY_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "9befbe11-8ff6-442e-9e4b-89eac379cd23",
+  "for_local": "2026-12-09 15:00",
   "tries": 0
  }
 }
