@@ -658,10 +658,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7717010115924184350"
  },
  "2026-12-08_1500_WI_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "eb79c29f-55bc-4dcb-b6cc-e0b2ca11be8b",
   "for_local": "2026-12-08 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7717056435699420447"
  },
  "2026-12-08_1900_1208_1900_IL_tvn_holiday_tiktok": {
   "status": "scheduled",

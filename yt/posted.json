@@ -658,10 +658,11 @@
   "url": "https://www.youtube.com/watch?v=916v8q5pGP4"
  },
  "2026-12-08_1500_WI_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "f0b89ced-0bfe-49ef-85b3-f8cf3f1791e0",
   "for_local": "2026-12-08 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=cdVLPqzkzto"
  },
  "2026-12-08_1900_1208_1900_IL_tvn_holiday_tiktok": {
   "status": "scheduled",
