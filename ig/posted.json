@@ -489,5 +489,11 @@
   "submission_id": "6ecf92e5-76e2-4e05-bcc3-0ffbde31e8e3",
   "for_local": "2026-12-08 19:00",
   "tries": 0
+ },
+ "2026-12-09_1200_1209_1200_GA_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "4cd06d96-32cd-43ca-b5f6-a18bffbb3460",
+  "for_local": "2026-12-09 12:00",
+  "tries": 0
  }
 }
