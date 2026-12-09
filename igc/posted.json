@@ -210,9 +210,10 @@
   "url": "https://www.instagram.com/p/DgsYr7qFcIh/"
  },
  "2026-12-09_0900_IL_carousel": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "856df4c5-bb72-483d-91fc-de00a786549f",
   "for_local": "2026-12-09 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/Dgu9b9klN-h/"
  }
 }
