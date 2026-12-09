@@ -665,10 +665,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7717056435699420447"
  },
  "2026-12-08_1900_1208_1900_IL_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "a0977e92-101a-4980-84c6-7d6850d0bcbf",
   "for_local": "2026-12-08 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7717118234415189279"
  },
  "2026-12-08_2100_AL_back_in_the_day_2": {
   "status": "scheduled",
