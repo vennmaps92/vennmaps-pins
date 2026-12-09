@@ -689,5 +689,11 @@
   "submission_id": "9befbe11-8ff6-442e-9e4b-89eac379cd23",
   "for_local": "2026-12-09 15:00",
   "tries": 0
+ },
+ "2026-12-09_1900_1209_1900_NC_close_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "3f3e42c0-c3eb-4444-8647-b198c9dff944",
+  "for_local": "2026-12-09 19:00",
+  "tries": 0
  }
 }
