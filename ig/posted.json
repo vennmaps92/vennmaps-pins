@@ -499,9 +499,16 @@
   "url": "https://www.instagram.com/reel/DgvR_ThyND5/"
  },
  "2026-12-09_1900_1209_1900_NC_close_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "45a9d543-dd95-4877-8267-2981a5385c64",
   "for_local": "2026-12-09 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DgwCCWLSVcO/"
+ },
+ "2026-12-10_1200_1210_1200_MI_dig_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "fae19f17-8f2f-4673-a355-e8b01577bdbb",
+  "for_local": "2026-12-10 12:00",
   "tries": 0
  }
 }
