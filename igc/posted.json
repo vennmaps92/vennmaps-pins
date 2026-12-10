@@ -215,5 +215,11 @@
   "for_local": "2026-12-09 09:00",
   "tries": 0,
   "url": "https://www.instagram.com/p/Dgu9b9klN-h/"
+ },
+ "2026-12-10_1800_CO-UT_faceoff": {
+  "status": "scheduled",
+  "submission_id": "1ba8a5e2-76ad-4e54-9504-ee47278e19b1",
+  "for_local": "2026-12-10 18:00",
+  "tries": 0
  }
 }

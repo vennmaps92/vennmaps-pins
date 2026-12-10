@@ -710,5 +710,11 @@
   "submission_id": "dac5ca9e-13af-47d8-a1a0-104c2a6938d7",
   "for_local": "2026-12-10 15:00",
   "tries": 0
+ },
+ "2026-12-10_1900_1210_1900_NJ_tvn_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "07437c03-890f-4e72-882a-919be2ccf1a5",
+  "for_local": "2026-12-10 19:00",
+  "tries": 0
  }
 }
