@@ -704,5 +704,11 @@
   "submission_id": "bc4d6833-0876-4da4-a1ca-d12515e7b1ca",
   "for_local": "2026-12-10 12:00",
   "tries": 0
+ },
+ "2026-12-10_1500_AR_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "dac5ca9e-13af-47d8-a1a0-104c2a6938d7",
+  "for_local": "2026-12-10 15:00",
+  "tries": 0
  }
 }
