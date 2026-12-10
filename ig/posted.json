@@ -506,10 +506,11 @@
   "url": "https://www.instagram.com/reel/DgwCCWLSVcO/"
  },
  "2026-12-10_1200_1210_1200_MI_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "fae19f17-8f2f-4673-a355-e8b01577bdbb",
   "for_local": "2026-12-10 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/Dgx2yMAhkFy/"
  },
  "2026-12-10_1900_1210_1900_NJ_tvn_holiday_tiktok": {
   "status": "scheduled",
