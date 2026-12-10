@@ -716,5 +716,11 @@
   "submission_id": "07437c03-890f-4e72-882a-919be2ccf1a5",
   "for_local": "2026-12-10 19:00",
   "tries": 0
+ },
+ "2026-12-10_2100_FL_guess_the_state": {
+  "status": "scheduled",
+  "submission_id": "beac370e-062d-44ec-91d3-82d197986713",
+  "for_local": "2026-12-10 21:00",
+  "tries": 0
  }
 }
