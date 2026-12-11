@@ -738,5 +738,11 @@
   "submission_id": "6b6a5d3e-7ca4-45de-ba13-bc33aacb5a59",
   "for_local": "2026-12-11 15:00",
   "tries": 0
+ },
+ "2026-12-11_1900_1211_1900_WA_load_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "eaffbefa-1e0b-439a-a843-cbc56a277f81",
+  "for_local": "2026-12-11 19:00",
+  "tries": 0
  }
 }
