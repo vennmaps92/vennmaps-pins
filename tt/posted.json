@@ -714,15 +714,22 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7717798616416439582"
  },
  "2026-12-10_1900_1210_1900_NJ_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "d474984d-ae6f-4178-ba27-58f8c595fe52",
   "for_local": "2026-12-10 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7717860412351401247"
  },
  "2026-12-10_2100_FL_guess_the_state": {
   "status": "scheduled",
   "submission_id": "ec9d2c87-3021-4a8b-aa8e-88fc0cc27d5e",
   "for_local": "2026-12-10 21:00",
+  "tries": 0
+ },
+ "2026-12-11_1200_1211_1200_VA_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "99b0d806-8201-47f7-95f4-be4158694e3c",
+  "for_local": "2026-12-11 12:00",
   "tries": 0
  }
 }

@@ -217,10 +217,11 @@
   "url": "https://www.instagram.com/p/Dgu9b9klN-h/"
  },
  "2026-12-10_1800_CO-UT_faceoff": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "1ba8a5e2-76ad-4e54-9504-ee47278e19b1",
   "for_local": "2026-12-10 18:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DgygCPdCSju/"
  },
  "2026-12-11_0900_FL_uc": {
   "status": "scheduled",
