@@ -728,10 +728,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7717891266335329567"
  },
  "2026-12-11_1200_1211_1200_VA_river_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "99b0d806-8201-47f7-95f4-be4158694e3c",
   "for_local": "2026-12-11 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7718123536279194910"
  },
  "2026-12-11_1500_CT_historical_jessie": {
   "status": "scheduled",

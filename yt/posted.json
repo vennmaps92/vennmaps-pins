@@ -728,10 +728,11 @@
   "url": "https://www.youtube.com/watch?v=ZmS0t3hjHFU"
  },
  "2026-12-11_1200_1211_1200_VA_river_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "5f996e14-e81f-416a-95a0-0cd5a2ea178e",
   "for_local": "2026-12-11 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=XuB1ai9u7Vg"
  },
  "2026-12-11_1500_CT_historical_jessie": {
   "status": "scheduled",
