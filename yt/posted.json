@@ -721,15 +721,22 @@
   "url": "https://www.youtube.com/watch?v=5es9uSb8KHA"
  },
  "2026-12-10_2100_FL_guess_the_state": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "beac370e-062d-44ec-91d3-82d197986713",
   "for_local": "2026-12-10 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=ZmS0t3hjHFU"
  },
  "2026-12-11_1200_1211_1200_VA_river_holiday_tiktok": {
   "status": "scheduled",
   "submission_id": "5f996e14-e81f-416a-95a0-0cd5a2ea178e",
   "for_local": "2026-12-11 12:00",
+  "tries": 0
+ },
+ "2026-12-11_1500_CT_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "216d14f4-b8a6-4b1e-8b5a-023fe2bddae6",
+  "for_local": "2026-12-11 15:00",
   "tries": 0
  }
 }
