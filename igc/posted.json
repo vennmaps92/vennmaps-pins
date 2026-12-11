@@ -224,9 +224,10 @@
   "url": "https://www.instagram.com/p/DgygCPdCSju/"
  },
  "2026-12-11_0900_FL_uc": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "e82eeb31-ef40-43c6-955c-ec8419e62fc5",
   "for_local": "2026-12-11 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/Dg0HEfpkau5/"
  }
 }
