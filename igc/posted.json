@@ -221,5 +221,11 @@
   "submission_id": "1ba8a5e2-76ad-4e54-9504-ee47278e19b1",
   "for_local": "2026-12-10 18:00",
   "tries": 0
+ },
+ "2026-12-11_0900_FL_uc": {
+  "status": "scheduled",
+  "submission_id": "e82eeb31-ef40-43c6-955c-ec8419e62fc5",
+  "for_local": "2026-12-11 09:00",
+  "tries": 0
  }
 }
