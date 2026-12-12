@@ -229,5 +229,11 @@
   "for_local": "2026-12-11 09:00",
   "tries": 0,
   "url": "https://www.instagram.com/p/Dg0HEfpkau5/"
+ },
+ "2026-12-12_0900_IN_ex": {
+  "status": "scheduled",
+  "submission_id": "6aaa58ec-cb25-44c2-911a-65324b35dc17",
+  "for_local": "2026-12-12 09:00",
+  "tries": 0
  }
 }
