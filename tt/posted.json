@@ -749,10 +749,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7718231662294732062"
  },
  "2026-12-12_1200_1212_1200_AZ_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "40d5f2fd-5304-4ecc-b87e-6359f3f4cbb5",
   "for_local": "2026-12-12 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7718494488364109086"
  },
  "2026-12-12_1500_DE_historical_jessie": {
   "status": "scheduled",

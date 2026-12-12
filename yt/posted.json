@@ -749,10 +749,11 @@
   "url": "https://www.youtube.com/watch?v=cnhWRPi2U7w"
  },
  "2026-12-12_1200_1212_1200_AZ_dig_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "696cb253-1943-4a36-b715-25e06ad0e41e",
   "for_local": "2026-12-12 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=G2IRWL9OCWg"
  },
  "2026-12-12_1500_DE_historical_jessie": {
   "status": "scheduled",
