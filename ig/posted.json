@@ -538,5 +538,11 @@
   "submission_id": "e61e1977-9a3e-4e20-a436-9b753e2fda4e",
   "for_local": "2026-12-12 12:00",
   "tries": 0
+ },
+ "2026-12-12_1700_1212_1900_TN_tvn_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "e95527ef-9602-4e06-bd72-0a1499ec7bd9",
+  "for_local": "2026-12-12 17:00",
+  "tries": 0
  }
 }

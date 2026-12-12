@@ -753,5 +753,17 @@
   "submission_id": "40d5f2fd-5304-4ecc-b87e-6359f3f4cbb5",
   "for_local": "2026-12-12 12:00",
   "tries": 0
+ },
+ "2026-12-12_1500_DE_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "7c3441a9-ebd2-4a2e-a706-f86146f8397a",
+  "for_local": "2026-12-12 15:00",
+  "tries": 0
+ },
+ "2026-12-12_1700_1212_1900_TN_tvn_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "0be6b083-8e44-42ac-90f8-d2d1ca9d25db",
+  "for_local": "2026-12-12 17:00",
+  "tries": 0
  }
 }
