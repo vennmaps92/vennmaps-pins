@@ -765,5 +765,11 @@
   "submission_id": "0be6b083-8e44-42ac-90f8-d2d1ca9d25db",
   "for_local": "2026-12-12 17:00",
   "tries": 0
+ },
+ "2026-12-12_2100_CA_weird_town_names": {
+  "status": "scheduled",
+  "submission_id": "302da3c9-a446-41fc-ba77-2b702a8c31ee",
+  "for_local": "2026-12-12 21:00",
+  "tries": 0
  }
 }
