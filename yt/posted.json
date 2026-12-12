@@ -742,9 +742,16 @@
   "url": "https://www.youtube.com/watch?v=mONTjr1CRMQ"
  },
  "2026-12-11_1900_1211_1900_WA_load_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "afa127a5-8715-4fd1-8cf7-b996106a76bf",
   "for_local": "2026-12-11 19:00",
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=cnhWRPi2U7w"
+ },
+ "2026-12-12_1200_1212_1200_AZ_dig_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "696cb253-1943-4a36-b715-25e06ad0e41e",
+  "for_local": "2026-12-12 12:00",
   "tries": 0
  }
 }
