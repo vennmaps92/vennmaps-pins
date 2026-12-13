@@ -756,21 +756,29 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7718494488364109086"
  },
  "2026-12-12_1500_DE_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "7c3441a9-ebd2-4a2e-a706-f86146f8397a",
   "for_local": "2026-12-12 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7718540699985022221"
  },
  "2026-12-12_1700_1212_1900_TN_tvn_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "0be6b083-8e44-42ac-90f8-d2d1ca9d25db",
   "for_local": "2026-12-12 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7718571810513521950"
  },
  "2026-12-12_2100_CA_weird_town_names": {
   "status": "scheduled",
   "submission_id": "302da3c9-a446-41fc-ba77-2b702a8c31ee",
   "for_local": "2026-12-12 21:00",
+  "tries": 0
+ },
+ "2026-12-13_0900_1213_1200_MA_river_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "9d57feb7-76ed-4573-ad0e-58d17a58d6de",
+  "for_local": "2026-12-13 09:00",
   "tries": 0
  }
 }
