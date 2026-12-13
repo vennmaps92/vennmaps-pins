@@ -548,10 +548,11 @@
   "url": "https://www.instagram.com/reel/Dg3i0Oeg9aW/"
  },
  "2026-12-13_0900_1213_1200_MA_river_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "7057b465-5512-49ac-90de-96c3bd02d777",
   "for_local": "2026-12-13 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/Dg5Qk5RowQe/"
  },
  "2026-12-13_1900_1213_1900_MD_close_holiday_tiktok": {
   "status": "scheduled",

@@ -777,10 +777,11 @@
   "url": "https://www.youtube.com/watch?v=xkm6QLFO7gY"
  },
  "2026-12-13_0900_1213_1200_MA_river_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "2b1adbd8-d940-4ce6-8675-a50bfabcac24",
   "for_local": "2026-12-13 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=t8qMGDi79BM"
  },
  "2026-12-13_1500_IA_historical_jessie": {
   "status": "scheduled",
