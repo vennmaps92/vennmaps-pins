@@ -770,15 +770,22 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7718571810513521950"
  },
  "2026-12-12_2100_CA_weird_town_names": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "302da3c9-a446-41fc-ba77-2b702a8c31ee",
   "for_local": "2026-12-12 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7718633451158605086"
  },
  "2026-12-13_0900_1213_1200_MA_river_holiday_tiktok": {
   "status": "scheduled",
   "submission_id": "9d57feb7-76ed-4573-ad0e-58d17a58d6de",
   "for_local": "2026-12-13 09:00",
+  "tries": 0
+ },
+ "2026-12-13_1500_IA_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "607cb279-ee93-4659-a066-0d6ad7cf1564",
+  "for_local": "2026-12-13 15:00",
   "tries": 0
  }
 }

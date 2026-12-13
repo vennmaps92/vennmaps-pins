@@ -770,15 +770,22 @@
   "url": "https://www.youtube.com/watch?v=YJzcHXTRbLk"
  },
  "2026-12-12_2100_CA_weird_town_names": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "5e2aa20b-304a-4a6e-89c0-368296173af5",
   "for_local": "2026-12-12 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=xkm6QLFO7gY"
  },
  "2026-12-13_0900_1213_1200_MA_river_holiday_tiktok": {
   "status": "scheduled",
   "submission_id": "2b1adbd8-d940-4ce6-8675-a50bfabcac24",
   "for_local": "2026-12-13 09:00",
+  "tries": 0
+ },
+ "2026-12-13_1500_IA_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "addf766b-9a5c-4fb1-b846-1250c0366de2",
+  "for_local": "2026-12-13 15:00",
   "tries": 0
  }
 }
