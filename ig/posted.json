@@ -552,5 +552,11 @@
   "submission_id": "7057b465-5512-49ac-90de-96c3bd02d777",
   "for_local": "2026-12-13 09:00",
   "tries": 0
+ },
+ "2026-12-13_1900_1213_1900_MD_close_holiday_tiktok": {
+  "status": "scheduled",
+  "submission_id": "0d3976cd-782e-4d31-adc0-c8f30635d00c",
+  "for_local": "2026-12-13 19:00",
+  "tries": 0
  }
 }
