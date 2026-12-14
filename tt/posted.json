@@ -791,9 +791,16 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7718911755342204190"
  },
  "2026-12-13_1900_1213_1900_MD_close_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "4ed99a29-8680-4342-b517-aafc2dd5c0d4",
   "for_local": "2026-12-13 19:00",
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7718973637763681567"
+ },
+ "2026-12-14_1200_AZ_geology_strat_column_tiktok": {
+  "status": "scheduled",
+  "submission_id": "752735e3-006a-4043-885e-96f8e7704190",
+  "for_local": "2026-12-14 12:00",
   "tries": 0
  }
 }

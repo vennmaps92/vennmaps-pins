@@ -791,9 +791,16 @@
   "url": "https://www.youtube.com/watch?v=I2Pb4I0jH20"
  },
  "2026-12-13_1900_1213_1900_MD_close_holiday_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "9743cc49-cdfd-4b0a-8f16-f4ede566960c",
   "for_local": "2026-12-13 19:00",
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=CJv225d6FQc"
+ },
+ "2026-12-14_1200_AZ_geology_strat_column_tiktok": {
+  "status": "scheduled",
+  "submission_id": "480c6ce7-7ba6-4500-b7d2-34a731a91e92",
+  "for_local": "2026-12-14 12:00",
   "tries": 0
  }
 }
