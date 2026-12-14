@@ -798,10 +798,11 @@
   "url": "https://www.youtube.com/watch?v=CJv225d6FQc"
  },
  "2026-12-14_1200_AZ_geology_strat_column_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "480c6ce7-7ba6-4500-b7d2-34a731a91e92",
   "for_local": "2026-12-14 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=VhZgVNQ8sAU"
  },
  "2026-12-14_1500_ID_historical_jessie": {
   "status": "scheduled",
