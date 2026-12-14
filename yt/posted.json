@@ -808,5 +808,11 @@
   "submission_id": "fc7a64bf-9109-4a88-abb4-2b7953565ce7",
   "for_local": "2026-12-14 15:00",
   "tries": 0
+ },
+ "2026-12-14_1900_CO_vintage_tiktok": {
+  "status": "scheduled",
+  "submission_id": "3a1335d4-ad45-4ba1-b74f-78297bfc5793",
+  "for_local": "2026-12-14 19:00",
+  "tries": 0
  }
 }
