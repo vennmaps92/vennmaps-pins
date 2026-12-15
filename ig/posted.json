@@ -580,5 +580,11 @@
   "submission_id": "67dd0dcf-4cec-41fe-b219-6b7d392fb419",
   "for_local": "2026-12-15 12:00",
   "tries": 0
+ },
+ "2026-12-15_1900_NJ_dig_a_hole_voiced_don_tiktok": {
+  "status": "scheduled",
+  "submission_id": "d20aaab2-9f40-4dcf-ba45-23466a03ee07",
+  "for_local": "2026-12-15 19:00",
+  "tries": 0
  }
 }
