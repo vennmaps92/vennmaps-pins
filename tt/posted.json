@@ -819,10 +819,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7719344720517844255"
  },
  "2026-12-15_1200_NV_watershed_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "ea219654-e678-4a78-8b90-f8abf0fb29b3",
   "for_local": "2026-12-15 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7719607868734934302"
  },
  "2026-12-15_1500_KS_historical_jessie": {
   "status": "scheduled",

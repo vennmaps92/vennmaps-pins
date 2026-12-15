@@ -576,10 +576,11 @@
   "url": "https://www.instagram.com/reel/Dg859AyBD2A/"
  },
  "2026-12-15_1200_NV_watershed_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "67dd0dcf-4cec-41fe-b219-6b7d392fb419",
   "for_local": "2026-12-15 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/Dg-uxFqKqPW/"
  },
  "2026-12-15_1900_NJ_dig_a_hole_voiced_don_tiktok": {
   "status": "scheduled",
