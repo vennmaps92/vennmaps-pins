@@ -586,5 +586,11 @@
   "submission_id": "d20aaab2-9f40-4dcf-ba45-23466a03ee07",
   "for_local": "2026-12-15 19:00",
   "tries": 0
+ },
+ "2026-12-15_1700_YOSE_layer_build": {
+  "status": "scheduled",
+  "submission_id": "69ddd0da-548d-4184-9c21-ba27f36ebfcb",
+  "for_local": "2026-12-15 17:00",
+  "tries": 0
  }
 }
