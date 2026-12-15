@@ -805,10 +805,11 @@
   "url": "https://www.youtube.com/watch?v=VhZgVNQ8sAU"
  },
  "2026-12-14_1500_ID_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "fc7a64bf-9109-4a88-abb4-2b7953565ce7",
   "for_local": "2026-12-14 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=MJoTco2tJYA"
  },
  "2026-12-14_1900_CO_vintage_tiktok": {
   "status": "scheduled",
