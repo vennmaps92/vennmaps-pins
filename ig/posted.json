@@ -569,9 +569,16 @@
   "url": "https://www.instagram.com/reel/Dg8J-CMzKxc/"
  },
  "2026-12-14_1900_CO_vintage_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "b68db458-ed88-47f8-84d6-4d1cbe7ef06b",
   "for_local": "2026-12-14 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/Dg859AyBD2A/"
+ },
+ "2026-12-15_1200_NV_watershed_tiktok": {
+  "status": "scheduled",
+  "submission_id": "67dd0dcf-4cec-41fe-b219-6b7d392fb419",
+  "for_local": "2026-12-15 12:00",
   "tries": 0
  }
 }

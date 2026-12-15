@@ -812,9 +812,16 @@
   "url": "https://www.youtube.com/watch?v=MJoTco2tJYA"
  },
  "2026-12-14_1900_CO_vintage_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "3a1335d4-ad45-4ba1-b74f-78297bfc5793",
   "for_local": "2026-12-14 19:00",
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=3I5SOiEFIIs"
+ },
+ "2026-12-15_1200_NV_watershed_tiktok": {
+  "status": "scheduled",
+  "submission_id": "542330de-a894-4eba-b86f-8ba7412faf0e",
+  "for_local": "2026-12-15 12:00",
   "tries": 0
  }
 }

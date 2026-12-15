@@ -245,10 +245,11 @@
   "url": "https://www.instagram.com/p/Dg5XnQTiRuU/"
  },
  "2026-12-14_1800_MT_rg": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "aac16b87-c69f-443e-b9f1-1704d90bc950",
   "for_local": "2026-12-14 18:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/Dg8zL-hjMYp/"
  },
  "2026-12-15_0900_IL_layers": {
   "status": "scheduled",
