@@ -823,5 +823,11 @@
   "submission_id": "542330de-a894-4eba-b86f-8ba7412faf0e",
   "for_local": "2026-12-15 12:00",
   "tries": 0
+ },
+ "2026-12-15_1500_KS_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "88f495bd-7068-43a6-b411-d18bca6f33ef",
+  "for_local": "2026-12-15 15:00",
+  "tries": 0
  }
 }
