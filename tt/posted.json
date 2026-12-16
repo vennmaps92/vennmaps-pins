@@ -851,5 +851,17 @@
   "submission_id": "e484ee9a-1af3-46a4-82b1-8bbe9bf91f77",
   "for_local": "2026-12-16 12:00",
   "tries": 0
+ },
+ "2026-12-16_1500_LA_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "30d3d9ed-c59e-4981-aa44-21a1688d1efb",
+  "for_local": "2026-12-16 15:00",
+  "tries": 0
+ },
+ "2026-12-16_1700_SHEN_hike_stonyman": {
+  "status": "scheduled",
+  "submission_id": "3c9f27b6-b541-4d52-b4ce-f96b33034100",
+  "for_local": "2026-12-16 17:00",
+  "tries": 0
  }
 }
