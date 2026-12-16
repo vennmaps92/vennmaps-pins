@@ -833,10 +833,11 @@
   "url": "https://www.youtube.com/watch?v=ohcor-nu6oA"
  },
  "2026-12-15_1900_NJ_dig_a_hole_voiced_don_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "2a4e9b8d-6f97-4922-aa62-ad6055e7da6f",
   "for_local": "2026-12-15 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=6SmzfrWlWk0"
  },
  "2026-12-15_1700_YOSE_layer_build": {
   "status": "posted",
@@ -844,5 +845,11 @@
   "for_local": "2026-12-15 17:00",
   "tries": 0,
   "url": "https://www.youtube.com/watch?v=KzRGetppjYs"
+ },
+ "2026-12-16_1200_CO_every_river_voiced_emma_tiktok": {
+  "status": "scheduled",
+  "submission_id": "7f83a15c-275d-4c9d-be27-8522e187e2e9",
+  "for_local": "2026-12-16 12:00",
+  "tries": 0
  }
 }
