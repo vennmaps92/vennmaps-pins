@@ -264,5 +264,11 @@
   "for_local": "2026-12-16 09:00",
   "tries": 0,
   "url": "https://www.instagram.com/p/DhA_BULFgFP/"
+ },
+ "2026-12-17_0900_GA_uc": {
+  "status": "scheduled",
+  "submission_id": "26a5f2e0-7b8a-46f7-b214-fe4a6c2495d8",
+  "for_local": "2026-12-17 09:00",
+  "tries": 0
  }
 }
