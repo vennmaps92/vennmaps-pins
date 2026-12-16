@@ -259,9 +259,10 @@
   "url": "https://www.instagram.com/p/Dg-aPMcFrEx/"
  },
  "2026-12-16_0900_OH_carousel": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "72c732c4-6f66-4377-8dee-1075189dc506",
   "for_local": "2026-12-16 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DhA_BULFgFP/"
  }
 }
