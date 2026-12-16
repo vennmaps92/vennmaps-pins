@@ -847,10 +847,11 @@
   "url": "https://www.youtube.com/watch?v=KzRGetppjYs"
  },
  "2026-12-16_1200_CO_every_river_voiced_emma_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "7f83a15c-275d-4c9d-be27-8522e187e2e9",
   "for_local": "2026-12-16 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=ddG58ZIKLH8"
  },
  "2026-12-16_1500_LA_historical_jessie": {
   "status": "scheduled",

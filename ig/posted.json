@@ -597,10 +597,11 @@
   "url": "https://www.instagram.com/reel/Dg_RIY3BtX8/"
  },
  "2026-12-16_1200_CO_every_river_voiced_emma_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "c8cd31bc-f9f7-4afc-b61b-7081220fdace",
   "for_local": "2026-12-16 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhBTkGCsM9m/"
  },
  "2026-12-16_1700_SHEN_hike_stonyman": {
   "status": "scheduled",
