@@ -826,10 +826,11 @@
   "url": "https://www.youtube.com/watch?v=q_7h7Sl5KvI"
  },
  "2026-12-15_1500_KS_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "88f495bd-7068-43a6-b411-d18bca6f33ef",
   "for_local": "2026-12-15 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=ohcor-nu6oA"
  },
  "2026-12-15_1900_NJ_dig_a_hole_voiced_don_tiktok": {
   "status": "scheduled",
@@ -838,9 +839,10 @@
   "tries": 0
  },
  "2026-12-15_1700_YOSE_layer_build": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "d8f908d6-6a5f-4e8c-9d47-7ebc62b77793",
   "for_local": "2026-12-15 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=KzRGetppjYs"
  }
 }

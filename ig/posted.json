@@ -589,9 +589,10 @@
   "tries": 0
  },
  "2026-12-15_1700_YOSE_layer_build": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "69ddd0da-548d-4184-9c21-ba27f36ebfcb",
   "for_local": "2026-12-15 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/Dg_RIY3BtX8/"
  }
 }

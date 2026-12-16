@@ -826,10 +826,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7719607868734934302"
  },
  "2026-12-15_1500_KS_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "7f3ead33-1397-4542-a6b4-5033746c2fee",
   "for_local": "2026-12-15 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7719654010629770510"
  },
  "2026-12-15_1900_NJ_dig_a_hole_voiced_don_tiktok": {
   "status": "scheduled",
@@ -838,9 +839,10 @@
   "tries": 0
  },
  "2026-12-15_1700_YOSE_layer_build": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "eda68541-afb8-4e69-821b-fb604dcfb4fa",
   "for_local": "2026-12-15 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7719685134018006302"
  }
 }
