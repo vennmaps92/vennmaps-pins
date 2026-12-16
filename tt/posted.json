@@ -863,5 +863,11 @@
   "submission_id": "3c9f27b6-b541-4d52-b4ce-f96b33034100",
   "for_local": "2026-12-16 17:00",
   "tries": 0
+ },
+ "2026-12-16_1900_WY_then_vs_now_voiced_jessie_tiktok": {
+  "status": "scheduled",
+  "submission_id": "81f749a9-02b3-470c-be8a-09d35a2f81c4",
+  "for_local": "2026-12-16 19:00",
+  "tries": 0
  }
 }
