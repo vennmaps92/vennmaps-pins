@@ -898,5 +898,11 @@
   "submission_id": "4e9fa60f-a1c9-4a95-b72b-394eb1469f5c",
   "for_local": "2026-12-17 17:00",
   "tries": 0
+ },
+ "2026-12-17_1900_NY_how_close_tiktok": {
+  "status": "scheduled",
+  "submission_id": "c682f936-9fe8-4ec4-bfb9-bc1334813737",
+  "for_local": "2026-12-17 19:00",
+  "tries": 0
  }
 }
