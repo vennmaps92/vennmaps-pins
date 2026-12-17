@@ -622,5 +622,11 @@
   "submission_id": "b829d7bc-87fe-40cd-8c74-7841efe67d6f",
   "for_local": "2026-12-17 12:00",
   "tries": 0
+ },
+ "2026-12-17_1700_CRLA_hike_long_pacificcrest": {
+  "status": "scheduled",
+  "submission_id": "e48914fe-cc6b-4b6d-bda0-f9f77763f4fb",
+  "for_local": "2026-12-17 17:00",
+  "tries": 0
  }
 }

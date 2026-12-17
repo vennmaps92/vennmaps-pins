@@ -875,15 +875,28 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720086923556965663"
  },
  "2026-12-16_2100_AZ_where_the_water_goes": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "ee10ae03-efd9-4e98-95cc-93ba3af27043",
   "for_local": "2026-12-16 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720117779277384990"
  },
  "2026-12-17_1200_TX_loading_reveal_tiktok": {
   "status": "scheduled",
   "submission_id": "a85eb7ed-621e-417d-93a2-c4ce190266ee",
   "for_local": "2026-12-17 12:00",
+  "tries": 0
+ },
+ "2026-12-17_1500_ME_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "82be1592-40f6-4310-9b24-93bfa8fde405",
+  "for_local": "2026-12-17 15:00",
+  "tries": 0
+ },
+ "2026-12-17_1700_CRLA_hike_long_pacificcrest": {
+  "status": "scheduled",
+  "submission_id": "4e9fa60f-a1c9-4a95-b72b-394eb1469f5c",
+  "for_local": "2026-12-17 17:00",
   "tries": 0
  }
 }
