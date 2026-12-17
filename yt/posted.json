@@ -861,10 +861,11 @@
   "url": "https://www.youtube.com/watch?v=jc_1XReUbbs"
  },
  "2026-12-16_1700_SHEN_hike_stonyman": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "e4e5393c-fa0e-451c-94e5-f4f14e88bd12",
   "for_local": "2026-12-16 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=1ZFF7JM9Vkw"
  },
  "2026-12-16_1900_WY_then_vs_now_voiced_jessie_tiktok": {
   "status": "scheduled",

@@ -861,10 +861,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720025257653849358"
  },
  "2026-12-16_1700_SHEN_hike_stonyman": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "3c9f27b6-b541-4d52-b4ce-f96b33034100",
   "for_local": "2026-12-16 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720056407554411806"
  },
  "2026-12-16_1900_WY_then_vs_now_voiced_jessie_tiktok": {
   "status": "scheduled",

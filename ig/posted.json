@@ -604,10 +604,11 @@
   "url": "https://www.instagram.com/reel/DhBTkGCsM9m/"
  },
  "2026-12-16_1700_SHEN_hike_stonyman": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "25bc1b76-72d5-479a-a4b7-47c79772f413",
   "for_local": "2026-12-16 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhB16oxxIAe/"
  },
  "2026-12-16_1900_WY_then_vs_now_voiced_jessie_tiktok": {
   "status": "scheduled",
