@@ -37,8 +37,9 @@ for c, p in LONGM.items():
     for t in p["trails"]: items.append({"park": c, "kind": "long", "t": t, "video": f"{c}_hike_{t['id']}.mp4"})
 items = [i for i in items if i["video"] not in locked_vids]
 shop = {c for c, p in META.items() if p["in_shop"]}
+for c, v in LONGM.items(): META.setdefault(c, v)   # non-park areas (MBSW) live only in meta_long
 N = len(items); NK = {k: sum(1 for i in items if i["kind"] == k) for k in ("build", "hike", "long")}
-PIN = {1: "BIBE_hike_long_outermountain.mp4"}   # Alan asked for the Outer Mountain Loop (Dec 16)
+PIN = {1: "BIBE_hike_long_outermountain.mp4", 4: "GRCA_hike_long_rimtorim.mp4", 8: "MBSW_hike_long_fourpass.mp4"}   # Alan asked for these (Dec 16)
 order = []; last = {}; pool = items[:]
 for d in range(N):
     if d in PIN:
@@ -56,11 +57,16 @@ for d in range(N):
         sc += (25 if c in shop else 0) * (1 - d / N) + R.random() * 6
         if best is None or sc > best[0]: best = (sc, i)
     i = best[1]; pool.remove(i); order.append(i); last[i["park"]] = d
-def tag(p): return "#" + re.sub(r"[^a-z0-9]", "", p["short"].lower()) + ("nationalpark" if "Park" in p["name"] else "")
+def tag(p):
+    if "Wilderness" in p["name"]: return "#maroonbells"
+    return "#" + re.sub(r"[^a-z0-9]", "", p["short"].lower()) + ("nationalpark" if "Park" in p["name"] else "")
 def shop_line(c, p):
+    if "Wilderness" in p["name"]: return f"Want this map in the shop? Comment below. {len(shop)} national parks are already on Etsy: VennMaps (link in bio)."
     if c in shop: return "Prints in 12x18 and 24x36 on Etsy: VennMaps (link in bio)."
     return f"Want {p['short']} in the shop? Comment below. {len(shop)} other national parks are already on Etsy: VennMaps (link in bio)."
-def credit(c): return "Map data: @usgs · @nationalparkservice" + (f" · @{H[c]}" if c in H else "")
+def credit(c):
+    if c == "MBSW": return "Map data: @usgs · @openstreetmap"
+    return "Map data: @usgs · @nationalparkservice" + (f" · @{H[c]}" if c in H else "")
 def the(title): return title if re.match(r"^(the|[A-Z][a-z]+ [A-Z][a-z]+ Trail$)", title, re.I) is None or title.lower().startswith("the ") else title
 new = {"tt": [], "yt": [], "ig": []}
 for d, i in enumerate(order):
@@ -77,9 +83,15 @@ for d, i in enumerate(order):
         itags = [tag(p), "#nationalparks", "#geology", "#maps", "#vennmaps"]
     else:
         t = i["t"]; series = "Park Hike"
-        t = dict(t, unit=re.sub(r"\s+of [A-Z][^·(]*\(\d{4}\)", "", t["unit"] or "").split(" · ")[0].rstrip("…").strip())
+        t = dict(t, unit=re.sub(r"\s+of [A-Z][^·(]*\(\d{4}\)", "", t["unit"] or ""))
+        if t["unit"].endswith("…"): t["unit"] = t["unit"].split(" · ")[0].rstrip("…").strip()
         rock = (f" Underfoot: {t['unit']}" + (f" ({t['age']})." if t["age"] else ".")) if t["unit"] else ""
-        if i["kind"] == "long" and t["miles"] >= 8:
+        if t["id"] == "long_rimtorim":
+            hook = (f"Type 2 fun: Rim to Rim across the Grand Canyon on a geology map 🥾 {t['miles']} miles, "
+                    f"{t['down']:,} ft down to the Colorado River and {t['up']:,} ft back up to the South Rim. "
+                    f"Down through nearly 2 billion years of rock and back out. Have you done it, or is it on your list? 👇")
+            title = "Rim to Rim across the Grand Canyon on a geology map"
+        elif i["kind"] == "long" and t["miles"] >= 8:
             hook = (f"Type 2 fun: {t['miles']} miles of the {t['title']} in {p['short']}, on a geology map 🥾 "
                     f"+{t['up']:,} ft of climbing, high point {t['max_ft']:,} ft.{rock} Would you do the whole thing? 👇")
             title = f"{t['miles']} miles of the {t['title']} on a geology map"
@@ -92,6 +104,8 @@ for d, i in enumerate(order):
         title = title.replace("the The ", "the ")
         ttags = [tag(p), "#nationalparks", "#hiking", "#backpacking" if i["kind"] == "long" else "#trails", "#geology", "#geologytok", "#mapart", "#vennmaps"]
         itags = [tag(p), "#nationalparks", "#hiking", "#geology", "#vennmaps"]
+    if c == "MBSW":
+        ttags = [x.replace("#nationalparks", "#colorado") for x in ttags]; itags = [x.replace("#nationalparks", "#colorado") for x in itags]
     key = f"{day.isoformat()}_{s.replace(':','')}_{stem}"
     base = {"key": key, "when_local": f"{day.isoformat()} {s}", "when_utc": utc, "state": c, "series": series,
             "video": i["video"], "ai_voice": False}
