@@ -882,10 +882,11 @@
   "url": "https://www.youtube.com/watch?v=cwTSO1nAPVQ"
  },
  "2026-12-17_1200_TX_loading_reveal_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "263ef7b3-218b-44c5-a456-cba338fd86f2",
   "for_local": "2026-12-17 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=aqKc6VfW-80"
  },
  "2026-12-17_1500_ME_historical_jessie": {
   "status": "scheduled",

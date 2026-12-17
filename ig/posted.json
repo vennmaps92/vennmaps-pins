@@ -618,10 +618,11 @@
   "url": "https://www.instagram.com/reel/DhCDjnXt38i/"
  },
  "2026-12-17_1200_TX_loading_reveal_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "b829d7bc-87fe-40cd-8c74-7841efe67d6f",
   "for_local": "2026-12-17 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhD4Xz-xVBi/"
  },
  "2026-12-17_1700_CRLA_hike_long_pacificcrest": {
   "status": "scheduled",

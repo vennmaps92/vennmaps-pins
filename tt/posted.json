@@ -882,10 +882,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720117779277384990"
  },
  "2026-12-17_1200_TX_loading_reveal_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "a85eb7ed-621e-417d-93a2-c4ce190266ee",
   "for_local": "2026-12-17 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720349957718363422"
  },
  "2026-12-17_1500_ME_historical_jessie": {
   "status": "scheduled",
