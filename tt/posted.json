@@ -889,10 +889,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720349957718363422"
  },
  "2026-12-17_1500_ME_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "82be1592-40f6-4310-9b24-93bfa8fde405",
   "for_local": "2026-12-17 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720396184233200927"
  },
  "2026-12-17_1700_CRLA_hike_long_pacificcrest": {
   "status": "scheduled",

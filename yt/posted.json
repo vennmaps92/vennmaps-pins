@@ -889,10 +889,11 @@
   "url": "https://www.youtube.com/watch?v=aqKc6VfW-80"
  },
  "2026-12-17_1500_ME_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "5e6ec187-1a9f-425a-ac79-a55180bcc4f6",
   "for_local": "2026-12-17 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=n3c5NXeoiOw"
  },
  "2026-12-17_1700_CRLA_hike_long_pacificcrest": {
   "status": "scheduled",
