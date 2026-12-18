@@ -910,10 +910,11 @@
   "url": "https://www.youtube.com/watch?v=CmtSUTBKucU"
  },
  "2026-12-18_1200_GA_geology_legend_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "51176dab-62d3-421f-81ba-31337a6747f9",
   "for_local": "2026-12-18 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=AjbfVYqrzXU"
  },
  "2026-12-18_1500_MS_historical_jessie": {
   "status": "scheduled",

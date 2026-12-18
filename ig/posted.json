@@ -639,10 +639,11 @@
   "url": "https://www.instagram.com/reel/DhEoWTVTJkN/"
  },
  "2026-12-18_1200_GA_geology_legend_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "914db681-5695-4354-8327-0132db2e4914",
   "for_local": "2026-12-18 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhGdKIfNCq5/"
  },
  "2026-12-18_1700_BIBE_hike_long_outermountain": {
   "status": "scheduled",
