@@ -896,10 +896,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720396184233200927"
  },
  "2026-12-17_1700_CRLA_hike_long_pacificcrest": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "4e9fa60f-a1c9-4a95-b72b-394eb1469f5c",
   "for_local": "2026-12-17 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720427260313996574"
  },
  "2026-12-17_1900_NY_how_close_tiktok": {
   "status": "scheduled",

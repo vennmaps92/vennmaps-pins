@@ -625,10 +625,11 @@
   "url": "https://www.instagram.com/reel/DhD4Xz-xVBi/"
  },
  "2026-12-17_1700_CRLA_hike_long_pacificcrest": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "e48914fe-cc6b-4b6d-bda0-f9f77763f4fb",
   "for_local": "2026-12-17 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhEasvKBdQ9/"
  },
  "2026-12-17_1900_NY_how_close_tiktok": {
   "status": "scheduled",

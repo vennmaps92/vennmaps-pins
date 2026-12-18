@@ -896,10 +896,11 @@
   "url": "https://www.youtube.com/watch?v=n3c5NXeoiOw"
  },
  "2026-12-17_1700_CRLA_hike_long_pacificcrest": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "a661929f-8993-42d8-9003-d732e23bc766",
   "for_local": "2026-12-17 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=SgkUPHuj8q0"
  },
  "2026-12-17_1900_NY_how_close_tiktok": {
   "status": "scheduled",
