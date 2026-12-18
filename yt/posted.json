@@ -917,10 +917,11 @@
   "url": "https://www.youtube.com/watch?v=AjbfVYqrzXU"
  },
  "2026-12-18_1500_MS_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "62e616e1-538a-43af-abfe-99626791bf3c",
   "for_local": "2026-12-18 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=5Mzp6PnLBVw"
  },
  "2026-12-18_1700_BIBE_hike_long_outermountain": {
   "status": "scheduled",

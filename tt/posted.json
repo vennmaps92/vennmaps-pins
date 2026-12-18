@@ -917,10 +917,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720721186916666638"
  },
  "2026-12-18_1500_MS_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "8c6f577d-8553-4a43-8daa-be9cdb2dd8e8",
   "for_local": "2026-12-18 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720767431127469342"
  },
  "2026-12-18_1700_BIBE_hike_long_outermountain": {
   "status": "scheduled",
