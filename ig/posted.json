@@ -649,5 +649,11 @@
   "submission_id": "05cb1e2c-328f-4835-847c-ddda17e9e06f",
   "for_local": "2026-12-18 17:00",
   "tries": 0
+ },
+ "2026-12-18_1900_TN_geology_strat_column_tiktok": {
+  "status": "scheduled",
+  "submission_id": "f99094c8-a8a8-45f7-8685-71a11ffcbdb7",
+  "for_local": "2026-12-18 19:00",
+  "tries": 0
  }
 }
