@@ -932,5 +932,11 @@
   "submission_id": "1f0bdcf7-a7cf-4643-a582-7bc5e404282a",
   "for_local": "2026-12-18 19:00",
   "tries": 0
+ },
+ "2026-12-18_2100_CO-UT_faceoff": {
+  "status": "scheduled",
+  "submission_id": "3fae773e-3f26-4574-8931-ed76896b1e43",
+  "for_local": "2026-12-18 21:00",
+  "tries": 0
  }
 }
