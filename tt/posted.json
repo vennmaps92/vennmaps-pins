@@ -914,5 +914,17 @@
   "submission_id": "21ca5e3a-02c8-4bec-b7dd-87345606de2d",
   "for_local": "2026-12-18 12:00",
   "tries": 0
+ },
+ "2026-12-18_1500_MS_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "8c6f577d-8553-4a43-8daa-be9cdb2dd8e8",
+  "for_local": "2026-12-18 15:00",
+  "tries": 0
+ },
+ "2026-12-18_1700_BIBE_hike_long_outermountain": {
+  "status": "scheduled",
+  "submission_id": "afe75585-562d-44da-826e-fc03f4e7b1da",
+  "for_local": "2026-12-18 17:00",
+  "tries": 0
  }
 }
