@@ -632,9 +632,16 @@
   "url": "https://www.instagram.com/reel/DhEasvKBdQ9/"
  },
  "2026-12-17_1900_NY_how_close_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "788f9aad-7a67-4664-b37b-1c59bbe00d01",
   "for_local": "2026-12-17 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhEoWTVTJkN/"
+ },
+ "2026-12-18_1200_GA_geology_legend_tiktok": {
+  "status": "scheduled",
+  "submission_id": "914db681-5695-4354-8327-0132db2e4914",
+  "for_local": "2026-12-18 12:00",
   "tries": 0
  }
 }

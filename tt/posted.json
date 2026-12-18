@@ -903,9 +903,16 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720427260313996574"
  },
  "2026-12-17_1900_NY_how_close_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "c682f936-9fe8-4ec4-bfb9-bc1334813737",
   "for_local": "2026-12-17 19:00",
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720457985285279006"
+ },
+ "2026-12-18_1200_GA_geology_legend_tiktok": {
+  "status": "scheduled",
+  "submission_id": "21ca5e3a-02c8-4bec-b7dd-87345606de2d",
+  "for_local": "2026-12-18 12:00",
   "tries": 0
  }
 }
