@@ -653,9 +653,16 @@
   "url": "https://www.instagram.com/reel/DhG_hPohIJq/"
  },
  "2026-12-18_1900_TN_geology_strat_column_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "f99094c8-a8a8-45f7-8685-71a11ffcbdb7",
   "for_local": "2026-12-18 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhHNN-bM4rM/"
+ },
+ "2026-12-19_1200_MN_vintage_tiktok": {
+  "status": "scheduled",
+  "submission_id": "511ce235-8070-4167-ad45-5664580c8abd",
+  "for_local": "2026-12-19 12:00",
   "tries": 0
  }
 }
