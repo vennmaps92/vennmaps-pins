@@ -646,10 +646,11 @@
   "url": "https://www.instagram.com/reel/DhGdKIfNCq5/"
  },
  "2026-12-18_1700_BIBE_hike_long_outermountain": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "05cb1e2c-328f-4835-847c-ddda17e9e06f",
   "for_local": "2026-12-18 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhG_hPohIJq/"
  },
  "2026-12-18_1900_TN_geology_strat_column_tiktok": {
   "status": "scheduled",

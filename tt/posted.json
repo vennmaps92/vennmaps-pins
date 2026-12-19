@@ -924,10 +924,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720767431127469342"
  },
  "2026-12-18_1700_BIBE_hike_long_outermountain": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "afe75585-562d-44da-826e-fc03f4e7b1da",
   "for_local": "2026-12-18 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720798400983207199"
  },
  "2026-12-18_1900_TN_geology_strat_column_tiktok": {
   "status": "scheduled",
