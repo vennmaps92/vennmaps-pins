@@ -945,10 +945,11 @@
   "url": "https://www.youtube.com/watch?v=YMRborIbxv8"
  },
  "2026-12-19_1200_MN_vintage_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "95fda929-be97-4119-a39d-0380e6126b03",
   "for_local": "2026-12-19 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=OrvvOqMhGGM"
  },
  "2026-12-19_1500_ND_historical_jessie": {
   "status": "scheduled",

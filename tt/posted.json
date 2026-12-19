@@ -945,10 +945,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720859820164779295"
  },
  "2026-12-19_1200_MN_vintage_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "186e6873-24cc-4da7-87b9-8b3f39855b9a",
   "for_local": "2026-12-19 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7721092086598028574"
  },
  "2026-12-19_1500_ND_historical_jessie": {
   "status": "scheduled",
