@@ -938,15 +938,28 @@
   "url": "https://www.youtube.com/watch?v=yQm8OkuEVQw"
  },
  "2026-12-18_2100_CO-UT_faceoff": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "3fae773e-3f26-4574-8931-ed76896b1e43",
   "for_local": "2026-12-18 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=YMRborIbxv8"
  },
  "2026-12-19_1200_MN_vintage_tiktok": {
   "status": "scheduled",
   "submission_id": "95fda929-be97-4119-a39d-0380e6126b03",
   "for_local": "2026-12-19 12:00",
+  "tries": 0
+ },
+ "2026-12-19_1500_ND_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "c7220bda-d2bc-4254-87a3-d71988090bf7",
+  "for_local": "2026-12-19 15:00",
+  "tries": 0
+ },
+ "2026-12-19_1700_NM_watershed_tiktok": {
+  "status": "scheduled",
+  "submission_id": "4b490dcf-4851-4c4a-8d5e-17d095ac05cd",
+  "for_local": "2026-12-19 17:00",
   "tries": 0
  }
 }

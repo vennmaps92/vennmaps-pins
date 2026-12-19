@@ -938,15 +938,28 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7720829251800321311"
  },
  "2026-12-18_2100_CO-UT_faceoff": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "35ffdbd1-8b4d-43a6-812d-4859f37ac1e6",
   "for_local": "2026-12-18 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7720859820164779295"
  },
  "2026-12-19_1200_MN_vintage_tiktok": {
   "status": "scheduled",
   "submission_id": "186e6873-24cc-4da7-87b9-8b3f39855b9a",
   "for_local": "2026-12-19 12:00",
+  "tries": 0
+ },
+ "2026-12-19_1500_ND_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "065cb24d-4892-4990-b06b-7ebe5bfe56fe",
+  "for_local": "2026-12-19 15:00",
+  "tries": 0
+ },
+ "2026-12-19_1700_NM_watershed_tiktok": {
+  "status": "scheduled",
+  "submission_id": "8dca273b-1781-4e8f-8a13-842c3dc0eab2",
+  "for_local": "2026-12-19 17:00",
   "tries": 0
  }
 }
