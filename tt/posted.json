@@ -961,5 +961,11 @@
   "submission_id": "8dca273b-1781-4e8f-8a13-842c3dc0eab2",
   "for_local": "2026-12-19 17:00",
   "tries": 0
+ },
+ "2026-12-19_2100_GRTE_hike_deathcanyon": {
+  "status": "scheduled",
+  "submission_id": "3e7bd81b-47bc-4455-b3d8-3335f0f60862",
+  "for_local": "2026-12-19 21:00",
+  "tries": 0
  }
 }
