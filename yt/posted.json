@@ -995,5 +995,11 @@
   "submission_id": "1f5d573c-de24-4a0f-910b-d2f7ae02e53a",
   "for_local": "2026-12-20 19:00",
   "tries": 0
+ },
+ "2026-12-20_2100_IN_guess_the_state": {
+  "status": "scheduled",
+  "submission_id": "73753cc3-1f22-4707-8028-49e7754877ef",
+  "for_local": "2026-12-20 21:00",
+  "tries": 0
  }
 }
