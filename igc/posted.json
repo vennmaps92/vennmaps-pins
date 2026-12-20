@@ -285,5 +285,11 @@
   "for_local": "2026-12-19 09:00",
   "tries": 0,
   "url": "https://www.instagram.com/p/DhIta6GCVST/"
+ },
+ "2026-12-20_1800_WY_rg": {
+  "status": "scheduled",
+  "submission_id": "74ff8dc5-f0bd-4968-80e3-8475c7f37585",
+  "for_local": "2026-12-20 18:00",
+  "tries": 0
  }
 }
