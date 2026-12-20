@@ -987,10 +987,11 @@
   "url": "https://www.youtube.com/watch?v=hkZtOqovrS0"
  },
  "2026-12-20_1500_NE_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "1ea41082-c417-4c5d-8a6f-3bef2a0714c8",
   "for_local": "2026-12-20 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=xMI035ha88g"
  },
  "2026-12-20_1900_MN_every_river_voiced_emma_tiktok": {
   "status": "scheduled",

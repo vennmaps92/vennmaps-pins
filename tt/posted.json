@@ -987,10 +987,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7721447776856395039"
  },
  "2026-12-20_1500_NE_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "4b0b18d5-3392-47f4-9642-4e873402dafe",
   "for_local": "2026-12-20 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7721509395376377101"
  },
  "2026-12-20_1900_MN_every_river_voiced_emma_tiktok": {
   "status": "scheduled",
