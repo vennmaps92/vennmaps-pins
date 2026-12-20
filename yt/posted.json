@@ -952,21 +952,35 @@
   "url": "https://www.youtube.com/watch?v=OrvvOqMhGGM"
  },
  "2026-12-19_1500_ND_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "c7220bda-d2bc-4254-87a3-d71988090bf7",
   "for_local": "2026-12-19 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=VKml-lWjlrc"
  },
  "2026-12-19_1700_NM_watershed_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "4b490dcf-4851-4c4a-8d5e-17d095ac05cd",
   "for_local": "2026-12-19 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=PEtBJOHa5VI"
  },
  "2026-12-19_2100_GRTE_hike_deathcanyon": {
   "status": "scheduled",
   "submission_id": "dd015f74-d06b-44bc-8383-a21e68d05299",
   "for_local": "2026-12-19 21:00",
+  "tries": 0
+ },
+ "2026-12-20_0900_VA_dig_a_hole_voiced_don_tiktok": {
+  "status": "scheduled",
+  "submission_id": "0a2d1bef-d47f-4b3d-a8b8-d4df10666414",
+  "for_local": "2026-12-20 09:00",
+  "tries": 0
+ },
+ "2026-12-20_1100_SHEN_layer_build": {
+  "status": "scheduled",
+  "submission_id": "56da0544-2929-43e7-8343-cab977349892",
+  "for_local": "2026-12-20 11:00",
   "tries": 0
  }
 }
