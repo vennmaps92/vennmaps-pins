@@ -674,10 +674,11 @@
   "url": "https://www.instagram.com/reel/DhJkRw-iTBS/"
  },
  "2026-12-19_2100_GRTE_hike_deathcanyon": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "edd86cc7-cf6f-4426-b354-9f1a361b5a3a",
   "for_local": "2026-12-19 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhJ_rolB0lr/"
  },
  "2026-12-20_0900_VA_dig_a_hole_voiced_don_tiktok": {
   "status": "scheduled",
