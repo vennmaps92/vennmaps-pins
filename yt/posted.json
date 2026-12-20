@@ -973,16 +973,18 @@
   "url": "https://www.youtube.com/watch?v=fXNreoM5sm4"
  },
  "2026-12-20_0900_VA_dig_a_hole_voiced_don_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "0a2d1bef-d47f-4b3d-a8b8-d4df10666414",
   "for_local": "2026-12-20 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=Iv-MgFhcAkE"
  },
  "2026-12-20_1100_SHEN_layer_build": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "56da0544-2929-43e7-8343-cab977349892",
   "for_local": "2026-12-20 11:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=hkZtOqovrS0"
  },
  "2026-12-20_1500_NE_historical_jessie": {
   "status": "scheduled",

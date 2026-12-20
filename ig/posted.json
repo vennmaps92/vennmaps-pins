@@ -681,16 +681,18 @@
   "url": "https://www.instagram.com/reel/DhJ_rolB0lr/"
  },
  "2026-12-20_0900_VA_dig_a_hole_voiced_don_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "397779a1-a1a1-47a9-8451-46c75f905923",
   "for_local": "2026-12-20 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhLSI67Ovdu/"
  },
  "2026-12-20_1100_SHEN_layer_build": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "525ec67a-4d77-4f44-b6dd-c839821cdc1c",
   "for_local": "2026-12-20 11:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhLf5x7R-r1/"
  },
  "2026-12-20_1900_MN_every_river_voiced_emma_tiktok": {
   "status": "scheduled",
