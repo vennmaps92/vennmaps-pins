@@ -994,15 +994,22 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7721509395376377101"
  },
  "2026-12-20_1900_MN_every_river_voiced_emma_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "75bd64e7-b5f4-414b-a243-ee2629efeaac",
   "for_local": "2026-12-20 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7721571257350737182"
  },
  "2026-12-20_2100_IN_guess_the_state": {
   "status": "scheduled",
   "submission_id": "776fb8df-de2d-4f5c-8f5b-dc02f701582d",
   "for_local": "2026-12-20 21:00",
+  "tries": 0
+ },
+ "2026-12-21_1200_TX_then_vs_now_voiced_jessie_tiktok": {
+  "status": "scheduled",
+  "submission_id": "52796e03-626a-4dfa-8beb-41ce9ad4d95b",
+  "for_local": "2026-12-21 12:00",
   "tries": 0
  }
 }

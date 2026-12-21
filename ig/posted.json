@@ -695,9 +695,16 @@
   "url": "https://www.instagram.com/reel/DhLf5x7R-r1/"
  },
  "2026-12-20_1900_MN_every_river_voiced_emma_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "862ac87a-c87a-4b7d-90cc-119f03400dc1",
   "for_local": "2026-12-20 19:00",
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhMWxbTIzn2/"
+ },
+ "2026-12-21_1200_TX_then_vs_now_voiced_jessie_tiktok": {
+  "status": "scheduled",
+  "submission_id": "dde3280a-fdf7-42fa-8e53-8f130b065ecf",
+  "for_local": "2026-12-21 12:00",
   "tries": 0
  }
 }
