@@ -1008,10 +1008,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7721602126010420511"
  },
  "2026-12-21_1200_TX_then_vs_now_voiced_jessie_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "52796e03-626a-4dfa-8beb-41ce9ad4d95b",
   "for_local": "2026-12-21 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7721834293613382942"
  },
  "2026-12-21_1500_NH_historical_jessie": {
   "status": "scheduled",
