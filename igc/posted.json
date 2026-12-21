@@ -294,9 +294,10 @@
   "url": "https://www.instagram.com/p/DhMP97qFRKJ/"
  },
  "2026-12-21_0900_OH_layers": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "21f9fc00-da70-4bb4-b846-156158e14d0c",
   "for_local": "2026-12-21 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DhN2_v8FXdJ/"
  }
 }
