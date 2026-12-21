@@ -706,5 +706,11 @@
   "submission_id": "dde3280a-fdf7-42fa-8e53-8f130b065ecf",
   "for_local": "2026-12-21 12:00",
   "tries": 0
+ },
+ "2026-12-21_1700_GRCA_hike_long_rimtorim": {
+  "status": "scheduled",
+  "submission_id": "526bf553-a352-4a01-adb8-c872359cf347",
+  "for_local": "2026-12-21 17:00",
+  "tries": 0
  }
 }

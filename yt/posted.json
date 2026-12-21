@@ -1001,15 +1001,28 @@
   "url": "https://www.youtube.com/watch?v=HgJFgGDunPA"
  },
  "2026-12-20_2100_IN_guess_the_state": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "73753cc3-1f22-4707-8028-49e7754877ef",
   "for_local": "2026-12-20 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=dM_VXT2ATho"
  },
  "2026-12-21_1200_TX_then_vs_now_voiced_jessie_tiktok": {
   "status": "scheduled",
   "submission_id": "938f597a-8f14-484a-968b-23e1161435dd",
   "for_local": "2026-12-21 12:00",
+  "tries": 0
+ },
+ "2026-12-21_1500_NH_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "7646e36e-7816-4dab-b094-eb7bb4e9ec2d",
+  "for_local": "2026-12-21 15:00",
+  "tries": 0
+ },
+ "2026-12-21_1700_GRCA_hike_long_rimtorim": {
+  "status": "scheduled",
+  "submission_id": "14a951b6-202d-48da-90b1-e0830ce21fb8",
+  "for_local": "2026-12-21 17:00",
   "tries": 0
  }
 }
