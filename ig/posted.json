@@ -712,5 +712,11 @@
   "submission_id": "526bf553-a352-4a01-adb8-c872359cf347",
   "for_local": "2026-12-21 17:00",
   "tries": 0
+ },
+ "2026-12-21_1900_CA_loading_reveal_tiktok": {
+  "status": "scheduled",
+  "submission_id": "25e0ff17-cd1b-495c-b5b9-7d55436b70a0",
+  "for_local": "2026-12-21 19:00",
+  "tries": 0
  }
 }
