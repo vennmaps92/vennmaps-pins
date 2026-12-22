@@ -1036,10 +1036,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7721942356198493470"
  },
  "2026-12-22_1200_TN_dig_a_hole_voiced_don_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "4a48ed74-8036-4412-b5ef-73308b59cc8e",
   "for_local": "2026-12-22 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7722205402993102110"
  },
  "2026-12-22_1500_OK_historical_jessie": {
   "status": "scheduled",
