@@ -1040,5 +1040,17 @@
   "submission_id": "4a48ed74-8036-4412-b5ef-73308b59cc8e",
   "for_local": "2026-12-22 12:00",
   "tries": 0
+ },
+ "2026-12-22_1500_OK_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "dc2df916-b4b0-4563-8fae-ca7e42ef9bca",
+  "for_local": "2026-12-22 15:00",
+  "tries": 0
+ },
+ "2026-12-22_1700_GLAC_hike_highline": {
+  "status": "scheduled",
+  "submission_id": "a2d5ca88-66b0-44d3-b5d0-bbf8e933e0ac",
+  "for_local": "2026-12-22 17:00",
+  "tries": 0
  }
 }
