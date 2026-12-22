@@ -1033,5 +1033,11 @@
   "submission_id": "b27b2150-f22a-48b6-bfda-7228ee650e07",
   "for_local": "2026-12-21 19:00",
   "tries": 0
+ },
+ "2026-12-22_1200_TN_dig_a_hole_voiced_don_tiktok": {
+  "status": "scheduled",
+  "submission_id": "4a48ed74-8036-4412-b5ef-73308b59cc8e",
+  "for_local": "2026-12-22 12:00",
+  "tries": 0
  }
 }
