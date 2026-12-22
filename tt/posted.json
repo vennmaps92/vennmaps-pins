@@ -1029,10 +1029,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7721911634247109918"
  },
  "2026-12-21_1900_CA_loading_reveal_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "b27b2150-f22a-48b6-bfda-7228ee650e07",
   "for_local": "2026-12-21 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7721942356198493470"
  },
  "2026-12-22_1200_TN_dig_a_hole_voiced_don_tiktok": {
   "status": "scheduled",
