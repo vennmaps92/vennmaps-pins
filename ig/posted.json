@@ -709,10 +709,11 @@
   "url": "https://www.instagram.com/reel/DhOLifDhdyP/"
  },
  "2026-12-21_1700_GRCA_hike_long_rimtorim": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "526bf553-a352-4a01-adb8-c872359cf347",
   "for_local": "2026-12-21 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhOt468qQ6A/"
  },
  "2026-12-21_1900_CA_loading_reveal_tiktok": {
   "status": "scheduled",

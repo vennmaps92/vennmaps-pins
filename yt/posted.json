@@ -1015,16 +1015,18 @@
   "url": "https://www.youtube.com/watch?v=mcazv__DdJI"
  },
  "2026-12-21_1500_NH_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "7646e36e-7816-4dab-b094-eb7bb4e9ec2d",
   "for_local": "2026-12-21 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=jHgLyzyetL4"
  },
  "2026-12-21_1700_GRCA_hike_long_rimtorim": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "14a951b6-202d-48da-90b1-e0830ce21fb8",
   "for_local": "2026-12-21 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=fQJC32ZluWo"
  },
  "2026-12-21_1900_CA_loading_reveal_tiktok": {
   "status": "scheduled",

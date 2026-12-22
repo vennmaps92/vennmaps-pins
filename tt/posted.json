@@ -1015,16 +1015,18 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7721834293613382942"
  },
  "2026-12-21_1500_NH_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "60611526-99ce-4ccc-829c-0abc436e0731",
   "for_local": "2026-12-21 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7721880534506458399"
  },
  "2026-12-21_1700_GRCA_hike_long_rimtorim": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "167e6997-0133-44be-84ef-a4fa76ea160b",
   "for_local": "2026-12-21 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7721911634247109918"
  },
  "2026-12-21_1900_CA_loading_reveal_tiktok": {
   "status": "scheduled",
