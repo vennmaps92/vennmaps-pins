@@ -1080,5 +1080,11 @@
   "submission_id": "405744fc-ed53-4327-af28-22c365d4f485",
   "for_local": "2026-12-23 17:00",
   "tries": 0
+ },
+ "2026-12-23_1900_FL_loading_reveal_tiktok": {
+  "status": "scheduled",
+  "submission_id": "5cd483c7-e408-44a9-b222-3f89cf587dd1",
+  "for_local": "2026-12-23 19:00",
+  "tries": 0
  }
 }
