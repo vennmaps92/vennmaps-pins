@@ -1061,5 +1061,11 @@
   "submission_id": "b3219040-28a2-4f8a-b031-b62fa9b432ba",
   "for_local": "2026-12-22 19:00",
   "tries": 0
+ },
+ "2026-12-23_1200_NY_then_vs_now_voiced_jessie_tiktok": {
+  "status": "scheduled",
+  "submission_id": "46becc26-0668-4fc5-a871-b5b35582a59c",
+  "for_local": "2026-12-23 12:00",
+  "tries": 0
  }
 }
