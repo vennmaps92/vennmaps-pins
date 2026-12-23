@@ -1057,10 +1057,11 @@
   "url": "https://www.youtube.com/watch?v=EG7mjk8zPgU"
  },
  "2026-12-22_1900_AL_every_river_voiced_emma_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "0d1c9c16-8156-4e9d-8eeb-b6e2aad3a04a",
   "for_local": "2026-12-22 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=xCcQpYbhHL0"
  },
  "2026-12-23_1200_NY_then_vs_now_voiced_jessie_tiktok": {
   "status": "scheduled",
