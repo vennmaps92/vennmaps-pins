@@ -308,9 +308,10 @@
   "url": "https://www.instagram.com/p/DhQb4erlUfE/"
  },
  "2026-12-23_0900_IL-IN_faceoff": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "a405056f-1a19-4710-943f-64d0c1c3040b",
   "for_local": "2026-12-23 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/p/DhTAnsyoOVQ/"
  }
 }
