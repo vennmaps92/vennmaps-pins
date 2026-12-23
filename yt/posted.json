@@ -1064,10 +1064,11 @@
   "url": "https://www.youtube.com/watch?v=xCcQpYbhHL0"
  },
  "2026-12-23_1200_NY_then_vs_now_voiced_jessie_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "b50d733f-cc65-4cf0-bdd6-69236202abe6",
   "for_local": "2026-12-23 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=7_ux99fdfaU"
  },
  "2026-12-23_1500_RI_historical_jessie": {
   "status": "scheduled",
