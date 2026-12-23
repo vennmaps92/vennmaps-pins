@@ -748,5 +748,11 @@
   "submission_id": "925ddf8f-c47a-449e-8e70-3b39faee2af5",
   "for_local": "2026-12-23 12:00",
   "tries": 0
+ },
+ "2026-12-23_1700_GRSM_layer_build": {
+  "status": "scheduled",
+  "submission_id": "0323eb78-380b-4f84-8fbd-b3a9d86bc613",
+  "for_local": "2026-12-23 17:00",
+  "tries": 0
  }
 }

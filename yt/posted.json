@@ -1068,5 +1068,17 @@
   "submission_id": "b50d733f-cc65-4cf0-bdd6-69236202abe6",
   "for_local": "2026-12-23 12:00",
   "tries": 0
+ },
+ "2026-12-23_1500_RI_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "2bc2aeec-f3f7-4f6c-9f6d-eafb68678a3f",
+  "for_local": "2026-12-23 15:00",
+  "tries": 0
+ },
+ "2026-12-23_1700_GRSM_layer_build": {
+  "status": "scheduled",
+  "submission_id": "405744fc-ed53-4327-af28-22c365d4f485",
+  "for_local": "2026-12-23 17:00",
+  "tries": 0
  }
 }
