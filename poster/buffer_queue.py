@@ -1,11 +1,11 @@
 """TikTok (tt/) and YouTube Shorts (yt/) through Buffer's free plan.
 
 usage: python poster/buffer_queue.py tt|yt
-Hands each video to Buffer up to 24 h ahead with its exact time, then logs the live
+Hands each video to Buffer up to 24 h (YouTube 36 h) ahead with its exact time, then logs the live
 link after it goes out. Exit code 78 = this platform isn't connected in Buffer yet.
 Pause: add tt/PAUSE or yt/PAUSE. Dry run: checks the key and channel, posts nothing.
-Buffer Free publishes only 1 YouTube Short per 24 h (Dec 2026), so YouTube stays on
-Blotato until the file yt/USE_BUFFER exists. TikTok's cap there is 25 a day.
+Buffer Free publishes only 1 YouTube Short per 24 h (Dec 2026), so YouTube gets one
+a day (scripts/youtube_one_a_day.py); yt/USE_BUFFER switches it from Blotato to Buffer. TikTok's cap there is 25 a day.
 Buffer Free holds 10 waiting posts per channel; we keep at most 8.
 """
 import datetime
@@ -21,7 +21,7 @@ import common as c
 KEY = os.environ.get("BUFFER_API_KEY", "").strip()
 GQL = "https://api.buffer.com"
 UPLOAD = "https://uploads.buffer.com/uploads/url"
-AHEAD_H = 24
+AHEAD_H = {"tt": 24, "yt": 36}
 MAX_WAITING = 8
 NOT_CONNECTED = 78
 SERVICE = {"tt": "tiktok", "yt": "youtube"}
@@ -142,6 +142,20 @@ def follow_up(folder, posted):
     return failed
 
 
+def one_a_day(todo, posted):
+    """Never give Buffer two Shorts for one day, and never post a missed one late:
+    either would use up the next day's only slot."""
+    day_of = {i["key"]: i["when_local"][:10] for i in c.load("yt", "schedule.json", [])}
+    taken = {day_of.get(k) for k, r in posted.items() if r.get("via") == "buffer" and r["status"] != "error"}
+    out = []
+    for i in todo:
+        day = i["when_local"][:10]
+        if day not in taken and c.when(i) > c.utcnow() - datetime.timedelta(minutes=20):
+            taken.add(day)
+            out.append(i)
+    return out
+
+
 def main():
     folder = sys.argv[1]
     service = SERVICE[folder]
@@ -166,7 +180,10 @@ def main():
     posted = c.load(folder, "posted.json", {})
     failed = follow_up(folder, posted)
     room = MAX_WAITING - len(queue)
-    for item in c.open_items(folder, posted, AHEAD_H):
+    todo = c.open_items(folder, posted, AHEAD_H[folder])
+    if folder == "yt":
+        todo = one_a_day(todo, posted)
+    for item in todo:
         due = max(c.when(item), c.utcnow() + datetime.timedelta(minutes=4))
         tries = posted.get(item["key"], {}).get("tries", 0)
         text = post_text(folder, item)
