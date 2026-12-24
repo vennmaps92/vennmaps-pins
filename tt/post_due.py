@@ -29,6 +29,7 @@ MAX_TRIES = 3
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = os.environ.get("BLOTATO_API_KEY", "").strip()
 DRY = os.environ.get("DRY_RUN", "false").lower() == "true"
+FOLLOW_ONLY = os.environ.get("FOLLOW_ONLY", "") == "1"
 
 
 def call(method, path, body=None):
@@ -88,6 +89,10 @@ def main():
         print("TikTok paused (tt/PAUSE exists).")
         return
 
+    if FOLLOW_ONLY and not any(r.get("submission_id") and r.get("status") in ("scheduled", "submitted")
+                               for r in load("posted.json", {}).values()):
+        return
+
     code, accts = call("GET", "users/me/accounts")
     if code >= 400:
         sys.exit(f"Blotato key problem: HTTP {code} {json.dumps(accts)[:300]}")
@@ -123,6 +128,9 @@ def main():
             print(f"FAILED {k}: {json.dumps(info)[:300]}")
         posted[k] = rec
     save("posted.json", posted)
+
+    if FOLLOW_ONLY:  # posting has moved to poster/; only finish what Blotato already holds
+        sys.exit(1 if failed else 0)
 
     # 2) Hand upcoming posts to Blotato with their exact time (or post now if already due).
     todo = [i for i in schedule

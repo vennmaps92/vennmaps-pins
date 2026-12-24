@@ -1,4 +1,4 @@
-name: Social poster (Instagram, Instagram carousels, TikTok, YouTube, Pinterest)
+name: Social poster (Instagram, Instagram carousels, TikTok, YouTube)
 
 on:
   schedule:
@@ -9,83 +9,91 @@ on:
         description: "Check everything but do NOT publish"
         type: boolean
         default: true
-      pin_key:
-        description: "Pinterest only: post this one schedule key now (test)"
-        type: string
-        default: ""
 
 permissions:
   contents: write
 
-concurrency:
-  group: instagram-poster
-  cancel-in-progress: false
+env:
+  DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
 
 jobs:
-  post:
+  # TikTok + YouTube: queued up to 18 h ahead in Buffer (free plan).
+  # Until a platform is connected in Buffer, it keeps going through Blotato.
+  queue:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    concurrency:
+      group: poster-queue
+      cancel-in-progress: false
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
-            ig
-            igc
+            poster
             tt
             yt
-            pin
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Post due Instagram Reels
-        id: ig
-        continue-on-error: true
-        env:
-          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
-        run: python ig/post_due.py
-      - name: Post due Instagram carousels
-        id: igc
-        continue-on-error: true
-        env:
-          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
-        run: python igc/post_due.py
-      - name: Post due TikToks
+      - name: Queue TikToks
         id: tt
         continue-on-error: true
-        env:
-          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
-        run: python tt/post_due.py
-      - name: Post due YouTube Shorts
+        run: bash poster/queue.sh tt
+      - name: Queue YouTube Shorts
         id: yt
         continue-on-error: true
-        env:
-          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
-        run: python yt/post_due.py
-      - name: Post due Pinterest pins
-        id: pin
-        continue-on-error: true
-        env:
-          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
-          PIN_KEY: ${{ github.event_name == 'workflow_dispatch' && inputs.pin_key || '' }}
-        run: python pin/post_due.py
+        run: bash poster/queue.sh yt
       - name: Save posting logs
         if: always()
         run: |
-          if [ -n "$(git status --porcelain ig/posted.json igc/posted.json tt/posted.json yt/posted.json pin/posted.json)" ]; then
+          if [ -n "$(git status --porcelain tt/posted.json yt/posted.json)" ]; then
             git config user.name "vennmaps-bot"
             git config user.email "vennmaps-bot@users.noreply.github.com"
-            git add ig/posted.json igc/posted.json tt/posted.json yt/posted.json pin/posted.json
-            git commit -m "Update posted logs"
-            git pull --rebase -q
-            git push -q
+            git add tt/posted.json yt/posted.json
+            git commit -q -m "Update posted logs"
+            for i in 1 2 3 4; do
+              git pull --rebase -q && git push -q && exit 0
+              sleep 5
+            done
+            exit 1
           fi
       - name: Report failures
-        if: steps.ig.outcome == 'failure' || steps.igc.outcome == 'failure' || steps.tt.outcome == 'failure' || steps.yt.outcome == 'failure' || steps.pin.outcome == 'failure'
+        if: steps.tt.outcome == 'failure' || steps.yt.outcome == 'failure'
         run: |
-          echo "Instagram: ${{ steps.ig.outcome }}  Carousels: ${{ steps.igc.outcome }}  TikTok: ${{ steps.tt.outcome }}  YouTube: ${{ steps.yt.outcome }}  Pinterest: ${{ steps.pin.outcome }}"
+          echo "TikTok: ${{ steps.tt.outcome }}  YouTube: ${{ steps.yt.outcome }}"
           exit 1
+
+  # Instagram: straight to Meta's API. Waits inside the job for each exact slot.
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    concurrency:
+      group: poster-instagram
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            poster
+            ig
+            igc
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Finish posts Blotato still holds
+        if: env.DRY_RUN != 'true'
+        continue-on-error: true
+        env:
+          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
+          FOLLOW_ONLY: "1"
+        run: |
+          python ig/post_due.py
+          python igc/post_due.py
+      - name: Post Instagram reels and carousels
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          PYTHONUNBUFFERED: "1"
+        run: python poster/instagram.py
