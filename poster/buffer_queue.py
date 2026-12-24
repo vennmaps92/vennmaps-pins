@@ -1,7 +1,7 @@
 """TikTok (tt/) and YouTube Shorts (yt/) through Buffer's free plan.
 
 usage: python poster/buffer_queue.py tt|yt
-Hands each video to Buffer up to 18 h ahead with its exact time, then logs the live
+Hands each video to Buffer up to 24 h ahead with its exact time, then logs the live
 link after it goes out. Exit code 78 = this platform isn't connected in Buffer yet.
 Pause: add tt/PAUSE or yt/PAUSE. Dry run: checks the key and channel, posts nothing.
 Buffer Free publishes only 1 YouTube Short per 24 h (Dec 2026), so YouTube stays on
@@ -21,7 +21,7 @@ import common as c
 KEY = os.environ.get("BUFFER_API_KEY", "").strip()
 GQL = "https://api.buffer.com"
 UPLOAD = "https://uploads.buffer.com/uploads/url"
-AHEAD_H = 18
+AHEAD_H = 24
 MAX_WAITING = 8
 NOT_CONNECTED = 78
 SERVICE = {"tt": "tiktok", "yt": "youtube"}
