@@ -1092,10 +1092,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7722684535980248350"
  },
  "2026-12-24_1200_NJ_how_close_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "cfbf9206-482c-4d38-b0e2-ad66c17a1b1a",
   "for_local": "2026-12-24 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7722947533818940702"
  },
  "2026-12-24_1500_SD_historical_jessie": {
   "status": "scheduled",

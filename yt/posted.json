@@ -1092,10 +1092,11 @@
   "url": "https://www.youtube.com/watch?v=1fSkcodNQbo"
  },
  "2026-12-24_1200_NJ_how_close_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "024189bc-d218-422a-a570-5e93e5d8d0e0",
   "for_local": "2026-12-24 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=K_ndoI1zVbs"
  },
  "2026-12-24_1500_SD_historical_jessie": {
   "status": "scheduled",
