@@ -1108,5 +1108,11 @@
   "submission_id": "37f34ba5-5d22-4e5f-92d0-ff440772ec95",
   "for_local": "2026-12-24 17:00",
   "tries": 0
+ },
+ "2026-12-24_1900_NC_geology_legend_tiktok": {
+  "status": "scheduled",
+  "submission_id": "48274a17-9bc5-4c04-a4da-1c9b28f384de",
+  "for_local": "2026-12-24 19:00",
+  "tries": 0
  }
 }
