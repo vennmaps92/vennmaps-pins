@@ -1114,5 +1114,11 @@
   "submission_id": "48274a17-9bc5-4c04-a4da-1c9b28f384de",
   "for_local": "2026-12-24 19:00",
   "tries": 0
+ },
+ "2026-12-24_2100_IL_weird_town_names": {
+  "status": "scheduled",
+  "submission_id": "713cf430-9b71-4bfc-953a-5bdd1007d45f",
+  "for_local": "2026-12-24 21:00",
+  "tries": 0
  }
 }
