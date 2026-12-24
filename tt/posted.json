@@ -1085,9 +1085,16 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7722653846027193630"
  },
  "2026-12-23_1900_FL_loading_reveal_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "8ce7132d-7fab-433f-82bc-cced5241ae41",
   "for_local": "2026-12-23 19:00",
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7722684535980248350"
+ },
+ "2026-12-24_1200_NJ_how_close_tiktok": {
+  "status": "scheduled",
+  "submission_id": "cfbf9206-482c-4d38-b0e2-ad66c17a1b1a",
+  "for_local": "2026-12-24 12:00",
   "tries": 0
  }
 }
