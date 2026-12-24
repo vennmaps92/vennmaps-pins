@@ -313,5 +313,11 @@
   "for_local": "2026-12-23 09:00",
   "tries": 0,
   "url": "https://www.instagram.com/p/DhTAnsyoOVQ/"
+ },
+ "2026-12-24_0900_NY_uc": {
+  "status": "scheduled",
+  "submission_id": "20dcad29-b5af-4679-8a82-ec4b97e87ad2",
+  "for_local": "2026-12-24 09:00",
+  "tries": 0
  }
 }
