@@ -1121,5 +1121,12 @@
   "submission_id": "713cf430-9b71-4bfc-953a-5bdd1007d45f",
   "for_local": "2026-12-24 21:00",
   "tries": 0
+ },
+ "2026-12-25_1200_MA_geology_strat_column_tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b2d7907799bc4be8f36da82",
+  "for_local": "2026-12-25 19:00",
+  "tries": 0
  }
 }
