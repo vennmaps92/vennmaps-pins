@@ -4,11 +4,14 @@ usage: python poster/buffer_queue.py tt|yt
 Hands each video to Buffer up to 18 h ahead with its exact time, then logs the live
 link after it goes out. Exit code 78 = this platform isn't connected in Buffer yet.
 Pause: add tt/PAUSE or yt/PAUSE. Dry run: checks the key and channel, posts nothing.
+Buffer Free publishes only 1 YouTube Short per 24 h (Dec 2026), so YouTube stays on
+Blotato until the file yt/USE_BUFFER exists. TikTok's cap there is 25 a day.
 Buffer Free holds 10 waiting posts per channel; we keep at most 8.
 """
 import datetime
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -79,13 +82,23 @@ def upload(org, video):
     return (r["id"], None) if state == "ready" else (None, f"upload ended as {state}")
 
 
+def post_text(folder, item):
+    """Buffer takes at most 5 hashtags on TikTok: keep the first 4 and the last (#vennmaps)."""
+    if folder == "yt":
+        return item["description"]
+    tags = re.findall(r"#\w+", item["caption"])
+    if len(tags) <= 5:
+        return item["caption"]
+    body = re.sub(r"\s*#\w+", "", item["caption"]).rstrip()
+    return body + "\n\n" + " ".join(tags[:4] + tags[-1:])
+
+
 def build(folder, item, channel_id, asset, due):
     ai = bool(item.get("ai_voice"))
+    text = post_text(folder, item)
     if folder == "tt":
-        text = item["caption"]
         meta = {"tiktok": {"isAiGenerated": ai, "isBrandedContent": False, "isBrandOrganic": True}}
     else:
-        text = item["description"]
         meta = {"youtube": {"title": item["title"][:100], "categoryId": "27", "privacy": "public",
                             "madeForKids": False, "notifySubscribers": True, "isAiGenerated": ai}}
     return {"channelId": channel_id, "text": text, "schedulingType": "automatic", "mode": "customScheduled",
@@ -134,6 +147,8 @@ def main():
     service = SERVICE[folder]
     if not KEY:
         sys.exit(NOT_CONNECTED)
+    if folder == "yt" and not os.path.exists(os.path.join(c.ROOT, "yt", "USE_BUFFER")):
+        sys.exit(NOT_CONNECTED)
     if c.paused(folder):
         print(f"{service} paused ({folder}/PAUSE exists).")
         return
@@ -154,7 +169,7 @@ def main():
     for item in c.open_items(folder, posted, AHEAD_H):
         due = max(c.when(item), c.utcnow() + datetime.timedelta(minutes=4))
         tries = posted.get(item["key"], {}).get("tries", 0)
-        text = item["caption"] if folder == "tt" else item["description"]
+        text = post_text(folder, item)
         hit = next((n for n in queue if same(n, text, c.when(item))), None)
         problem = None
         if not hit:
