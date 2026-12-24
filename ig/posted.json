@@ -769,5 +769,11 @@
   "submission_id": "021317e7-d2a9-40b8-8733-039f1f5bcc7f",
   "for_local": "2026-12-24 12:00",
   "tries": 0
+ },
+ "2026-12-24_1700_ROMO_hike_skypond": {
+  "status": "scheduled",
+  "submission_id": "a12c8eb5-3b0c-4433-9b03-075cb6707dd2",
+  "for_local": "2026-12-24 17:00",
+  "tries": 0
  }
 }

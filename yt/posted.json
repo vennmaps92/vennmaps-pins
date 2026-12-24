@@ -1096,5 +1096,17 @@
   "submission_id": "024189bc-d218-422a-a570-5e93e5d8d0e0",
   "for_local": "2026-12-24 12:00",
   "tries": 0
+ },
+ "2026-12-24_1500_SD_historical_jessie": {
+  "status": "scheduled",
+  "submission_id": "b6ce2b65-f77f-430a-9464-ca3398efb4a9",
+  "for_local": "2026-12-24 15:00",
+  "tries": 0
+ },
+ "2026-12-24_1700_ROMO_hike_skypond": {
+  "status": "scheduled",
+  "submission_id": "37f34ba5-5d22-4e5f-92d0-ff440772ec95",
+  "for_local": "2026-12-24 17:00",
+  "tries": 0
  }
 }
