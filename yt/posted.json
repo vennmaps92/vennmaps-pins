@@ -1120,10 +1120,11 @@
   "url": "https://www.youtube.com/watch?v=5DNcZgmtSig"
  },
  "2026-12-24_2100_IL_weird_town_names": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "713cf430-9b71-4bfc-953a-5bdd1007d45f",
   "for_local": "2026-12-24 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/watch?v=I6esylSHX7E"
  },
  "2026-12-25_1200_MA_geology_strat_column_tiktok": {
   "status": "scheduled",
