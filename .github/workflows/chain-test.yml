@@ -1,0 +1,18 @@
+name: chain test (temporary)
+on:
+  workflow_dispatch:
+    inputs:
+      hop:
+        type: string
+        default: "0"
+permissions:
+  actions: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - if: inputs.hop == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run chain-test.yml --repo "$GITHUB_REPOSITORY" --ref main -f hop=1
+      - run: echo "hop ${{ inputs.hop }}"
