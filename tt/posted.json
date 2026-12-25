@@ -1127,11 +1127,12 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7723086487436135711"
  },
  "2026-12-25_1200_MA_geology_strat_column_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b2d786b61e424a9f8b4f8b7",
   "for_local": "2026-12-25 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7723318867702975757"
  },
  "2026-12-25_1500_VT_historical_jessie": {
   "status": "scheduled",
@@ -1152,6 +1153,13 @@
   "via": "buffer",
   "buffer_id": "6b2de5103b7750b7ea6547d8",
   "for_local": "2026-12-25 19:00",
+  "tries": 0
+ },
+ "2026-12-26_1200_MT_watershed_tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b2ec24f6a8dfd2bf7e6e039",
+  "for_local": "2026-12-26 12:00",
   "tries": 0
  }
 }
