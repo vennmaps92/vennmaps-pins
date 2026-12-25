@@ -772,10 +772,11 @@
   "url": "https://www.instagram.com/reel/DhV5-87tFHn/"
  },
  "2026-12-24_1700_ROMO_hike_skypond": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "a12c8eb5-3b0c-4433-9b03-075cb6707dd2",
   "for_local": "2026-12-24 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.instagram.com/reel/DhWcQ7Ct4yM/"
  },
  "2026-12-24_1900_NC_geology_legend_tiktok": {
   "status": "scheduled",
