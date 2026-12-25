@@ -12,6 +12,8 @@ on:
 
 permissions:
   contents: write
+  actions: write   # each run starts the next one (replaces the Claude "poster kick" task)
+  issues: write    # posting alerts (replaces the Claude "daily posting check" task)
 
 env:
   DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
@@ -69,17 +71,21 @@ jobs:
   # Instagram: straight to Meta's API. Waits inside the job for each exact slot.
   instagram:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 245
     concurrency:
       group: poster-instagram
       cancel-in-progress: false
     steps:
+      - name: Note the start time
+        run: echo "JOB_START=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
             poster
             ig
             igc
+            tt
+            yt
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -97,3 +103,22 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           PYTHONUNBUFFERED: "1"
         run: python poster/instagram.py
+
+      # Every post in the last 30 h checked; opens / closes a GitHub issue that emails Alan.
+      - name: Posting health check
+        if: always()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python poster/health_check.py
+
+      # Keeps a run going about every 3 hours, since GitHub's own cron above is heavily
+      # throttled. Runs started with GITHUB_TOKEN via workflow_dispatch are allowed to chain.
+      - name: Start the next run in about 3 hours
+        if: always() && env.DRY_RUN != 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          wait=$(( JOB_START + 175*60 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then echo "Waiting ${wait}s"; sleep "$wait"; fi
+          gh workflow run instagram.yml --repo "$GITHUB_REPOSITORY" --ref main -f dry_run=false
