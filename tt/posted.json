@@ -1113,10 +1113,11 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7723024871281773854"
  },
  "2026-12-24_1900_NC_geology_legend_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "55d9fc00-12d5-4017-932f-9d0e4ea2ab4d",
   "for_local": "2026-12-24 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7723055755607182623"
  },
  "2026-12-24_2100_IL_weird_town_names": {
   "status": "scheduled",
@@ -1143,6 +1144,13 @@
   "via": "buffer",
   "buffer_id": "6b2db9341190b2fe8461db0e",
   "for_local": "2026-12-25 17:00",
+  "tries": 0
+ },
+ "2026-12-25_1900_SC_vintage_tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b2de5103b7750b7ea6547d8",
+  "for_local": "2026-12-25 19:00",
   "tries": 0
  }
 }
