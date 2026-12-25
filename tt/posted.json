@@ -1099,16 +1099,18 @@
   "url": "https://www.tiktok.com/@vennmaps/video/7722947533818940702"
  },
  "2026-12-24_1500_SD_historical_jessie": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "46f4d66d-2deb-4176-90da-91c41bf1aa0a",
   "for_local": "2026-12-24 15:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7722993955222211870"
  },
  "2026-12-24_1700_ROMO_hike_skypond": {
-  "status": "scheduled",
+  "status": "posted",
   "submission_id": "e2a86329-85e7-45bc-88e8-3e67e7192b4f",
   "for_local": "2026-12-24 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.tiktok.com/@vennmaps/video/7723024871281773854"
  },
  "2026-12-24_1900_NC_geology_legend_tiktok": {
   "status": "scheduled",
@@ -1127,6 +1129,20 @@
   "via": "buffer",
   "buffer_id": "6b2d786b61e424a9f8b4f8b7",
   "for_local": "2026-12-25 12:00",
+  "tries": 0
+ },
+ "2026-12-25_1500_VT_historical_jessie": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b2db9321444d0e1aa15ddd2",
+  "for_local": "2026-12-25 15:00",
+  "tries": 0
+ },
+ "2026-12-25_1700_MBSW_hike_long_fourpass": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b2db9341190b2fe8461db0e",
+  "for_local": "2026-12-25 17:00",
   "tries": 0
  }
 }
