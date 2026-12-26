@@ -1143,18 +1143,20 @@
   "url": "https://tiktok.com/@vennmaps/video/7723365073548283150"
  },
  "2026-12-25_1700_MBSW_hike_long_fourpass": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b2db9341190b2fe8461db0e",
   "for_local": "2026-12-25 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7723396049263447309"
  },
  "2026-12-25_1900_SC_vintage_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b2de5103b7750b7ea6547d8",
   "for_local": "2026-12-25 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7723426922927066381"
  },
  "2026-12-26_1200_MT_watershed_tiktok": {
   "status": "scheduled",
@@ -1168,6 +1170,20 @@
   "via": "buffer",
   "buffer_id": "6b2ef8022b0a87107403097a",
   "for_local": "2026-12-26 15:00",
+  "tries": 0
+ },
+ "2026-12-26_1700_MA_dig_a_hole_voiced_don_tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b2f21112b0a871074107d6c",
+  "for_local": "2026-12-26 17:00",
+  "tries": 0
+ },
+ "2026-12-26_1900_JMWI_hike_long_johnmuir": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b2f21132b0a871074107d6f",
+  "for_local": "2026-12-26 19:00",
   "tries": 0
  }
 }

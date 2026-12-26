@@ -1127,11 +1127,12 @@
   "url": "https://www.youtube.com/watch?v=I6esylSHX7E"
  },
  "2026-12-25_1200_MA_geology_strat_column_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b2d7907799bc4be8f36da82",
   "for_local": "2026-12-25 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://www.youtube.com/shorts/eUf2TmL86jI"
  },
  "2026-12-26_1200_MT_watershed_tiktok": {
   "status": "scheduled",
