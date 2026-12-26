@@ -115,17 +115,17 @@ def main():
         put(cP, v(tmpl, cP))
         n = len(it["images"])
         if it.get("series") == "Rock Layers":
-            what = f"Auto-posts (Blotato): Rock Layers carousel, {n} slides"
+            what = f"Auto-posts: Rock Layers carousel, {n} slides"
             opener = f"{NAMES[it['state']]}: dig down through the rock layers"
         elif not it.get("series"):
-            what = f"Auto-posts (Blotato): 3 ways carousel, {n} slides"
+            what = f"Auto-posts: 3 ways carousel, {n} slides"
             opener = f"{NAMES[it['state']]}, mapped 3 ways"
         elif it["series"] != "Face-off":
-            what = f"Auto-posts (Blotato): {it['series']} carousel, {n} slides"
+            what = f"Auto-posts: {it['series']} carousel, {n} slides"
             opener = it["caption"].split("\n")[0][:90]
         else:
             a, b = it["state"].split("-")
-            what = f"Auto-posts (Blotato): Face-off carousel, {n} slides"
+            what = f"Auto-posts: Face-off carousel, {n} slides"
             opener = f"{NAMES[a]} vs {NAMES[b]}"
         put(cWhat, what); put(cS, state_text(it["state"])); put(cSer, it.get("series") or "3 ways")
         put(cVid, ", ".join(it["images"][:1]) + f" (+{n - 1} more, reels branch c/)")

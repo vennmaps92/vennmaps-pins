@@ -19,8 +19,7 @@ env:
   DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
 
 jobs:
-  # TikTok + YouTube: queued up to 18 h ahead in Buffer (free plan).
-  # Until a platform is connected in Buffer, it keeps going through Blotato.
+  # TikTok + YouTube: queued 24 to 36 h ahead in Buffer (free plan).
   queue:
     runs-on: ubuntu-latest
     timeout-minutes: 40
@@ -29,7 +28,6 @@ jobs:
       cancel-in-progress: false
     env:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-      BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,11 +41,11 @@ jobs:
       - name: Queue TikToks
         id: tt
         continue-on-error: true
-        run: bash poster/queue.sh tt
+        run: python poster/buffer_queue.py tt
       - name: Queue YouTube Shorts
         id: yt
         continue-on-error: true
-        run: bash poster/queue.sh yt
+        run: python poster/buffer_queue.py yt
       - name: Save posting logs
         if: always()
         run: |
@@ -89,15 +87,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Finish posts Blotato still holds
-        if: env.DRY_RUN != 'true'
-        continue-on-error: true
-        env:
-          BLOTATO_API_KEY: ${{ secrets.BLOTATO_API_KEY }}
-          FOLLOW_ONLY: "1"
-        run: |
-          python ig/post_due.py
-          python igc/post_due.py
       - name: Post Instagram reels and carousels
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

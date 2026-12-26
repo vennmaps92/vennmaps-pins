@@ -2,10 +2,10 @@
 
 usage: python poster/buffer_queue.py tt|yt
 Hands each video to Buffer up to 24 h (YouTube 36 h) ahead with its exact time, then logs the live
-link after it goes out. Exit code 78 = this platform isn't connected in Buffer yet.
+link after it goes out.
 Pause: add tt/PAUSE or yt/PAUSE. Dry run: checks the key and channel, posts nothing.
 Buffer Free publishes only 1 YouTube Short per 24 h (Dec 2026), so YouTube gets one
-a day (scripts/youtube_one_a_day.py); yt/USE_BUFFER switches it from Blotato to Buffer. TikTok's cap there is 25 a day.
+a day (scripts/youtube_one_a_day.py). TikTok's cap there is 25 a day.
 Buffer Free holds 10 waiting posts per channel; we keep at most 8.
 """
 import datetime
@@ -23,7 +23,6 @@ GQL = "https://api.buffer.com"
 UPLOAD = "https://uploads.buffer.com/uploads/url"
 AHEAD_H = {"tt": 24, "yt": 36}
 MAX_WAITING = 8
-NOT_CONNECTED = 78
 SERVICE = {"tt": "tiktok", "yt": "youtube"}
 
 CREATE = """mutation($input: CreatePostInput!) { createPost(input: $input) { __typename
@@ -160,16 +159,13 @@ def main():
     folder = sys.argv[1]
     service = SERVICE[folder]
     if not KEY:
-        sys.exit(NOT_CONNECTED)
-    if folder == "yt" and not os.path.exists(os.path.join(c.ROOT, "yt", "USE_BUFFER")):
-        sys.exit(NOT_CONNECTED)
+        sys.exit("BUFFER_API_KEY secret is missing")
     if c.paused(folder):
         print(f"{service} paused ({folder}/PAUSE exists).")
         return
     org, ch = find_channel(service)
     if not ch:
-        print(f"{service} is not connected in Buffer yet")
-        sys.exit(NOT_CONNECTED)
+        sys.exit(f"{service} is not connected in Buffer: reconnect it at publish.buffer.com")
     print(f"Buffer {service}: {ch['name']}")
     queue, e = waiting(org, ch["id"])
     if queue is None:

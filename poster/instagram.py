@@ -152,7 +152,6 @@ def main():
     print("Instagram: @" + me["username"])
     if c.DRY:
         dry_run()
-    c.push_logs(FOLDERS)  # keep anything the Blotato follow-up step just recorded
     started, overdue, failed = c.utcnow(), 0, set()
     while True:
         c.pull()

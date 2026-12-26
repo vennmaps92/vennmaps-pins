@@ -42,8 +42,6 @@ def problems():
                     out.append(f"{what}: never sent")
                 elif st == "scheduled" and late > 4 * H:
                     out.append(f"{what}: Buffer still hasn't confirmed it went out")
-                elif st in ("submitted",) and late > 4 * H:
-                    out.append(f"{what}: still held by Blotato")
                 elif st == "error" and (rec.get("tries", 0) >= c.MAX_TRIES or late > 3 * H):
                     out.append(f"{what}: failed: {str(rec.get('last_error', ''))[:200]}")
             elif f in ("tt", "yt") and H <= -late <= 12 * H and rec is None:
