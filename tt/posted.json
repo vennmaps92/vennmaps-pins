@@ -1226,5 +1226,12 @@
   "buffer_id": "6b30713c08ffecf39eb96968",
   "for_local": "2026-12-27 19:00",
   "tries": 0
+ },
+ "2026-12-28_1200_OH_loading_reveal_tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b316d4165381f754b581d03",
+  "for_local": "2026-12-28 12:00",
+  "tries": 0
  }
 }
