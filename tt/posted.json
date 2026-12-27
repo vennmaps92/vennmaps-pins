@@ -1175,11 +1175,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7723736296098647309"
  },
  "2026-12-26_1700_MA_dig_a_hole_voiced_don_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b2f21112b0a871074107d6c",
   "for_local": "2026-12-26 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7723767291304856846"
  },
  "2026-12-26_1900_JMWI_hike_long_johnmuir": {
   "status": "scheduled",
@@ -1207,6 +1208,13 @@
   "via": "buffer",
   "buffer_id": "6b3040966a8dfd2bf76b8c32",
   "for_local": "2026-12-27 15:00",
+  "tries": 0
+ },
+ "2026-12-27_1700_ROMO_layer_build": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b305632e8ca6160c705618b",
+  "for_local": "2026-12-27 17:00",
   "tries": 0
  }
 }
