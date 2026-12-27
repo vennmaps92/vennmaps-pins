@@ -1970,16 +1970,6 @@
   "key": "2027-01-02_1500_AL_ghost_town"
  },
  {
-  "key": "2027-01-02_1700_NV_every_river_voiced_emma_tiktok",
-  "when_local": "2027-01-02 17:00",
-  "when_utc": "2027-01-03T00:00:00Z",
-  "state": "NV",
-  "series": "Every River (Emma)",
-  "video": "NV_every_river_voiced_emma_tiktok.mp4",
-  "ai_voice": true,
-  "caption": "Every single river in Nevada. Which one have you floated or fished? Print: VennMaps on Etsy.\n\n#nevada #rivers #maps #mapart #nature #fishing #hydrology #vennmaps"
- },
- {
   "key": "2027-01-02_2100_GLAC_hike_grinnell",
   "when_local": "2027-01-02 21:00",
   "when_utc": "2027-01-03T04:00:00Z",
@@ -2158,16 +2148,6 @@
   "video": "WI_dig_a_hole_voiced_don_tiktok.mp4",
   "ai_voice": true,
   "caption": "What's under Wisconsin? We dug a hole to find out. Every rock layer, top to bottom. Print: VennMaps on Etsy.\n\n#wisconsin #geology #geologytok #rocks #earthscience #fossils #mapart #vennmaps"
- },
- {
-  "key": "2027-01-07_1200_NM_every_river_voiced_emma_tiktok",
-  "when_local": "2027-01-07 12:00",
-  "when_utc": "2027-01-07T19:00:00Z",
-  "state": "NM",
-  "series": "Every River (Emma)",
-  "video": "NM_every_river_voiced_emma_tiktok.mp4",
-  "ai_voice": true,
-  "caption": "Every single river in New Mexico. Which one have you floated or fished? Print: VennMaps on Etsy.\n\n#newmexico #rivers #maps #mapart #nature #fishing #hydrology #vennmaps"
  },
  {
   "series": "Weird Borders (Jessie)",
