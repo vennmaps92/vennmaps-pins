@@ -1183,18 +1183,20 @@
   "url": "https://tiktok.com/@vennmaps/video/7723767291304856846"
  },
  "2026-12-26_1900_JMWI_hike_long_johnmuir": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b2f21132b0a871074107d6f",
   "for_local": "2026-12-26 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7723798009619729678"
  },
  "2026-12-26_2100_GA_where_the_water_goes": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b2f497120526577bba2fdf7",
   "for_local": "2026-12-26 21:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7723828740823862541"
  },
  "2026-12-27_0900_KY_every_river_voiced_emma_tiktok": {
   "status": "scheduled",
