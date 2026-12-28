@@ -1223,11 +1223,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7724138337094700302"
  },
  "2026-12-27_1900_PA_then_vs_now_voiced_jessie_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b30713c08ffecf39eb96968",
   "for_local": "2026-12-27 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7724169169465330958"
  },
  "2026-12-28_1200_OH_loading_reveal_tiktok": {
   "status": "scheduled",
