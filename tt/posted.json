@@ -1215,11 +1215,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7724107302264900877"
  },
  "2026-12-27_1700_ROMO_layer_build": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b305632e8ca6160c705618b",
   "for_local": "2026-12-27 17:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7724138337094700302"
  },
  "2026-12-27_1900_PA_then_vs_now_voiced_jessie_tiktok": {
   "status": "scheduled",
@@ -1240,6 +1241,20 @@
   "via": "buffer",
   "buffer_id": "6b318d8f4276e63d63ba64db",
   "for_local": "2026-12-28 15:00",
+  "tries": 0
+ },
+ "2026-12-28_1700_OLYM_hike_hoh": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b31c2bfd04507edc8b75e5e",
+  "for_local": "2026-12-28 17:00",
+  "tries": 0
+ },
+ "2026-12-28_1900_WA_how_close_tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b31c2c165381f754b79b8a6",
+  "for_local": "2026-12-28 19:00",
   "tries": 0
  }
 }
