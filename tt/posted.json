@@ -1255,11 +1255,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7724509626070256910"
  },
  "2026-12-28_1900_WA_how_close_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b31c2c165381f754b79b8a6",
   "for_local": "2026-12-28 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7724540254199254285"
  },
  "2026-12-28_2100_AZ_ghost_town": {
   "status": "scheduled",

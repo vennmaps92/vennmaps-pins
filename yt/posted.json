@@ -1151,11 +1151,12 @@
   "url": "https://www.youtube.com/shorts/yaBxd-yL7-k"
  },
  "2026-12-28_1200_OH_loading_reveal_tiktok": {
-  "status": "scheduled",
+  "status": "error",
   "via": "buffer",
   "buffer_id": "6b314436becfa982018a8b14",
   "for_local": "2026-12-28 19:00",
-  "tries": 0
+  "tries": 1,
+  "last_error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
  },
  "2026-12-29_1200_MO_dig_a_hole_voiced_don_tiktok": {
   "status": "scheduled",
