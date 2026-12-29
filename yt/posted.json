@@ -1168,7 +1168,8 @@
  "2026-12-30_1200_GA_then_vs_now_voiced_jessie_tiktok": {
   "status": "error",
   "via": "buffer",
-  "tries": 3,
-  "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  "tries": 0,
+  "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "paused": true
  }
 }

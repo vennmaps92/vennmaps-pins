@@ -6,6 +6,9 @@ link after it goes out.
 Pause: add tt/PAUSE or yt/PAUSE. Dry run: checks the key and channel, posts nothing.
 Buffer Free publishes only 1 YouTube Short per 24 h (Dec 2026), so YouTube gets one
 a day (scripts/youtube_one_a_day.py). TikTok's cap there is 25 a day.
+Buffer sometimes pauses YouTube for its whole free plan (first seen Dec 29 2026). That is not
+our failure: the Short is marked "paused", no try is used up, the run stays green, and every
+later run tries again until the Short's time has passed.
 Buffer Free holds 10 waiting posts per channel; we keep at most 8.
 """
 import datetime
@@ -24,6 +27,8 @@ UPLOAD = "https://uploads.buffer.com/uploads/url"
 AHEAD_H = {"tt": 24, "yt": 36}
 MAX_WAITING = 8
 SERVICE = {"tt": "tiktok", "yt": "youtube"}
+
+PAUSED = re.compile(r"not available on the free plan|(temporarily )?paused youtube|youtube[^.]*paused", re.I)
 
 CREATE = """mutation($input: CreatePostInput!) { createPost(input: $input) { __typename
   ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }"""
@@ -133,10 +138,14 @@ def follow_up(folder, posted):
             rec.update(status="posted", url=p.get("externalLink") or "")
             print(f"CONFIRMED {k} {rec['url']}")
         elif p["status"] == "error":
+            msg = ((p.get("error") or {}).get("message") or "Buffer could not publish")[:400]
+            if folder == "yt" and PAUSED.search(msg):
+                rec.update(status="error", paused=True, last_error=msg)
+                print(f"BUFFER PAUSED {k}: {msg}")
+                continue
             failed = True
-            rec.update(status="error", tries=rec.get("tries", 0) + 1,
-                       last_error=((p.get("error") or {}).get("message") or "Buffer could not publish")[:400])
-            print(f"FAILED {k}: {rec['last_error']}")
+            rec.update(status="error", tries=rec.get("tries", 0) + 1, last_error=msg)
+            print(f"FAILED {k}: {msg}")
     c.save_posted(folder, posted)
     return failed
 
@@ -208,6 +217,12 @@ def main():
             posted[item["key"]] = {"status": "scheduled", "via": "buffer", "buffer_id": hit["id"],
                                    "for_local": item["when_local"], "tries": tries}
             print(f"SCHEDULED {item['key']} for {item['when_local']}")
+        elif folder == "yt" and PAUSED.search(str(problem)):
+            posted[item["key"]] = {"status": "error", "via": "buffer", "tries": tries, "paused": True,
+                                   "last_error": str(problem)[:400]}
+            print(f"BUFFER PAUSED {item['key']}: will try again next run")
+            c.save_posted(folder, posted)
+            break  # the pause covers the whole channel, so don't ask for the others
         else:
             failed = True
             posted[item["key"]] = {"status": "error", "via": "buffer", "tries": tries + 1,
