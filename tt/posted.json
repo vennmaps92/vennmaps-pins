@@ -1306,5 +1306,12 @@
   "buffer_id": "6b3433c08c7ad6599ffb12c6",
   "for_local": "2026-12-30 15:00",
   "tries": 0
+ },
+ "2026-12-30_1700_NERI_hike_long_kaymoor": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b344a53f825697b22805509",
+  "for_local": "2026-12-30 17:00",
+  "tries": 0
  }
 }
