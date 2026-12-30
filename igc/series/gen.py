@@ -267,6 +267,12 @@ def core(img, layers, x, y, w, h, cur=None):
     d.line((x - 30, y - 2, x + w + 30, y - 2), fill=INK, width=4)
     return boxes
 
+# The 17 states listed Dec 12 2026: their Etsy slide shows a black-framed print instead of the brick-wall photo.
+FRAMED = set(NONSHOP)
+def framed_print(st):
+    im = Image.open(f"{ALL}/{st}_ig_5_etsy.jpg").convert("RGB").crop((0, 0, W, 712))
+    return im.crop(im.convert("L").point(lambda v: 255 if v < 70 else 0).getbbox())
+
 def etsy_slide(st, n, N, holiday):
     p = f"{ALL}/{st}_ig_5_etsy{'_holiday' if holiday else ''}.jpg"
     im = Image.open(p).convert("RGB"); d = ImageDraw.Draw(im)
@@ -450,7 +456,7 @@ def faceoff_carousel(pair):
         top = bot + 190
         pics = []
         for st, mp in ((A, ma), (B, mb)):
-            if st in NONSHOP: pics.append(fit(mp, 470, 330))
+            if st in FRAMED: pics.append(fit(framed_print(st), 470, 330))
             else: pics.append(fit(Image.open(f"{ALL}/{st}_ig_5_etsy.jpg").convert("RGB").crop((50, 60, 1030, 700)), 470, 330))
         hmax = max(p.height for p in pics)
         for j, p in enumerate(pics):
@@ -459,7 +465,7 @@ def faceoff_carousel(pair):
             framed(img, (x, y, x + p.width, y + p.height), p)
             ctext(d, top + hmax + 16, [an, bn][j], F("i", 30), GREY, x=x + p.width // 2)
         y = top + hmax + 90
-        shop = [s for s in (A, B) if s not in NONSHOP]; non = [s for s in (A, B) if s in NONSHOP]
+        shop = [A, B]; non = []   # all 48 states are on Etsy since Dec 12 2026
         if len(shop) == 2:
             ctext(d, y, "CAN'T PICK? HANG BOTH.", F("b", 58)); y += 80
             ctext(d, y, "VennMaps on Etsy", F("i", 48), RED); y += 66

@@ -51,7 +51,7 @@ for p in S:
         n = c["name"]; ct = "#" + slug(n.split(" & ")[0]); stt = "#" + slug(c["state"])
         hook = (f"{n}, drawn as an 1890s-style county atlas… then as nothing but water: every river, creek and lake "
                 f"in the same frame. Which one goes on your wall? 👇")
-        shop = f"Want {n} on your wall? Comment below. VennMaps is on Etsy (link in bio)."
+        shop = "Print: VennMaps on Etsy (link in bio)."
         base = {"key": f"{day.isoformat()}_{s.replace(':', '')}_{c['id']}_wipe", "when_local": f"{day.isoformat()} {s}",
                 "when_utc": utc, "state": c["st"], "series": "City Wipe", "video": f"{c['id']}_wipe.mp4", "ai_voice": False}
         if p == "tt":
