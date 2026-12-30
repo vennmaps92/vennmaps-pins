@@ -1295,11 +1295,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7724880691120360717"
  },
  "2026-12-30_1200_GA_then_vs_now_voiced_jessie_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b340aaf929979eff767b250",
   "for_local": "2026-12-30 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7725174736661089566"
  },
  "2026-12-30_1500_FL_where_the_water_goes": {
   "status": "scheduled",
@@ -1327,6 +1328,13 @@
   "via": "buffer",
   "buffer_id": "6b35331a897ea2906698e648",
   "for_local": "2026-12-31 09:00",
+  "tries": 0
+ },
+ "2026-12-31_1200_MI_geology_legend_tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b355c39897ea29066ad1058",
+  "for_local": "2026-12-31 12:00",
   "tries": 0
  }
 }
