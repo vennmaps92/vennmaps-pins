@@ -52,6 +52,9 @@ def prepare(folder, item):
     if folder == "ig":
         r = call("POST", IG_USER + "/media", media_type="REELS", share_to_feed="true",
                  video_url=c.RAW + "v/" + urllib.parse.quote(item["video"]), caption=item["caption"])
+    elif len(item["images"]) == 1:  # a single picture (the "Four colors" posts); a carousel needs two or more
+        r = call("POST", IG_USER + "/media", image_url=c.RAW + "c/" + urllib.parse.quote(item["images"][0]),
+                 caption=item["caption"])
     else:
         kids = []
         for img in item["images"]:
