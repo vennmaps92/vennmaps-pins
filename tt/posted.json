@@ -1327,11 +1327,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7725282463626366222"
  },
  "2026-12-31_0900_GORO_layer_build": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b35331a897ea2906698e648",
   "for_local": "2026-12-31 09:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7725499635665620254"
  },
  "2026-12-31_1200_MI_geology_legend_tiktok": {
   "status": "scheduled",
