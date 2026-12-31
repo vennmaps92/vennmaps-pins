@@ -1335,11 +1335,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7725499635665620254"
  },
  "2026-12-31_1200_MI_geology_legend_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b355c39897ea29066ad1058",
   "for_local": "2026-12-31 12:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7725545713320348942"
  },
  "2026-12-31_1500_IL_guess_the_state": {
   "status": "scheduled",
@@ -1353,6 +1354,13 @@
   "via": "buffer",
   "buffer_id": "6b35b73c2d966fc1e3f0d9e9",
   "for_local": "2026-12-31 19:00",
+  "tries": 0
+ },
+ "2027-01-01_1200_AL_vintage_tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_id": "6b36ada4e2ea5b4836774209",
+  "for_local": "2027-01-01 12:00",
   "tries": 0
  }
 }
