@@ -1172,5 +1172,12 @@
   "tries": 0,
   "paused": true,
   "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+ },
+ "2026-12-31_0900_GORO_layer_build": {
+  "status": "error",
+  "via": "buffer",
+  "tries": 0,
+  "paused": true,
+  "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
  }
 }

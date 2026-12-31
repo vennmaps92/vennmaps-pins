@@ -1319,11 +1319,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7725251842145291533"
  },
  "2026-12-30_1900_IL_loading_reveal_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b3465bd57756705bf8b3b03",
   "for_local": "2026-12-30 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7725282463626366222"
  },
  "2026-12-31_0900_GORO_layer_build": {
   "status": "scheduled",
