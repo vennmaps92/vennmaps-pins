@@ -21,21 +21,11 @@ OK = {"posted", "posted_by_pc", "skipped"}
 NAMES = {"ig": "Instagram reel", "igc": "Instagram carousel", "tt": "TikTok", "yt": "YouTube Short"}
 
 
-def pause_misses(now):
-    """YouTube Shorts missed in the last 5 days because Buffer paused its free plan."""
-    posted = c.load("yt", "posted.json", {})
-    return sum(1 for i in c.load("yt", "schedule.json", [])
-               if datetime.timedelta(minutes=30) <= now - c.when(i) <= datetime.timedelta(days=5)
-               and posted.get(i["key"], {}).get("status") == "error" and posted[i["key"]].get("paused"))
-
-
 def problems():
     now = c.utcnow()
     H = datetime.timedelta(hours=1)
     out = []
-    # One or two missed Shorts in a Buffer pause are expected and stay quiet; three are worth an alert.
-    if not c.paused("yt") and pause_misses(now) >= 3:
-        out.append("YouTube Shorts: Buffer's free-plan pause has blocked at least 3 in the last 5 days")
+    # Shorts missed in a Buffer free-plan pause never raise an alert (Alan, Dec 31 2026: stay free).
     for f in ("ig", "igc", "tt", "yt"):
         if c.paused(f):
             continue
