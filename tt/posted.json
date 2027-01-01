@@ -1351,11 +1351,12 @@
   "url": "https://tiktok.com/@vennmaps/video/7725591945552121101"
  },
  "2026-12-31_1900_IN_geology_strat_column_tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_id": "6b35b73c2d966fc1e3f0d9e9",
   "for_local": "2026-12-31 19:00",
-  "tries": 0
+  "tries": 0,
+  "url": "https://tiktok.com/@vennmaps/video/7725653551116078350"
  },
  "2027-01-01_1200_AL_vintage_tiktok": {
   "status": "scheduled",
