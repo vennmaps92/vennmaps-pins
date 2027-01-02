@@ -1186,5 +1186,12 @@
   "tries": 0,
   "paused": true,
   "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+ },
+ "2027-01-02_2100_GLAC_hike_grinnell": {
+  "status": "error",
+  "via": "buffer",
+  "tries": 0,
+  "paused": true,
+  "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
  }
 }
